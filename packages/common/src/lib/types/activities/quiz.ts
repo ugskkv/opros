@@ -14,12 +14,28 @@ export enum QuestionResponse {
 
 export const responseOptions = Object.values(QuestionResponse);
 
+/** Display labels for question response types (keep enum values as-is). */
+export const questionResponseLabels: Record<string, string> = {
+  freeResponse: 'Свободный ответ',
+  number: 'Число',
+  multipleChoice: 'Один вариант',
+  matching: 'Соответствие',
+  trueFalse: 'Верно/Неверно',
+  selectAll: 'Несколько вариантов',
+};
+
 export enum QuestionGrading {
   None = 'none',
   Exact = 'exact',
 }
 
 export const gradingOptions = Object.values(QuestionGrading);
+
+/** Display labels for grading types (keep enum values as-is). */
+export const questionGradingLabels: Record<string, string> = {
+  none: 'Нет (ручная проверка)',
+  exact: 'Точное совпадение',
+};
 
 export enum QuizCompletionEnum {
   Attempted = 'attempted',

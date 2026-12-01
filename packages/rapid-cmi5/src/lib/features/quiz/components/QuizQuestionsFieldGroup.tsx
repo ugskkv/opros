@@ -1,5 +1,4 @@
 import { useEffect, useMemo } from 'react';
-import { toTitleCase } from '../../../shared/forms/formUtils';
 import { useWatch } from 'react-hook-form';
 
 /* MUI */
@@ -7,9 +6,11 @@ import Grid from '@mui/material/Grid2';
 import { Box, MenuItem, Stack } from '@mui/material';
 import BookmarkAddIcon from '@mui/icons-material/BookmarkAdd';
 import {
-  QuestionResponse,
+    QuestionResponse,
   responseOptions,
   gradingOptions,
+  questionResponseLabels,
+  questionGradingLabels,
   QuizOption,
   MatchingOption,
   RC5ActivityTypeEnum,
@@ -282,9 +283,9 @@ export function QuizQuestionsFieldGroup(props: fieldGroupProps) {
             helperText={indexedErrors?.type?.message}
             readOnly={crudType === FormCrudType.view}
           >
-            {responseOptions.map((item) => (
+                        {responseOptions.map((item) => (
               <MenuItem key={item} value={item}>
-                {toTitleCase(item)}
+                {questionResponseLabels[item] ?? item}
               </MenuItem>
             ))}
           </FormControlSelectField>
@@ -304,9 +305,9 @@ export function QuizQuestionsFieldGroup(props: fieldGroupProps) {
             watchQuestionType === QuestionResponse.Matching
           }
         >
-          {gradingOptions.map((item) => (
+                    {gradingOptions.map((item) => (
             <MenuItem key={item} value={item}>
-              {toTitleCase(item)}
+              {questionGradingLabels[item] ?? item}
             </MenuItem>
           ))}
         </FormControlSelectField>

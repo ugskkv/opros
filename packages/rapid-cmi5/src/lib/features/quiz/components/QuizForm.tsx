@@ -15,6 +15,7 @@ import {
   QuestionResponse,
   QuestionGrading,
   moveOnCriteriaOptions,
+  moveOnCriteriaLabels,
   QuizQuestion,
   QuestionBankApi,
   convertFromApi,
@@ -233,7 +234,7 @@ export const QuizForm = ({
           >
             {moveOnCriteriaOptions.map((item) => (
               <MenuItem key={item} value={item}>
-                {toTitleCase(item)}
+                {moveOnCriteriaLabels[item] ?? item}
               </MenuItem>
             ))}
           </FormControlSelectField>
