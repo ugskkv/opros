@@ -182,7 +182,7 @@ export function AddButton({
         onClick(event);
       }}
     >
-      ADD
+      Добавить
     </ButtonModalMinorUi>
   );
 }

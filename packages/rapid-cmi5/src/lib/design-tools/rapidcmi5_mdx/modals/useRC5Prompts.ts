@@ -41,8 +41,8 @@ export const useRC5Prompts = () => {
         id: null,
         name: null,
         meta: {
-          title: 'Delete All',
-          message: 'Are you sure you want to delete all slides?',
+          title: 'Удалить все',
+          message: 'Вы уверены, что хотите удалить все слайды?',
         },
       }),
     );

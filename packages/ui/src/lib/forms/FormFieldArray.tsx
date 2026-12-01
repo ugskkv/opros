@@ -796,7 +796,7 @@ export function FormFieldArray({
                   arrow
                   enterDelay={0}
                   enterNextDelay={0}
-                  title={'Reorder'}
+                  title={'Изменить порядок'}
                   placement="bottom"
                 >
                   <span>
@@ -836,7 +836,7 @@ export function FormFieldArray({
                   arrow
                   enterDelay={0}
                   enterNextDelay={0}
-                  title={fields.length > 0 ? 'Delete All' : ''}
+                  title={fields.length > 0 ? 'Удалить все' : ''}
                   placement="bottom"
                 >
                   <span>
@@ -1106,12 +1106,12 @@ export function FormFieldArray({
         {isPromptDelete && (
           <ModalDialog
             testId="prompt-delete"
-            buttons={['Cancel', 'Delete']}
+            buttons={['Отмена', 'Удалить']}
             dialogProps={{
               open: isPromptDelete,
             }}
-            message="Delete all of the entries?"
-            title="Delete All"
+            message="Удалить все записи"
+            title="Удалить все"
             handleAction={(buttonIndex: number) => {
               setIsPromptDelete(false);
               if (buttonIndex === 1) {
