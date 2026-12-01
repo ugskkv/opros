@@ -32,7 +32,7 @@ export const InsertImage = ({ isDrawer }: { isDrawer?: boolean }) => {
     <>
       {isDrawer ? (
         <ButtonMinorUi
-          title="Insert Image"
+          title="Вставить изображение"
           aria-label="insert-image"
           startIcon={
             <>
@@ -63,7 +63,7 @@ export const InsertImage = ({ isDrawer }: { isDrawer?: boolean }) => {
         </ButtonMinorUi>
       ) : (
         <MUIButtonWithTooltip
-          title="Insert Image"
+          title="Вставить изображение"
           aria-label="insert-image"
           onClick={() => {
             openNewImageDialog();

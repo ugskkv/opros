@@ -152,10 +152,10 @@ export function QuizQuestionsFieldGroup(props: fieldGroupProps) {
       <Grid size={12}>
         <FormControlTextField
           control={control}
-          placeholder="Question"
+                    placeholder="Вопрос"
           multiline
           name={`${indexedArrayField}.question`}
-          label="Question"
+          label="Вопрос"
           error={Boolean(indexedErrors?.question)}
           helperText={indexedErrors?.question?.message}
           readOnly={crudType === FormCrudType.view}
@@ -169,7 +169,7 @@ export function QuizQuestionsFieldGroup(props: fieldGroupProps) {
             <FormControlCheckboxField
               control={control}
               name={`${indexedArrayField}.typeAttributes.shuffleAnswers`}
-              label="Shuffle Answer Order"
+              label="Перемешать порядок ответов"
             />
           </Grid>
           <Grid size={11}>
@@ -196,7 +196,7 @@ export function QuizQuestionsFieldGroup(props: fieldGroupProps) {
                     : false,
               }}
               isExpandable={true}
-              title="Options *"
+              title="Варианты *"
               {...formProps}
             />
           </Grid>
@@ -208,16 +208,16 @@ export function QuizQuestionsFieldGroup(props: fieldGroupProps) {
             control={control}
             name={`${indexedArrayField}.typeAttributes.correctAnswer`}
             required
-            label="Correct Answer"
+            label="Правильный ответ"
             error={Boolean(indexedErrors?.typeAttributes?.correctAnswer)}
             helperText={indexedErrors?.typeAttributes?.correctAnswer?.message}
             readOnly={crudType === FormCrudType.view}
           >
-            <MenuItem key={'true'} value={'True'}>
-              True
+                        <MenuItem key={'true'} value={'True'}>
+              Верно
             </MenuItem>
             <MenuItem key={'false'} value={'False'}>
-              False
+              Неверно
             </MenuItem>
           </FormControlSelectField>
         </Grid>
@@ -229,10 +229,10 @@ export function QuizQuestionsFieldGroup(props: fieldGroupProps) {
           <Grid size={11}>
             <FormControlTextField
               control={control}
-              placeholder="Answer"
+                            placeholder="Ответ"
               multiline
               name={`${indexedArrayField}.typeAttributes.correctAnswer`}
-              label="Answer"
+              label="Ответ"
               error={Boolean(indexedErrors?.typeAttributes?.correctAnswer)}
               helperText={indexedErrors?.typeAttributes?.correctAnswer?.message}
               readOnly={crudType === FormCrudType.view}
@@ -263,9 +263,9 @@ export function QuizQuestionsFieldGroup(props: fieldGroupProps) {
               option: '',
               response: '',
             }}
-            deleteTooltip="Delete Match"
+                        deleteTooltip="Удалить пару"
             isExpandable={true}
-            title="Matches *"
+            title="Соответствия *"
             {...formProps}
           />
         </Box>
@@ -277,7 +277,7 @@ export function QuizQuestionsFieldGroup(props: fieldGroupProps) {
             control={control}
             name={`${indexedArrayField}.type`}
             required
-            label="Question Type"
+            label="Тип вопроса"
             error={Boolean(indexedErrors?.type)}
             helperText={indexedErrors?.type?.message}
             readOnly={crudType === FormCrudType.view}
@@ -295,7 +295,7 @@ export function QuizQuestionsFieldGroup(props: fieldGroupProps) {
           control={control}
           name={`${indexedArrayField}.typeAttributes.grading`}
           required
-          label="Response Type"
+          label="Тип ответа"
           error={Boolean(indexedErrors?.typeAttributes?.grading)}
           helperText={indexedErrors?.typeAttributes?.grading?.message}
           readOnly={
@@ -329,10 +329,10 @@ export function QuizQuestionsFieldGroup(props: fieldGroupProps) {
               startIcon={<BookmarkAddIcon fontSize="small" />}
               disabled={!isQuestionValid}
             >
-              Add to Quiz Bank
+                            Добавить в банк вопросов
             </ButtonModalMinorUi>
 
-            <ButtonInfoField message="Adding questions to the Quiz Bank allows you to reuse them in future quizzes, lessons, and courses." />
+            <ButtonInfoField message="Добавление вопросов в банк позволяет повторно использовать их в будущих тестах, уроках и курсах." />
           </Stack>
         </Grid>
       )}
@@ -391,7 +391,7 @@ function QuestionOptionsFieldGroup(props: optionFieldGroupProps) {
       <Grid size={9}>
         <FormControlTextField
           control={control}
-          placeholder="Enter Option"
+                    placeholder="Введите вариант"
           multiline
           name={`${indexedArrayField}.text`}
           error={Boolean(indexedErrors?.text)}
@@ -404,7 +404,7 @@ function QuestionOptionsFieldGroup(props: optionFieldGroupProps) {
         <FormControlCheckboxField
           control={control}
           name={`${indexedArrayField}.correct`}
-          label="Correct"
+          label="Правильный"
           checkboxProps={{
             disabled: crudType === FormCrudType.view,
           }}
@@ -432,9 +432,9 @@ function QuestionMatchingFieldGroup(props: fieldGroupProps) {
       <Grid size={6}>
         <FormControlTextField
           control={control}
-          placeholder="Enter Option"
+                    placeholder="Введите вариант"
           multiline
-          label="Option"
+          label="Вариант"
           name={`${indexedArrayField}.option`}
           error={Boolean(indexedErrors?.text)}
           helperText={indexedErrors?.text?.message}
@@ -445,10 +445,10 @@ function QuestionMatchingFieldGroup(props: fieldGroupProps) {
       <Grid size={6}>
         <FormControlTextField
           control={control}
-          placeholder="Enter Correct Match"
+                    placeholder="Введите правильное соответствие"
           multiline
           name={`${indexedArrayField}.response`}
-          label="Match"
+          label="Соответствие"
           error={Boolean(indexedErrors?.response)}
           helperText={indexedErrors?.response?.message}
           readOnly={crudType === FormCrudType.view}

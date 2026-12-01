@@ -123,9 +123,9 @@ function QuestionMultipleChoice({
           variant="body2"
           color="text.primary"
         >
-          {isCorrect
-            ? 'Your Answer is Correct'
-            : `The Correct Answer is ${theCorrectAnswer}`}
+                    {isCorrect
+            ? 'Ваш ответ верен'
+            : `Правильный ответ: ${theCorrectAnswer}`}
         </Typography>
       )}
     </div>

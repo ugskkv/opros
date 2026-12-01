@@ -62,8 +62,8 @@ function TagInput({
       <TextField
         fullWidth
         size="small"
-        label="Tags — press Enter to add"
-        placeholder="Add tag..."
+                label="Теги — нажмите Enter, чтобы добавить"
+        placeholder="Добавить тег..."
         value={tagInput}
         onChange={(e) => setTagInput(e.target.value)}
         onKeyDown={handleTagKeyDown}
@@ -106,8 +106,8 @@ export function AddToQuizBankForm({
     public: yup.boolean(),
     tags: yup
       .array()
-      .of(yup.string().trim().max(50, 'Each tag must be 50 characters or less'))
-      .max(20, 'You can add up to 20 tags'),
+            .of(yup.string().trim().max(50, 'Каждый тег должен быть не длиннее 50 символов'))
+      .max(20, 'Можно добавить не более 20 тегов'),
   });
 
   const doAction = async (data: { public?: boolean; tags?: string[] }) => {
@@ -134,7 +134,7 @@ export function AddToQuizBankForm({
             }}
           >
             <Typography variant="h4" fontWeight={600} mb={1}>
-              Question: {question.question}
+              Вопрос: {question.question}
             </Typography>
             <Stack direction="row" alignItems="center" spacing={1} mb={0.75}>
               <QuestionTypeChip type={question.type} />
@@ -153,8 +153,8 @@ export function AddToQuizBankForm({
           <FormControlCheckboxField
             control={control}
             name="public"
-            label="Public"
-            infoText="Public questions can be seen and used by other course authors."
+                        label="Публичный"
+            infoText="Публичные вопросы могут видеть и использовать другие авторы курсов."
           />
         </Grid>
       </>
@@ -169,11 +169,11 @@ export function AddToQuizBankForm({
             public: true,
           }}
           doAction={doAction}
-          formTitle="Add to Quiz Bank"
+          formTitle="Добавить в банк вопросов"
           getFormFields={getFormFields}
           instructions=""
-          submitButtonText="Add to Bank"
-          successToasterMessage="Question Added to Quiz Bank"
+                    submitButtonText="Добавить в банк"
+          successToasterMessage="Вопрос добавлен в банк"
           onClose={closeModal}
           onCancel={closeModal}
           validationSchema={validationSchema}

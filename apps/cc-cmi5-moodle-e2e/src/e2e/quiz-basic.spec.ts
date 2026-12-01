@@ -44,9 +44,9 @@ test.describe('test basic quiz  @quizzes', () => {
       timeout: 15_000,
     });
 
-    await slideContent.getByPlaceholder('Your Answer...').fill('blue');
+    await slideContent.getByPlaceholder('Ваш ответ...').fill('blue');
 
-    const submitButton = slideContent.getByRole('button', { name: 'Submit' });
+    const submitButton = slideContent.getByRole('button', { name: 'Отправить' });
     await expect(submitButton).toBeEnabled();
     await submitButton.click();
 
@@ -54,14 +54,14 @@ test.describe('test basic quiz  @quizzes', () => {
     // over the slide. Dismiss it (staying on the slide) before asserting.
     await dismissUnitResultDialog(player);
 
-    await expect(slideContent.getByText('Your Score: 100%')).toBeVisible({
+    await expect(slideContent.getByText('Ваш результат: 100%')).toBeVisible({
       timeout: 15_000,
     });
     await expect(
-      slideContent.getByRole('button', { name: 'Review Answers' }),
+      slideContent.getByRole('button', { name: 'Проверить ответы' }),
     ).toBeVisible();
     await expect(
-      slideContent.getByRole('button', { name: 'Try Again' }),
+      slideContent.getByRole('button', { name: 'Попробовать снова' }),
     ).toBeVisible();
   });
 
@@ -75,9 +75,9 @@ test.describe('test basic quiz  @quizzes', () => {
       timeout: 15_000,
     });
 
-    await slideContent.getByPlaceholder('Your Answer...').fill('red');
+    await slideContent.getByPlaceholder('Ваш ответ...').fill('red');
 
-    const submitButton = slideContent.getByRole('button', { name: 'Submit' });
+    const submitButton = slideContent.getByRole('button', { name: 'Отправить' });
     await expect(submitButton).toBeEnabled();
     await submitButton.click();
 
@@ -85,11 +85,11 @@ test.describe('test basic quiz  @quizzes', () => {
     // too (titled "Unit complete" rather than "Unit passed").
     await dismissUnitResultDialog(player);
 
-    await expect(slideContent.getByText('Your Score: 0%')).toBeVisible({
+    await expect(slideContent.getByText('Ваш результат: 0%')).toBeVisible({
       timeout: 15_000,
     });
     await expect(
-      slideContent.getByRole('button', { name: 'Try Again' }),
+      slideContent.getByRole('button', { name: 'Попробовать снова' }),
     ).toBeVisible();
   });
 
@@ -99,19 +99,19 @@ test.describe('test basic quiz  @quizzes', () => {
     await player.getByTestId(QUIZ_SLIDE).click();
 
     const slideContent = player.getByTestId('player-slide-content');
-    await slideContent.getByPlaceholder('Your Answer...').fill('red');
-    await slideContent.getByRole('button', { name: 'Submit' }).click();
+    await slideContent.getByPlaceholder('Ваш ответ...').fill('red');
+    await slideContent.getByRole('button', { name: 'Отправить' }).click();
 
     await dismissUnitResultDialog(player);
 
-    await expect(slideContent.getByText('Your Score: 0%')).toBeVisible({
+    await expect(slideContent.getByText('Ваш результат: 0%')).toBeVisible({
       timeout: 15_000,
     });
 
-    await slideContent.getByRole('button', { name: 'Review Answers' }).click();
+    await slideContent.getByRole('button', { name: 'Проверить ответы' }).click();
 
     await expect(
-      slideContent.getByText('The Correct Answer is blue'),
+      slideContent.getByText('Правильный ответ: blue'),
     ).toBeVisible({ timeout: 15_000 });
   });
 });

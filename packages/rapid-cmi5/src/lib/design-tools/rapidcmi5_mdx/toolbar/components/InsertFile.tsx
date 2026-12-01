@@ -74,7 +74,7 @@ export const InsertFile = ({ isDrawer }: { isDrawer?: boolean }) => {
         </ButtonMinorUi>
       ) : (
         <MUIButtonWithTooltip
-          title="Insert File"
+          title="Вставить файл"
           aria-label="insert-file"
           onClick={() => {
             handleInsert();

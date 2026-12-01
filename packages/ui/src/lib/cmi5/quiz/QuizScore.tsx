@@ -111,7 +111,7 @@ export function QuizScore({
               sx={{ paddingRight: '4px' }}
             />
             <Typography variant="h4">
-              Required Score: {quiz.passingScore}%
+              Проходной балл: {quiz.passingScore}%
             </Typography>
           </Stack>
         )}
@@ -129,7 +129,7 @@ export function QuizScore({
             sx={{ paddingRight: '4px' }}
           />
           <Typography color="text.primary" variant="h4">
-            Your Score: {theScore}%
+            Ваш результат: {theScore}%
           </Typography>
           {quiz.completionRequired === QuizCompletionEnum.Passed &&
             quiz.passingScore &&
@@ -138,7 +138,7 @@ export function QuizScore({
                 <SportsScoreIcon color="success" />
 
                 <Typography color="success" variant="h6">
-                  Passed
+                                    Сдано
                 </Typography>
               </>
             )}

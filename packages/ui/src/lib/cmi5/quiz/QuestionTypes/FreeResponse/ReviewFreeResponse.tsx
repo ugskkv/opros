@@ -6,14 +6,14 @@ export default function ReviewFreeResponse(props: ReviewProps) {
   const { getReviewIndication } = useQuizGrader();
   return (
     <div>
-      <p>You answered: </p>
+      <p>Ваш ответ: </p>
 
       <div
         className={`option-rangeos ${getReviewIndication(question, answer)}`}
       >
         <p>{answer}</p>
       </div>
-      <p>Correct Answer: </p>
+      <p>Правильный ответ: </p>
       <div className={`option-rangeos bg-blue-800`}>
         <p>{question.typeAttributes.correctAnswer}</p>
       </div>

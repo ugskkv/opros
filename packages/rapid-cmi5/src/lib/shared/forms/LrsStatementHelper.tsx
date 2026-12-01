@@ -39,7 +39,7 @@ export default function LrsHeaderWithDetails({
         role="button"
       >
         <Tooltip
-          title="Click to see what LRS statements are and why they matter."
+          title="Нажмите, чтобы узнать, что такое операторы LRS и почему они важны."
           arrow
           placement="right"
         >
@@ -57,7 +57,7 @@ export default function LrsHeaderWithDetails({
         </Tooltip>
 
         <Typography variant="subtitle1" sx={{ mr: 1, flexGrow: 1 }}>
-          {activityType} Activity LRS Statements
+          Операторы LRS для активности: {activityType}
         </Typography>
 
         <ExpandMoreIcon
@@ -90,37 +90,37 @@ export default function LrsHeaderWithDetails({
           }}
         >
           <Typography variant="subtitle2" gutterBottom>
-            What is an LRS statement?
+                        Что такое оператор LRS?
           </Typography>
           <Typography variant="body2" sx={{ mb: 1.5 }}>
-            An LRS (Learning Record Store) statement is an xAPI record of a
-            learner&apos;s action, like{' '}
-            <i>“Alice completed Module 1 with score 92%.”</i> These statements
-            help track progress, completions, scores, and time-on-task across
-            systems.
+                        Оператор LRS (Learning Record Store) — это запись xAPI о действии
+            обучающегося, например{' '}
+            <i>«Алиса завершила Модуль 1 с результатом 92%».</i> Такие операторы
+            помогают отслеживать прогресс, завершения, результаты и время
+            выполнения действий в разных системах.
           </Typography>
 
           <Divider sx={{ my: 1.5 }} />
 
           <Typography variant="subtitle2" gutterBottom>
-            Typical statement fields
+                        Типичные поля оператора
           </Typography>
           <Typography variant="body2" component="div">
             <ul style={{ margin: 0, paddingInlineStart: 18 }}>
-              <li>
-                <b>Actor</b>: Who did it (e.g., the learner).
+                            <li>
+                <b>Субъект (Actor)</b>: Кто выполнил действие (например, обучающийся).
               </li>
               <li>
-                <b>Verb</b>: What they did (e.g., “completed”, “answered”).
+                <b>Глагол (Verb)</b>: Что было сделано (например, «завершил», «ответил»).
               </li>
               <li>
-                <b>Object</b>: What it was done to (e.g., an activity or AU).
+                <b>Объект (Object)</b>: К чему относится действие (например, активность или AU).
               </li>
               <li>
-                <b>Result</b>: Outcomes (score, success, duration).
+                <b>Результат (Result)</b>: Итоги (балл, успех, длительность).
               </li>
               <li>
-                <b>Context/Extensions</b>: Extra metadata (e.g., KSAT skills).
+                <b>Контекст/Расширения (Context/Extensions)</b>: Дополнительные метаданные (например, навыки KSAT).
               </li>
             </ul>
           </Typography>
@@ -129,45 +129,45 @@ export default function LrsHeaderWithDetails({
 
           {activityType === RC5ActivityTypeEnum.quiz && (
             <Typography variant="body2" component="div">
-              When a student submits a <b>quiz</b> or <b>capture-the-flag</b>{' '}
-              activity, the CMI5 player sends a separate statement to the LRS
-              for each question. These use the verb ID{' '}
-              <code>http://adlnet.gov/expapi/verbs/answered</code> (commonly
-              shortened to <i>answered</i>).
+                            Когда обучающийся отправляет активность <b>теста</b> или{' '}
+              <b>capture-the-flag</b>, CMI5-проигрыватель отправляет в LRS
+              отдельный оператор для каждого вопроса. Они используют ID глагола{' '}
+              <code>http://adlnet.gov/expapi/verbs/answered</code> (обычно
+              сокращается до <i>answered</i>).
               <br />
               <br />
-              After all question-level statements are recorded, the player sends
-              a summary statement for the overall activity — including the
-              student’s final grade. This consists of an{' '}
-              <b>activityCompleted</b> statement, followed by either an{' '}
-              <b>activityPassed</b> or <b>activityFailed</b> statement.
+              После записи всех операторов уровня вопросов проигрыватель
+              отправляет сводный оператор для всей активности — включая итоговую
+              оценку обучающегося. Он состоит из оператора{' '}
+              <b>activityCompleted</b>, за которым следует оператор{' '}
+              <b>activityPassed</b> или <b>activityFailed</b>.
               <br />
               <br />
-              These final statements include both <b>score data</b> and any{' '}
-              <b>KSATs</b> (Knowledge, Skills, Abilities, and Tasks) associated
-              with the activity.
+              Эти итоговые операторы содержат как <b>данные о баллах</b>, так и
+              связанные с активностью <b>KSAT</b> (знания, навыки, умения и
+              задачи).
               <br />
               <br />
-              <b>Summary of Statements</b>
+              <b>Сводка операторов</b>
               <ul style={{ margin: 0, paddingInlineStart: 18 }}>
                 <li>
-                  <b>answered</b> — sent for each question a student responds
-                  to.
+                  <b>answered</b> — отправляется для каждого вопроса, на который
+                  отвечает обучающийся.
                 </li>
                 <li>
-                  <b>activityCompleted</b> — marks the overall quiz as finished.
+                  <b>activityCompleted</b> — отмечает завершение теста в целом.
                 </li>
                 <li>
-                  <b>activityPassed</b> / <b>activityFailed</b> — indicates
-                  whether the student’s final score met the passing threshold.
+                  <b>activityPassed</b> / <b>activityFailed</b> — указывает,
+                  достиг ли итоговый балл порога сдачи.
                 </li>
                 <li>
-                  <b>terminated</b> — sent when the learner exits the AU
-                  normally (e.g., clicks Exit).
+                  <b>terminated</b> — отправляется при нормальном выходе из AU
+                  (например, по кнопке «Выход»).
                 </li>
                 <li>
-                  <b>abandoned</b> — sent when the session ends without a
-                  normal exit (e.g., browser closed or session timed out).
+                  <b>abandoned</b> — отправляется, когда сеанс завершается без
+                  нормального выхода (например, браузер закрыт или истёк тайм-аут).
                 </li>
               </ul>
             </Typography>

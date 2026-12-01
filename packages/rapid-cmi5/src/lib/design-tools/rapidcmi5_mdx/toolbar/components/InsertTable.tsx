@@ -59,7 +59,7 @@ export const InsertTable = ({ isDrawer }: { isDrawer?: boolean }) => {
     <>
       {isDrawer ? (
         <ButtonMinorUi
-          title="Insert Table"
+          title="Вставить таблицу"
           aria-label="insert-table"
           //startIcon={iconComponentFor('table')}
           startIcon={

@@ -85,7 +85,7 @@ function PrivateBadge() {
   return (
     <Chip
       icon={<LockIcon sx={{ fontSize: '0.75rem !important' }} />}
-      label="Private"
+      label="Приватный"
       size="small"
       variant="outlined"
       sx={{
@@ -254,7 +254,7 @@ export function FormatQuestionOptions({ q }: { q: QuizQuestion }) {
         }}
       >
         <Typography variant="caption" color="error.main" fontWeight={600}>
-          Answer: {typeAttributes.correctAnswer}
+          Ответ: {typeAttributes.correctAnswer}
         </Typography>
       </Box>
     );
@@ -265,9 +265,9 @@ export function FormatQuestionOptions({ q }: { q: QuizQuestion }) {
       variant="caption"
       sx={{ fontStyle: 'italic', color: 'text.secondary' }}
     >
-      {typeAttributes.correctAnswer
-        ? `Answer: ${typeAttributes.correctAnswer}`
-        : '(open-ended)'}
+            {typeAttributes.correctAnswer
+        ? `Ответ: ${typeAttributes.correctAnswer}`
+        : '(открытый ответ)'}
     </Typography>
   );
 }
@@ -317,7 +317,7 @@ export default function QuestionCard({
       await onDelete(q.uuid);
       setConfirmOpen(false);
     } catch {
-      setDeleteError('Failed to delete question. Please try again.');
+      setDeleteError('Не удалось удалить вопрос. Попробуйте снова.');
     } finally {
       setIsDeleting(false);
     }
@@ -329,7 +329,7 @@ export default function QuestionCard({
         <DeleteDialog
           confirmOpen={confirmOpen}
           closeConfirm={closeConfirm}
-          objectType="Question"
+          objectType="вопрос"
           confirmWord={CONFIRM_WORD}
           itemLabel={q.question}
           onConfirm={handleConfirmDelete}
@@ -443,7 +443,7 @@ export default function QuestionCard({
 
               {/* Delete button — only for the question's author */}
               {onDelete && q.author === currentUser && (
-                <Tooltip title="Delete from bank">
+                <Tooltip title="Удалить из банка">
                   <IconButton
                     size="small"
                     onClick={openConfirm}
@@ -476,12 +476,12 @@ export default function QuestionCard({
             >
               {q.dateCreated && (
                 <Typography variant="caption" color="text.secondary">
-                  Created: {new Date(q.dateCreated).toLocaleDateString()}
+                  Создано: {new Date(q.dateCreated).toLocaleDateString()}
                 </Typography>
               )}
               {q.dateEdited && (
                 <Typography variant="caption" color="text.secondary">
-                  Edited: {new Date(q.dateEdited).toLocaleDateString()}
+                  Изменено: {new Date(q.dateEdited).toLocaleDateString()}
                 </Typography>
               )}
             </Box>

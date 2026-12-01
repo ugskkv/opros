@@ -145,7 +145,7 @@ export const InsertQuotes = ({ isDrawer }: { isDrawer?: boolean }) => {
     <>
       {isDrawer ? (
         <ButtonMinorUi
-          title="Insert Tabs"
+                    title="Вставить цитаты"
           aria-label="insert-tabs"
           startIcon={
             <>
@@ -174,11 +174,11 @@ export const InsertQuotes = ({ isDrawer }: { isDrawer?: boolean }) => {
             selectLayout();
           }}
         >
-          Quotes
+                    Цитаты
         </ButtonMinorUi>
       ) : (
         <MUIButtonWithTooltip
-          title="Insert Quotes"
+          title="Вставить цитаты"
           aria-label="insert-quotes"
           onClick={() => {
             selectLayout();

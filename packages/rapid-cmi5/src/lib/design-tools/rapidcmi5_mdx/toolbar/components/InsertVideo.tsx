@@ -26,7 +26,7 @@ export const InsertVideo = ({ isDrawer }: { isDrawer?: boolean }) => {
     <>
       {isDrawer ? (
         <ButtonMinorUi
-          title="Insert Video"
+          title="Вставить видео"
           aria-label="insert-video"
           startIcon={
             <>
@@ -57,7 +57,7 @@ export const InsertVideo = ({ isDrawer }: { isDrawer?: boolean }) => {
         </ButtonMinorUi>
       ) : (
         <MUIButtonWithTooltip
-          title="Insert Video"
+          title="Вставить видео"
           aria-label="insert-video"
           onClick={() => {
             openNewVideoDialog();

@@ -39,10 +39,10 @@ function TrueFalse({
         <div
           className={`p-1 px-6 my-4 rounded-xl hover:bg-blue-600 
           cursor-pointer
-          ${currentAnswer === 'true' ? 'bg-blue-600' : 'bg-blue-900'}
+                    ${currentAnswer === 'true' ? 'bg-blue-600' : 'bg-blue-900'}
           `}
         >
-          True
+          Верно
         </div>
       </label>
 
@@ -74,10 +74,10 @@ function TrueFalse({
         <div
           className={`p-1 px-6 my-4 rounded-xl hover:bg-blue-600 
       cursor-pointer
-      ${currentAnswer === 'false' ? 'bg-blue-600' : 'bg-blue-900'}
+            ${currentAnswer === 'false' ? 'bg-blue-600' : 'bg-blue-900'}
       `}
         >
-          False
+          Неверно
         </div>
       </label>
 
@@ -88,9 +88,9 @@ function TrueFalse({
           variant="body2"
           color="text.primary"
         >
-          {isCorrect
-            ? 'Your Answer is Correct'
-            : `The Correct Answer is ${correctAnswer}`}
+                    {isCorrect
+            ? 'Ваш ответ верен'
+            : `Правильный ответ: ${correctAnswer}`}
         </Typography>
       )}
     </div>

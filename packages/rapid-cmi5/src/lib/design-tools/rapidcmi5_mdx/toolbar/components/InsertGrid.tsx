@@ -126,7 +126,7 @@ export const InsertGrid = ({ isDrawer }: { isDrawer?: boolean }) => {
     <>
       {isDrawer ? (
         <ButtonMinorUi
-          title="Insert Layout Grid"
+          title="Вставить сетку макета"
           aria-label="insert-layout"
           startIcon={
             <>
@@ -159,7 +159,7 @@ export const InsertGrid = ({ isDrawer }: { isDrawer?: boolean }) => {
         </ButtonMinorUi>
       ) : (
         <MUIButtonWithTooltip
-          title="Insert Layout Grid"
+          title="Вставить сетку макета"
           aria-label="insert-layout-grid"
           onClick={() => {
             insertAtSelection();

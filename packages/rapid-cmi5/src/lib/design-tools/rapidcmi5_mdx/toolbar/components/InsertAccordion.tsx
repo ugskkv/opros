@@ -95,7 +95,7 @@ export const InsertAccordion = ({ isDrawer }: { isDrawer?: boolean }) => {
     <>
       {isDrawer ? (
         <ButtonMinorUi
-          title="Insert Accordion"
+          title="Вставить аккордеон"
           aria-label="insert-accordion"
           startIcon={
             <>
@@ -128,7 +128,7 @@ export const InsertAccordion = ({ isDrawer }: { isDrawer?: boolean }) => {
         </ButtonMinorUi>
       ) : (
         <MUIButtonWithTooltip
-          title="Insert Accordion"
+          title="Вставить аккордеон"
           aria-label="insert-accordion"
           onClick={() => {
             insertAtSelection();

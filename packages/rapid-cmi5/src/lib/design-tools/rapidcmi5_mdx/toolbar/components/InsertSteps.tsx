@@ -82,7 +82,7 @@ export const InsertSteps = ({ isDrawer }: { isDrawer?: boolean }) => {
     <>
       {isDrawer ? (
         <ButtonMinorUi
-          title="Insert Steps"
+          title="Вставить шаги"
           aria-label="insert-steps"
           startIcon={
             <>
@@ -114,7 +114,7 @@ export const InsertSteps = ({ isDrawer }: { isDrawer?: boolean }) => {
         </ButtonMinorUi>
       ) : (
         <MUIButtonWithTooltip
-          title="Insert Steps"
+          title="Вставить шаги"
           aria-label="insert-steps"
           onClick={() => {
             insertAtSelection();

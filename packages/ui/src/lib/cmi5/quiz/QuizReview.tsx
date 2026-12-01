@@ -36,7 +36,7 @@ export default function QuizReview({
           {/* header row */}
           <Stack direction="row" sx={{ alignItems: 'center' }}>
             <Typography variant="h4" sx={{ padding: '8px' }}>
-              Review Answers
+            Проверить ответы
             </Typography>
             <div style={{ flexGrow: 1 }} />
             <IconButton
@@ -49,7 +49,7 @@ export default function QuizReview({
                 arrow
                 enterDelay={200}
                 enterNextDelay={500}
-                title="Close"
+                title="Закрыть"
                 placement="bottom"
               >
                 <CloseIcon color="inherit" />
@@ -121,7 +121,7 @@ export default function QuizReview({
                         arrow
                         enterDelay={200}
                         enterNextDelay={500}
-                        title="View Question"
+                        title="Просмотреть вопрос"
                         placement="bottom"
                       >
                         <EditIcon color="inherit" />

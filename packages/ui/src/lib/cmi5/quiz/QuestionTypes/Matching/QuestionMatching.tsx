@@ -97,7 +97,7 @@ function Matching({
               <SelectorMainUi
                 allowItemWrapping={true}
                 disabled={isGraded}
-                label="Select Correct Match"
+                label="Выберите правильное соответствие"
                 defaultValue={selectedAnswers[index] || ''}
                 options={answers}
                 onSelect={(newValue: string) => {
@@ -119,7 +119,7 @@ function Matching({
               variant="body2"
               color="text.primary"
             >
-              Your Answer is Correct
+                            Ваш ответ верен
             </Typography>
           ) : (
             <>
@@ -129,7 +129,7 @@ function Matching({
                 variant="body2"
                 color="palette.grey.50"
               >
-                The Correct Answers are:
+                                Правильные ответы:
               </Typography>
               {pairs.map((p) => (
                 <Typography

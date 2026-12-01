@@ -30,7 +30,7 @@ export const InsertCodeBlock = ({ isDrawer }: { isDrawer?: boolean }) => {
     <>
       {isDrawer ? (
         <ButtonMinorUi
-          title="Insert Code Block"
+          title="Вставить блок кода"
           aria-label="insert-code-block"
           startIcon={
             <>
@@ -61,7 +61,7 @@ export const InsertCodeBlock = ({ isDrawer }: { isDrawer?: boolean }) => {
         </ButtonMinorUi>
       ) : (
         <MUIButtonWithTooltip
-          title="Insert Code Block"
+          title="Вставить блок кода"
           aria-label="insert-code-block"
           onClick={() => {
             insertCodeBlock({});

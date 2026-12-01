@@ -70,8 +70,8 @@ export function AuQuiz({
     isAuthenticated,
     isTestMode,
   } = auProps;
-  const noneFound =
-    'During a lesson, questions appear here. There are currently no questions in this quiz.';
+    const noneFound =
+    'Во время урока вопросы появляются здесь. В этом тесте пока нет вопросов.';
   const [currentQuestion, setCurrentQuestion] = useState(0);
   const [allAnswers, setAllAnswers] = useState<AnswerType[]>(
     Array(content.questions.length).fill(null),
@@ -399,7 +399,7 @@ export function AuQuiz({
           >
             <CircularProgress />
             <Typography variant="body1" sx={{ marginTop: 2 }}>
-              Loading quiz...
+              Загрузка теста...
             </Typography>
           </Box>
         )}
@@ -432,7 +432,7 @@ export function AuQuiz({
                         arrow
                         enterDelay={200}
                         enterNextDelay={500}
-                        title="Find Question"
+                        title="Найти вопрос"
                         placement="bottom"
                       >
                         <>
@@ -451,7 +451,7 @@ export function AuQuiz({
                           arrow
                           enterDelay={200}
                           enterNextDelay={500}
-                          title="Reset"
+                                                    title="Сбросить"
                           placement="bottom"
                         >
                           <RestartAltIcon />
@@ -480,7 +480,7 @@ export function AuQuiz({
                       }
                       onClick={handlePrevQuestion}
                       disabled={currentQuestion <= 0 ? true : false}
-                      tooltip="Previous Question"
+                      tooltip="Предыдущий вопрос"
                     ></ButtonMinorUi>
 
                     <ButtonMinorUi
@@ -492,7 +492,7 @@ export function AuQuiz({
                       }
                       sxProps={{ marginLeft: '4px' }}
                       startIcon={null}
-                      tooltip="Next Question"
+                      tooltip="Следующий вопрос"
                       endIcon={
                         <ArrowForwardIosIcon
                           color="primary"
@@ -510,7 +510,7 @@ export function AuQuiz({
                       sxProps={{ maxWidth: '180px' }}
                       onClick={submitQuiz}
                     >
-                      Submit
+                    Отправить
                     </ButtonMainUi>
                   )}
                   {isSubmitted && (
@@ -519,7 +519,7 @@ export function AuQuiz({
                       startIcon={<RestartAltIcon />}
                       onClick={handleReset}
                     >
-                      Retake
+                    Пройти заново
                     </ButtonMainUi>
                   )}
                 </div>
@@ -557,14 +557,14 @@ export function AuQuiz({
                   startIcon={<SavedSearchIcon />}
                   onClick={reviewAnswers}
                 >
-                  Review Answers
+                Проверить ответы
                 </ButtonMainUi>
                 <ButtonMainUi
                   sxProps={{ maxWidth: '180px' }}
                   startIcon={<RestartAltIcon />}
                   onClick={handleReset}
                 >
-                  Try Again
+                Попробовать снова
                 </ButtonMainUi>
               </Stack>
             )}

@@ -24,11 +24,11 @@ export function QuizBankSearchForm({
     <DynamicModal<QuestionBankApi>
       open={true}
       onClose={closeModal}
-      title="Quiz Bank Search"
-      itemLabel="question"
-      searchPlaceholder="Search question bank..."
-      emptyTitle="No questions"
-      emptyDescription="Add to the question bank to get started"
+            title="Поиск по банку вопросов"
+      itemLabel="вопрос"
+      searchPlaceholder="Искать в банке вопросов..."
+      emptyTitle="Нет вопросов"
+      emptyDescription="Добавьте вопросы в банк, чтобы начать"
       multiSelect={true}
       fetchItems={(search, limit, offset) => {
         const questionType =

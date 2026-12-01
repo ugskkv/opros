@@ -14,7 +14,7 @@ export const InsertYoutube = ({ isDrawer }: { isDrawer?: boolean }) => {
     <>
       {isDrawer ? (
         <ButtonMinorUi
-          title="Insert YouTube Video"
+          title="Вставить видео с YouTube"
           aria-label="insert-youtube"
           startIcon={
             <>
@@ -43,7 +43,7 @@ export const InsertYoutube = ({ isDrawer }: { isDrawer?: boolean }) => {
         </ButtonMinorUi>
       ) : (
         <MUIButtonWithTooltip
-          title="Insert YouTube Video"
+          title="Вставить видео с YouTube"
           aria-label="insert-youtube"
           onClick={() => setDialogOpen(true)}
         >

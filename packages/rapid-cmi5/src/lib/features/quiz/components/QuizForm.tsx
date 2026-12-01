@@ -88,11 +88,11 @@ export const QuizForm = ({
     moveOnCriteria: ENUM_GROUP(MoveOnCriteriaEnum, true),
     passingScore: yup
       .number()
-      .typeError('Must be an integer')
+      .typeError('Должно быть целым числом')
       .required(REQUIRED_ERROR)
-      .integer('Must be an integer')
-      .min(0, 'There is a minimum value of 0')
-      .max(100, 'There is a maximum value of 100'),
+      .integer('Должно быть целым числом')
+      .min(0, 'Минимальное значение — 0')
+      .max(100, 'Максимальное значение — 100'),
     ksats: yup.array().of(
       yup.object().optional().shape({
         element_identifier: REQUIRED_ENTRY,
@@ -199,9 +199,9 @@ export const QuizForm = ({
         <Grid size={3}>
           <FormControlTextField
             control={control}
-            placeholder="Activity Id"
+            placeholder="Идентификатор активности"
             name={'cmi5QuizId'}
-            label="Activity Id"
+            label="Идентификатор активности"
             error={Boolean(errors?.cmi5QuizId)}
             helperText={errors?.cmi5QuizId?.message}
             readOnly={crudType === FormCrudType.view}
@@ -216,7 +216,7 @@ export const QuizForm = ({
             error={Boolean(errors?.passingScore)}
             helperText={errors?.passingScore?.message}
             name={'passingScore'}
-            label="Passing %"
+            label="Проходной %"
             readOnly={crudType === FormCrudType.view}
             required
           />
@@ -226,7 +226,7 @@ export const QuizForm = ({
             control={control}
             name={'moveOnCriteria'}
             required
-            label="Move On Criteria"
+            label="Критерий перехода"
             error={Boolean(errors?.moveOnCriteria)}
             helperText={errors?.moveOnCriteria?.message}
             readOnly={crudType === FormCrudType.view}
@@ -241,9 +241,9 @@ export const QuizForm = ({
         <Grid size={11}>
           <FormControlTextField
             control={control}
-            placeholder="Title"
+            placeholder="Заголовок"
             name={'title'}
-            label="Title"
+            label="Заголовок"
             error={Boolean(errors?.title)}
             helperText={errors?.title?.message}
             readOnly={crudType === FormCrudType.view}
@@ -279,7 +279,7 @@ export const QuizForm = ({
                       onClick={() => setIsSearchBankOpen(true)}
                       startIcon={<SearchIcon fontSize="small" />}
                     >
-                      Quiz Bank
+                    Банк вопросов
                     </ButtonModalMinorUi>,
                   ]
                 : []
@@ -302,10 +302,10 @@ export const QuizForm = ({
             }}
             defaultIsExpanded={false}
             defaultSingleItemView={true}
-            deleteTooltip="Delete Question"
+            deleteTooltip="Удалить вопрос"
             expandId={`questions`}
             isExpandable={true}
-            title="Questions"
+            title="Вопросы"
             formMethods={formMethods}
             onReorderEntry={handleReorderQuestions}
           />
@@ -337,16 +337,16 @@ export const QuizForm = ({
         dataCache={defaultFormData}
         titleEndChildren={deleteButton}
         doAction={onSaveAction}
-        formTitle={activityType === RC5ActivityTypeEnum.quiz ? 'Quiz' : 'CTF'}
+        formTitle={activityType === RC5ActivityTypeEnum.quiz ? 'Тест' : 'CTF'}
         formWidth={null}
         formSxProps={{ width: '100%', flexGrow: 1, ...innerSx, margin: 0 }}
         getFormFields={getFormFields}
-        loadingButtonText="Saving"
+        loadingButtonText="Сохранение"
         shouldAutoSave={true}
         shouldCheckIsDirty={true}
         shouldDisplaySave={false}
         showPaper={false}
-        submitButtonText="Save"
+        submitButtonText="Сохранить"
         validationSchema={validationSchema}
       />
     </FormControlUIProvider>

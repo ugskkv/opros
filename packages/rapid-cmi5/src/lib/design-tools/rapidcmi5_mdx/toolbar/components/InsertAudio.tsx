@@ -22,7 +22,7 @@ export const InsertAudio = ({ isDrawer }: { isDrawer?: boolean }) => {
     <>
       {isDrawer ? (
         <ButtonMinorUi
-          title="Insert Audio"
+          title="Вставить аудио"
           aria-label="insert-audio"
           startIcon={
             <>
@@ -53,7 +53,7 @@ export const InsertAudio = ({ isDrawer }: { isDrawer?: boolean }) => {
         </ButtonMinorUi>
       ) : (
         <MUIButtonWithTooltip
-          title="Insert Audio"
+          title="Вставить аудио"
           aria-label="insert-audio"
           onClick={() => {
             openNewAudioDialog();

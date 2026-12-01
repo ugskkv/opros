@@ -51,26 +51,26 @@ export const activitiesTable = `<table style="border-collapse: separate; ">
   </colgroup>
   <thead>
     <tr>
-      <th style="${borderStyle}${borderRightStyle}">Activity</th>
-      <th style="${borderStyle}">Description</th>
+            <th style="${borderStyle}${borderRightStyle}">Активность</th>
+      <th style="${borderStyle}">Описание</th>
     </tr>
   </thead>
   <tbody>
     <tr>
       <td style="${borderStyle}${borderRightStyle}">${flagSvg}Capture The Flag</td>
-      <td style="${paddingStyle}${borderStyle}">Participants solve independent challenges across several categories to “capture flags.”</td>
+      <td style="${paddingStyle}${borderStyle}">Участники решают независимые задачи из нескольких категорий, чтобы «захватить флаги».</td>
     </tr>
     <tr>
       <td style="${borderStyle}${borderRightStyle}">${codeSvg}CodeRunner</td>
-      <td style="${paddingStyle}${borderStyle}">Hands-on coding and execution environment that allows participants to write and run code inside an isolated sandbox without requiring local setup.</td>
+      <td style="${paddingStyle}${borderStyle}">Практическая среда для написания и выполнения кода в изолированной песочнице без необходимости локальной настройки.</td>
     </tr>
     <tr >
-      <td style="${borderStyle}${borderRightStyle}">${quizSvg}Quiz</td>
-      <td style="${paddingStyle}${borderStyle}">Structured assessment tool used to measure participant understanding of course material.</td>
+      <td style="${borderStyle}${borderRightStyle}">${quizSvg}Тест</td>
+      <td style="${paddingStyle}${borderStyle}">Структурированный инструмент оценки, используемый для проверки понимания участниками учебного материала.</td>
     </tr>
     <tr>
-      <td style="${borderRightStyle}">${terminalSvg}RangeOS Scenario</td>
-      <td style="${paddingStyle}">A fully interactive cybersecurity simulation delivered through a live cyber range environment, providing structured training content alongside direct console access to systems so participants can perform real-world tasks in a controlled setting. Deploy it as Individual Training, a Class Deployment, or a Team Exercise where multiple participants share access to deployed resources.</td>
+      <td style="${borderRightStyle}">${terminalSvg}Сценарий RangeOS</td>
+      <td style="${paddingStyle}">Полностью интерактивная симуляция по кибербезопасности, предоставляемая в реальной среде киберполигона: структурированный учебный контент вместе с прямым доступом к консоли систем, чтобы участники могли выполнять реальные задачи в контролируемой обстановке. Развертывается как индивидуальное обучение, развертывание для класса или командное упражнение, в котором несколько участников совместно используют развернутые ресурсы.</td>
     </tr>
   </tbody>
 </table>`;

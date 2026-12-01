@@ -138,8 +138,8 @@ function SelectAll({
           variant="body2"
           color="text.primary"
         >
-          {isCorrect ? (
-            'Your Answer is Correct'
+        {isCorrect ? (
+            'Ваш ответ верен'
           ) : (
             <>
               <Typography
@@ -148,7 +148,7 @@ function SelectAll({
                 variant="body2"
                 color="palette.grey.50"
               >
-                The Correct Answers are:
+              Правильные ответы:
               </Typography>
               {options.map((option) => (
                 <>

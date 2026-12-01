@@ -59,7 +59,7 @@ function FreeResponse({
           disabled={isGraded}
           autoComplete="off"
           type="text"
-          placeholder="Your Answer..."
+          placeholder="Ваш ответ..."
           value={userInput}
           name={`question-${currentQuestion}`}
           onChange={handleChange}
@@ -86,7 +86,7 @@ function FreeResponse({
           rows={2}
           multiline={true}
           name={`question-${currentQuestion}`}
-          placeholder="Your Answer..."
+          placeholder="Ваш ответ..."
           value={userInput}
           size="small"
           disabled={isGraded}
@@ -102,9 +102,9 @@ function FreeResponse({
           variant="body2"
           color="text.primary"
         >
-          {isCorrect
-            ? 'Your Answer is Correct'
-            : `The Correct Answer is ${correctAnswer}`}
+                    {isCorrect
+            ? 'Ваш ответ верен'
+            : `Правильный ответ: ${correctAnswer}`}
         </Typography>
       )}
     </div>
