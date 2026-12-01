@@ -188,14 +188,14 @@ export function BlockLibraryDrawer() {
         >
           <WidgetsIcon color="primary" />
 
-          <Typography variant={drawerHeaderVariant} sx={drawerHeaderStyles}>
-            Block Library
+                    <Typography variant={drawerHeaderVariant} sx={drawerHeaderStyles}>
+            Библиотека блоков
           </Typography>
           <Tooltip
             title={
               autoHide
-                ? 'Auto-hide on (click to pin)'
-                : 'Auto-hide off (click to enable)'
+                                ? 'Автоскрытие вкл. (нажмите, чтобы закрепить)'
+                : 'Автоскрытие выкл. (нажмите, чтобы включить)'
             }
           >
             <IconButton
@@ -211,7 +211,7 @@ export function BlockLibraryDrawer() {
               )}
             </IconButton>
           </Tooltip>
-          <IconButton onClick={handleClose} aria-label="Close Block Library">
+          <IconButton onClick={handleClose} aria-label="Закрыть библиотеку блоков">
             <CloseIcon />
           </IconButton>
         </Stack>
@@ -237,7 +237,7 @@ export function BlockLibraryDrawer() {
           </Box>
           <Stack direction="column" spacing={2}>
             <ViewExpander
-              title="Activities"
+              title="Активности"
               titleSxProps={drawerTitleStyles}
               titleVariant={drawerTitleVariant}
               defaultIsExpanded={false}
@@ -267,7 +267,7 @@ export function BlockLibraryDrawer() {
               </Box>
             </ViewExpander>
             <ViewExpander
-              title="Admonitions"
+              title="Предупреждения"
               titleSxProps={drawerTitleStyles}
               titleVariant={drawerTitleVariant}
               defaultIsExpanded={false}
@@ -279,7 +279,7 @@ export function BlockLibraryDrawer() {
               </Box>
             </ViewExpander>
             <ViewExpander
-              title="Layout"
+              title="Макет"
               titleSxProps={drawerTitleStyles}
               titleVariant={drawerTitleVariant}
               defaultIsExpanded={true}
@@ -308,7 +308,7 @@ export function BlockLibraryDrawer() {
               </Stack>
             </ViewExpander>
             <ViewExpander
-              title="Media"
+              title="Медиа"
               titleSxProps={drawerTitleStyles}
               titleVariant={drawerTitleVariant}
               defaultIsExpanded={false}

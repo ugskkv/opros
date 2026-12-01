@@ -22,7 +22,7 @@ export const InsertBlockMenu = () => {
 
   return (
     <MUIButtonWithTooltip
-      title="Block Library"
+      title="Библиотека блоков"
       onClick={handleClick}
       aria-label="Toggle Block Library"
       style={{ color: theme.palette.primary.main }}

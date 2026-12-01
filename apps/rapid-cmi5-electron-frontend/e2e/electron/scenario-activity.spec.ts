@@ -70,13 +70,13 @@ async function openSlideInEditor(window: Page): Promise<void> {
 async function getInsertScenarioButton(window: Page): Promise<Locator> {
   const drawer = window.locator('#block-library');
   if (!(await drawer.isVisible())) {
-    await window.getByRole('button', { name: 'Block Library' }).click();
+    await window.getByRole('button', { name: 'Библиотека блоков' }).click();
   }
   await expect(drawer).toBeVisible();
 
   const scenarioButton = drawer.getByTestId('insert-activity-scenario');
   if (!(await scenarioButton.isVisible())) {
-    await drawer.getByText('Activities', { exact: true }).click();
+    await drawer.getByText('Активности', { exact: true }).click();
   }
   await expect(scenarioButton).toBeVisible();
   return scenarioButton;
@@ -218,7 +218,7 @@ test.describe('Scenario activity form', () => {
       await expect(scenarioButton).toBeDisabled();
       await scenarioButton.hover({ force: true });
       await expect(window.getByRole('tooltip')).toHaveText(
-        'This lesson already has a scenario',
+        'В этом уроке уже есть сценарий',
       );
 
       // switching to Team (SSO) keeps it blocked

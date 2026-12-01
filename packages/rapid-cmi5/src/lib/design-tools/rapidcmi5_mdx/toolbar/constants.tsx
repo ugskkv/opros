@@ -12,12 +12,12 @@ export const MarkdownIconSvg = (aColor?: string) => (
 );
 
 export const insertSelectionInstructions =
-  'Click an item below to add it to the slide. Expand topics for more options.';
+  'Нажмите на элемент ниже, чтобы добавить его на слайд. Разверните разделы, чтобы увидеть больше вариантов.';
 
-export const insertNoSelectionMessage = `Block elements can't be inserted into selections. Click in the content area to insert a cursor.`;
+export const insertNoSelectionMessage = `Блочные элементы нельзя вставить в выделенный фрагмент. Нажмите в области содержимого, чтобы установить курсор.`;
 
 export const insertNoCursorMessage =
-  'Click in the content area to insert a cursor. Then click an item below to add it to the slide';
+  'Нажмите в области содержимого, чтобы установить курсор. Затем нажмите на элемент ниже, чтобы добавить его на слайд';
 
 export const selectionRangeError =
-  'Selection is invalid. Please make sure your cursor is in the content area and try again.';
+  'Выделение недопустимо. Убедитесь, что курсор находится в области содержимого, и повторите попытку.';

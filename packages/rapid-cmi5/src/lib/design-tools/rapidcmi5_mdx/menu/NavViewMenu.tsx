@@ -171,7 +171,7 @@ export const NavViewMenu = ({
             }
           }}
         >
-          <Tooltip arrow placement="right" title="All Projects">
+          <Tooltip arrow placement="right" title="Все проекты">
             <ArrowLeft
               color={iconColor}
               strokeWidth={1.25}
@@ -191,7 +191,7 @@ export const NavViewMenu = ({
             handleNavToDesigner();
           }}
         >
-          <Tooltip arrow placement="right" title="Visual Designer">
+          <Tooltip arrow placement="right" title="Визуальный редактор">
             <PencilRuler
               color={iconColor}
               strokeWidth={1.15}
@@ -216,7 +216,7 @@ export const NavViewMenu = ({
             }
           }}
         >
-          <Tooltip arrow placement="right" title="Course Files">
+          <Tooltip arrow placement="right" title="Файлы курса">
             <Files color={iconColor} strokeWidth={1.15} style={navIconStyle} />
           </Tooltip>
         </IconButton>
@@ -240,10 +240,10 @@ export const NavViewMenu = ({
           <Tooltip
             arrow
             placement="right"
-            title={
+                        title={
               isRepoConnectedToRemote
-                ? 'Version Control'
-                : 'No remote repository configured. Click the settings ⚙️ icon to add a remote.'
+                ? 'Контроль версий'
+                : 'Удалённый репозиторий не настроен. Нажмите значок настроек ⚙️, чтобы добавить удалённый репозиторий.'
             }
           >
             <Stack direction="row">
@@ -289,7 +289,7 @@ export const NavViewMenu = ({
               onOpen={() => setIsToggleTooltipShowing(true)}
               onClose={() => setIsToggleTooltipShowing(false)}
               placement="right"
-              title={isLeftPanelCollapsed ? 'Expand panel' : 'Collapse panel'}
+              title={isLeftPanelCollapsed ? 'Развернуть панель' : 'Свернуть панель'}
               slotProps={{
                 transition: { exit: false },
               }}

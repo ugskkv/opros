@@ -57,7 +57,7 @@ export const SlideMenu = () => {
     // Insert at the next value
     const insertionPoint = currentSlideIndex + 1;
     // Go from index value to actual slide numbering starting at 1
-    const slideTitle = `Slide ${insertionPoint + 1}`;
+    const slideTitle = `Слайд ${insertionPoint + 1}`;
 
     if (!currentAuDir) {
       throw new Error('Current AU Dir has not been set');
@@ -143,7 +143,7 @@ export const SlideMenu = () => {
         <MUIButtonWithTooltip
           disabled={lessonSlides.length <= 1}
           sx={{ color: 'secondary' }}
-          title="Delete Slide"
+          title="Удалить слайд"
           aria-label="delete-slide"
           onClick={() => {
             onDeleteSlide();
@@ -162,7 +162,7 @@ export const SlideMenu = () => {
         <MUIButtonWithTooltip
           disabled={currentSlideIndex <= 0}
           sx={{ color: 'primary' }}
-          title="Previous Slide"
+          title="Предыдущий слайд"
           aria-label="prev-slide"
           onClick={onPrevSlide}
         >
@@ -187,7 +187,7 @@ export const SlideMenu = () => {
         <MUIButtonWithTooltip
           disabled={currentSlideIndex >= lessonSlides.length - 1}
           sx={{ color: 'primary' }}
-          title="Next Slide"
+          title="Следующий слайд"
           aria-label="next-slide"
           onClick={onNextSlide}
         >
@@ -205,7 +205,7 @@ export const SlideMenu = () => {
           data-testid="add-markdown-slide-button"
           disabled={lessonSlides.length < 1}
           sx={{ color: 'secondary' }}
-          title="Add Slide"
+          title="Добавить слайд"
           aria-label="add-markdown-slide"
           onClick={() => onAddSlide()}
         >

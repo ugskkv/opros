@@ -90,7 +90,7 @@ export const InsertActivities = () => {
               disabled={isDisabled}
               tooltip={
                 isDisabled && option === RC5ActivityTypeEnum.scenario
-                  ? 'This lesson already has a scenario'
+                  ? 'В этом уроке уже есть сценарий'
                   : undefined
               }
               sx={{

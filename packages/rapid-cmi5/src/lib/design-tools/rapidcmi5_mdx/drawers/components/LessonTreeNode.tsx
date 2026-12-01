@@ -77,24 +77,24 @@ export enum SlideNodeActionEnum {
  */
 const lessonNodeActions = [
   {
-    tooltip: 'Rename Lesson',
+    tooltip: 'Переименовать урок',
     icon: <EditIcon color="inherit" />,
     hidden: true, // hidden for showing the edit field to rename lesson
   },
   {
-    tooltip: 'Add Slide',
+    tooltip: 'Добавить слайд',
     icon: <NoteAddIcon color="inherit" />,
   },
   {
-    tooltip: 'Rename Lesson',
+    tooltip: 'Переименовать урок',
     icon: <EditIcon color="inherit" />,
   },
   {
-    tooltip: 'Move On Criteria',
+    tooltip: 'Критерий перехода',
     icon: <EmojiEventsIcon color="inherit" />,
   },
   {
-    tooltip: 'Delete Lesson',
+    tooltip: 'Удалить урок',
     icon: <DeleteForeverIcon color="inherit" />,
   },
 ];
@@ -104,16 +104,16 @@ const lessonNodeActions = [
  */
 const slideNodeActions = [
   {
-    tooltip: 'Rename Slide',
+    tooltip: 'Переименовать слайд',
     icon: <EditIcon color="inherit" />,
     hidden: true,
   },
   {
-    tooltip: 'Rename Slide',
+    tooltip: 'Переименовать слайд',
     icon: <EditIcon color="inherit" />,
   },
   {
-    tooltip: 'Delete Slide',
+    tooltip: 'Удалить слайд',
     icon: <DeleteForeverIcon color="inherit" />,
   },
 ];
@@ -457,7 +457,7 @@ export const LessonTreeNode: React.FC<NodeProps> = ({
         {element.type === LessonTreeNodeType.Lesson && (
           <>
             {isCurrentLessonFolder && (
-              <Tooltip title="Add Slide">
+              <Tooltip title="Добавить слайд">
                 <IconButton
                   aria-label="add slide"
                   className="nodrag"
@@ -479,7 +479,7 @@ export const LessonTreeNode: React.FC<NodeProps> = ({
             <ButtonOptions
               optionButton={(handleClick: any, tooltip: string) => {
                 return (
-                  <Tooltip title="Lesson Options">
+                  <Tooltip title="Параметры урока">
                     <span>
                       <IconButton
                         aria-label="lesson options"

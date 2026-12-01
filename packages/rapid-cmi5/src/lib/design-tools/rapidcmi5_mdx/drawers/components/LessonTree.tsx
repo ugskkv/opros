@@ -104,7 +104,7 @@ function LessonTree({
     }
     setMoveOnCriteriaForm(null);
     displayToaster({
-      message: `Move on criteria for AU changed to ${moveOn.replace('-', ' ')}`,
+      message: `Критерий перехода для AU изменён на ${moveOn.replace('-', ' ')}`,
       severity: 'success',
     });
   };
@@ -127,7 +127,7 @@ function LessonTree({
       );
       if (isDuplicate) {
         displayToaster({
-          message: 'A lesson with this name already exists',
+          message: 'Урок с таким именем уже существует',
           severity: 'error',
         });
         return;
@@ -154,7 +154,7 @@ function LessonTree({
           break;
         case LessonNodeActionEnum.AddSlide:
           saveSlide(); //save before navigating away from this slide
-          const slideTitle = `Slide ${element.children.length + 1}`;
+          const slideTitle = `Слайд ${element.children.length + 1}`;
 
           if (!courseData) {
             throw new Error('Course Data object is required');

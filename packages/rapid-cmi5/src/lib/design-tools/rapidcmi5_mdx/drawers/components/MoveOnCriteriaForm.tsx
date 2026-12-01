@@ -20,17 +20,17 @@ import { modal, FormStateType, SelectorMainUi, ModalDialog, FormControlUIProvide
 const moveOnOptionDescriptions = new Map<string, string>([
   [
     'completed',
-    'The Assignable Unit (AU) is satisfied when all content is completed.',
+    'Assignable Unit (AU) считается выполненным, когда весь контент пройден.',
   ],
   [
     'passed',
-    'The Assignable Unit (AU) is satisfied when all content is passed.',
+    'Assignable Unit (AU) считается выполненным, когда весь контент сдан.',
   ],
   [
     'completed-and-passed',
-    'The Assignable Unit (AU) is satisfied when all content is completed and passed.',
+    'Assignable Unit (AU) считается выполненным, когда весь контент пройден и сдан.',
   ],
-  ['not-applicable', 'Not Applicable'],
+  ['not-applicable', 'Не применимо'],
 ]);
 
 export function MoveOnCriteriaForm({
@@ -102,7 +102,7 @@ export function MoveOnCriteriaForm({
         </Grid>
         <Grid size={11.5}>
           <TextField
-            label="Slide dwell time (seconds)"
+            label="Время пребывания на слайде (секунды)"
             type="number"
             size="small"
             fullWidth
@@ -111,8 +111,8 @@ export function MoveOnCriteriaForm({
             error={!isDwellValid}
             helperText={
               isDwellValid
-                ? 'A slide without activities is credited when the learner scrolls to its bottom or stays on it this long. 0 credits it as soon as it is viewed.'
-                : 'Enter a whole number of seconds, 0 or more.'
+                                ? 'Слайд без активностей засчитывается, когда обучающийся прокрутит его до конца или пробудет на нём указанное время. При 0 слайд засчитывается сразу после просмотра.'
+                : 'Введите целое число секунд, 0 или больше.'
             }
             slotProps={{ htmlInput: { min: 0, step: 1 } }}
           />
@@ -134,11 +134,11 @@ export function MoveOnCriteriaForm({
         <MiniForm
           dataCache={{}}
           // doAction={handleCommit}
-          formTitle="Set Move On Criteria"
+          formTitle="Задать критерий перехода"
           getFormFields={getFormFields}
           instructions=""
-          submitButtonText="Save"
-          failToasterMessage="Set MoveOn Criteria for AU Failed"
+          submitButtonText="Сохранить"
+          failToasterMessage="Не удалось задать критерий перехода для AU"
           //successToasterMessage="Changes Set Successfully"
           onClose={onClose}
           onCancel={onCancel}

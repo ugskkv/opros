@@ -83,24 +83,24 @@ export const LessonDrawer = () => {
   const courseActions = useMemo(
     () => [
       {
-        tooltip: 'Rename Course',
+        tooltip: 'Переименовать курс',
         icon: <EditIcon color="inherit" />,
         hidden: true, // hidden for showing the edit field to rename course
         disabled: !currentCourse?.basePath,
       },
       {
-        tooltip: 'Create Course',
+        tooltip: 'Создать курс',
         icon: <AddIcon color="inherit" />,
         disabled: false,
       },
 
       {
-        tooltip: 'Rename Course',
+        tooltip: 'Переименовать курс',
         icon: <EditIcon color="inherit" />,
         disabled: !currentCourse?.basePath,
       },
       {
-        tooltip: 'Publish Course',
+        tooltip: 'Опубликовать курс',
         icon: (
           <Stack direction="row">
             <IosShareIcon />
@@ -109,7 +109,7 @@ export const LessonDrawer = () => {
         disabled: !currentCourse?.basePath,
       },
       {
-        tooltip: 'Delete Course',
+        tooltip: 'Удалить курс',
         icon: <DeleteForeverIcon color="inherit" />,
         disabled: !currentCourse?.basePath,
       },
@@ -190,7 +190,7 @@ export const LessonDrawer = () => {
           marginTop: 0.5,
         }}
       >
-        VISUAL DESIGNER
+        ВИЗУАЛЬНЫЙ РЕДАКТОР
       </Typography>
       <Grid container wrap="wrap">
         <Grid
@@ -217,7 +217,7 @@ export const LessonDrawer = () => {
           />
           <Tooltip
             title={
-              currentRepo ? 'Create Course' : 'Select a repo to create a course'
+              currentRepo ? 'Создать курс' : 'Выберите репозиторий для курса'
             }
           >
             <span>
@@ -260,7 +260,7 @@ export const LessonDrawer = () => {
               marginTop: '6px',
             }}
           >
-            <Tooltip title="Create Lesson">
+            <Tooltip title="Создать урок">
               <span>
                 <IconButton
                   aria-label="create new lesson"
@@ -290,8 +290,8 @@ export const LessonDrawer = () => {
             <Tooltip
               title={
                 currentRepo
-                  ? 'Publish Course'
-                  : 'Publish Not Available. Create a Course.'
+                  ? 'Опубликовать курс'
+                  : 'Публикация недоступна. Создайте курс.'
               }
             >
               <span>
@@ -321,7 +321,7 @@ export const LessonDrawer = () => {
 
             <ButtonOptions
               optionButton={(handleClick: any) => (
-                <Tooltip title="Course Options">
+                <Tooltip title="Параметры курса">
                   <span>
                     <IconButton
                       aria-label="course options"
@@ -360,7 +360,7 @@ export const LessonDrawer = () => {
                 component="nav"
               >
                 <Typography sx={{ marginLeft: '12px' }} variant="caption">
-                  {courseData?.courseTitle || 'No Course Selected'}
+                  {courseData?.courseTitle || 'Курс не выбран'}
                 </Typography>
 
                 {courseActions.map((option: RowAction, index: number) => (
@@ -429,8 +429,7 @@ export const LessonDrawer = () => {
               sx={{ color: 'error.main', width: 'auto', marginBottom: '4px' }}
               variant="caption"
             >
-              The lessons in this course couldn't be displayed. Select a
-              different course above.
+                            Не удалось отобразить уроки этого курса. Выберите другой курс выше.
             </Typography>
           }
         >
@@ -441,7 +440,7 @@ export const LessonDrawer = () => {
           sx={{ color: 'text.hint', width: 'auto', marginBottom: '4px' }}
           variant="caption"
         >
-          Please create a course to get started.
+          Создайте курс, чтобы начать.
         </Typography>
       )}
     </Stack>
