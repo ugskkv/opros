@@ -1,5 +1,31 @@
 /* You can add global styles to this file, and also import other style files */
 
+/* ---------------------------------------------------------------------------
+ * Global brand font enforcement
+ * Forces Unbounded (headings) + Montserrat (body/UI) across the whole app,
+ * overriding component-level inline `sx`/style font overrides.
+ * The `!important` is intentional so it wins over MUI's emotion inline styles.
+ * Code / terminal / monospace contexts are excluded via the :not() guards so
+ * terminals, code viewers and code snippets keep their monospace font.
+ * ------------------------------------------------------------------------- */
+*:not(.inline-code, .inline-code *, code, code *, pre, pre *, kbd, samp,
+    .xterm, .xterm *, .mono, .mono *,
+    [data-font='mono'], [data-font='mono'] *) {
+  font-family:
+    'Montserrat', 'Unbounded', Helvetica, Arial, sans-serif !important;
+}
+
+/* Headings use Unbounded */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family:
+    'Unbounded', 'Montserrat', Helvetica, Arial, sans-serif !important;
+}
+
 .inline-code {
   display: inline-block;
   padding: 2px 4px;

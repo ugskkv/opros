@@ -40,6 +40,34 @@ body {
   margin: 0;
 }
 
+/* ---------------------------------------------------------------------------
+ * Global brand font enforcement
+ * Forces Unbounded (headings) + Montserrat (body/UI) across the whole app,
+ * overriding component-level inline `sx`/style font overrides.
+ *
+ * The `!important` is intentional so it wins over MUI's emotion-generated
+ * inline styles. Code / terminal / monospace contexts are excluded via the
+  * :not() guards below so terminals, code viewers and code snippets keep
+ * their monospace font.
+ * ------------------------------------------------------------------------- */
+*:not(.inline-code, .inline-code *, .rc5-table code, .rc5-table code *,
+    code, code *, pre, pre *, kbd, samp, .xterm, .xterm *,
+    .mono, .mono *, [data-font='mono'], [data-font='mono'] *) {
+  font-family:
+    'Montserrat', 'Unbounded', Helvetica, Arial, sans-serif !important;
+}
+
+/* Headings use Unbounded */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family:
+    'Unbounded', 'Montserrat', Helvetica, Arial, sans-serif !important;
+}
+
 div#root {
   /*background-color: rgb(252, 1, 201);*/
   overflow: hidden;

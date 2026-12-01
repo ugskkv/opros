@@ -2,7 +2,6 @@ import React, { useMemo } from 'react';
 import { useSelector } from 'react-redux';
 import {
   appHeaderVisible,
-  RapidCmi5Icon,
   RapidCmi5Title,
 } from '@rapid-cmi5/ui';
 
@@ -64,14 +63,23 @@ export default function AppHeader() {
     }
   };
 
-  /**
-   * RapidCMI5 Book + bolt icon
+      /**
+   * Header logo (custom image) + title
    */
   const logoIcon = useMemo(() => {
     return (
-      <Stack direction="row" sx={{ paddingLeft: '4px' }} aria-label="RapidCMI5">
-        <RapidCmi5Icon isDarkThemeOnly={true} />
-        <RapidCmi5Title />
+      <Stack
+        direction="row"
+        sx={{ paddingLeft: '4px', alignItems: 'center' }}
+        aria-label="RapidCMI5"
+      >
+        <img
+          src="./assets/images/logo.png"
+          alt="RapidCMI5"
+          height={22}
+          style={{ display: 'block' }}
+        />
+        
       </Stack>
     );
   }, []);
@@ -203,3 +211,4 @@ export default function AppHeader() {
     </header>
   );
 }
+
