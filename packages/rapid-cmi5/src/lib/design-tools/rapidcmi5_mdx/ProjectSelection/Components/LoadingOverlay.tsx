@@ -58,13 +58,13 @@ export function CloneLoadingOverlay({
 )`;
   const message =
     overrideMessage ||
-    (loadingVariant === LoadingState.cloningRepo
-      ? 'Cloning repository...'
+        (loadingVariant === LoadingState.cloningRepo
+      ? 'Клонирование репозитория...'
       : loadingVariant === LoadingState.openingRepo
-        ? 'Opening existing repository...'
+        ? 'Открытие существующего репозитория...'
         : loadingVariant === LoadingState.creatingRepo
-          ? 'Creating repository...'
-          : 'Loading Repository...');
+          ? 'Создание репозитория...'
+          : 'Загрузка репозитория...');
   const showHourglass =
     forceShow ||
     loadingVariant === LoadingState.loadingRepo ||
@@ -181,7 +181,7 @@ export function CloneLoadingOverlay({
               color: 'white',
             }}
           >
-            This may take a few moments...
+            Это может занять несколько мгновений...
           </Typography>
         </Box>
       </Box>

@@ -52,7 +52,7 @@ export default function RecentProjectSelection({
     <GlassCard
       ariaLabelId={ariaLabelId}
       sx={{ height: 'clamp(650px, 80vh, 700px)' }}
-      title="Recent Projects"
+      title="Недавние проекты"
       icon={<History sx={{ color: 'white' }} />}
     >
       <Box
@@ -134,7 +134,7 @@ export default function RecentProjectSelection({
                             color: alpha(palette.text.primary, 0.7),
                           }}
                         >
-                          Last Accessed:{' '}
+                                                    Последний доступ:{' '}
                           {formatRelativeTime(project.lastAccessed)}
                         </Typography>
                         {project.createdAt && (
@@ -146,7 +146,7 @@ export default function RecentProjectSelection({
                               color: alpha(palette.text.primary, 0.7),
                             }}
                           >
-                            Created: {formatRelativeTime(project.createdAt)}
+                            Создано: {formatRelativeTime(project.createdAt)}
                           </Typography>
                         )}
                         {project.remoteUrl && (
@@ -179,7 +179,7 @@ export default function RecentProjectSelection({
                 color: 'text.secondary',
               }}
             >
-              No projects match "{searchQuery}"
+              Нет проектов, соответствующих "{searchQuery}"
             </Typography>
           </Box>
         )}
@@ -190,18 +190,18 @@ export default function RecentProjectSelection({
               variant="body1"
               sx={{ fontFamily: '"IBM Plex Sans", sans-serif' }}
             >
-              No recent projects yet
+              Пока нет недавних проектов
             </Typography>
           </Box>
         )}
 
         {filteredProjects.some((project) => !project.isValid) && (
           <Alert severity="warning" sx={{ lineHeight: 1, mt: 2 }}>
-            <AlertTitle sx={{ lineHeight: 1, fontWeight: 'bold' }}>
-              Browser Requires Permission to Access Desktop Files
+                        <AlertTitle sx={{ lineHeight: 1, fontWeight: 'bold' }}>
+              Браузеру требуется разрешение на доступ к файлам рабочего стола
             </AlertTitle>
             <Stack direction="column">
-              You must click allow access when the browser prompts you.
+              Необходимо нажать «Разрешить доступ», когда браузер запросит его.
             </Stack>
           </Alert>
         )}

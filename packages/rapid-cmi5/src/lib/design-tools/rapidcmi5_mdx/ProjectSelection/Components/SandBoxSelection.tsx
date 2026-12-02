@@ -20,7 +20,7 @@ export default function SandBoxSelection({
   return (
     <GlassCard
       ariaLabelId={ariaLabelId}
-      title="Sandbox Mode"
+      title="Режим песочницы"
       icon={<SandboxIcon sx={{ color: 'white' }} />}
     >
       <Typography
@@ -31,8 +31,8 @@ export default function SandBoxSelection({
           fontSize: '14px',
         }}
       >
-        Try out RapidCMI5 in a safe testing environment. Perfect for learning
-        and experimentation without affecting your projects.
+        Попробуйте RapidCMI5 в безопасной тестовой среде. Идеально подходит для
+        обучения и экспериментов, не затрагивая ваши проекты.
       </Typography>
       <nav aria-labelledby={ariaLabelId}>
         <Button
@@ -58,7 +58,7 @@ export default function SandBoxSelection({
           onClick={openSandbox}
           disabled={isLaunching}
         >
-          {isLaunching ? 'Launching Sandbox...' : 'Launch Sandbox'}
+          {isLaunching ? 'Запуск песочницы...' : 'Запустить песочницу'}
         </Button>
       </nav>
 
@@ -85,13 +85,13 @@ export default function SandBoxSelection({
               fontSize: '0.875rem',
               fontFamily: '"IBM Plex Sans", sans-serif',
             }}
-          >
-            Sandbox content is stored in browser memory only and will not be
-            persisted long-term. Your work will be lost when you close the
-            session.
+                    >
+            Содержимое песочницы хранится только в памяти браузера и не
+            сохраняется надолго. Ваша работа будет потеряна при закрытии сеанса.
           </Typography>
         </Box>
       </Box>
     </GlassCard>
   );
 }
+

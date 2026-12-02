@@ -14,54 +14,54 @@ interface OptionDocumentation {
 
 const documentation: Record<string, OptionDocumentation> = {
   clone: {
-    title: 'Clone Git Repository',
-    content: `Clone a remote Git repository using HTTPS with a personal access token (PAT)
+    title: 'Клонировать Git-репозиторий',
+    content: `Клонируйте удалённый Git-репозиторий по HTTPS с помощью токена личного доступа (PAT)
 
-## Steps:
-1. Select a local folder where the repository will be cloned
-2. Enter the repository URL (HTTPS format)
-3. Provide your personal access token for authentication
-4. The repository will be cloned to your selected location
+## Шаги:
+1. Выберите локальную папку, в которую будет клонирован репозиторий
+2. Введите URL репозитория (в формате HTTPS)
+3. Укажите токен личного доступа для аутентификации
+4. Репозиторий будет клонирован в выбранное место
 
-**Note:** If you've already cloned a repository to your local computer, you can use the "Open Existing Repository" option instead to work with it directly
+**Примечание:** Если вы уже клонировали репозиторий на локальный компьютер, можете вместо этого воспользоваться вариантом «Открыть существующий репозиторий», чтобы работать с ним напрямую
 
-## Personal Access Token:
+## Токен личного доступа:
 - **GitHub:** Settings → Developer settings → Personal access tokens
 - **GitLab:** Preferences → Access Tokens
-- Ensure your token has \`repo\` or \`read_repository\` permissions`,
+- Убедитесь, что у токена есть права \`repo\` или \`read_repository\``,
   },
   open: {
-    title: 'Open Existing Repository',
-    content: `Open a Git repository that already exists on your local computer
+    title: 'Открыть существующий репозиторий',
+    content: `Откройте Git-репозиторий, который уже существует на вашем локальном компьютере
 
-## Requirements:
-- The folder must contain a \`.git\` directory
-- The repository should be properly initialized with Git
+## Требования:
+- Папка должна содержать каталог \`.git\`
+- Репозиторий должен быть должным образом инициализирован с помощью Git
 
-## This option is ideal when:
-- You've already cloned a repository using Git CLI
-- You've cloned using another Git client
-- You want to work with an existing local repository
+## Этот вариант идеален, когда:
+- Вы уже клонировали репозиторий с помощью Git CLI
+- Вы клонировали репозиторий другим Git-клиентом
+- Вы хотите работать с существующим локальным репозиторием
 
-In the browser, Git uses the standard \`.git\` directory for commits, branches, and staging. Configuration is stored in \`.git/rapid-config\`, copied once from \`.git/config\` when opening an existing repository. Browser configuration changes do not update desktop Git settings. Browser-created repositories need their remote and upstream configured in a desktop Git client before desktop push or pull. Hooks and submodules are not supported in browser mode.`,
+В браузере Git использует стандартный каталог \`.git\` для коммитов, веток и индексации. Конфигурация хранится в \`.git/rapid-config\` и копируется один раз из \`.git/config\` при открытии существующего репозитория. Изменения конфигурации в браузере не обновляют настройки Git настольного приложения. Для репозиториев, созданных в браузере, необходимо настроить remote и upstream в настольном Git-клиенте перед push или pull. Хуки и подмодули в браузерном режиме не поддерживаются.`,
   },
   create: {
-    title: 'Create New Repository',
-    content: `Initialize a new Git repository in a fresh project folder
+    title: 'Создать новый репозиторий',
+    content: `Инициализируйте новый Git-репозиторий в новой папке проекта
 
-## Steps:
-1. Select a parent directory on your computer
-2. Specify a name for your new project folder
-3. A new folder will be created with Git initialization
-4. Start building your CMI5 course content
+## Шаги:
+1. Выберите родительский каталог на вашем компьютере
+2. Укажите имя для новой папки проекта
+3. Будет создана новая папка с инициализированным Git
+4. Начните создавать содержимое курса CMI5
 
-## This option will:
-- Create a new directory with your specified name
-- Initialize Git in the new directory
-- Set up the basic CMI5 project structure
-- Create an initial commit
+## Этот вариант:
+- Создаст новый каталог с указанным вами именем
+- Инициализирует Git в новом каталоге
+- Настроит базовую структуру проекта CMI5
+- Создаст первый коммит
 
-**Perfect for starting a brand new CMI5 course from scratch**`,
+**Идеально для создания абсолютно нового курса CMI5 с нуля**`,
   },
 };
 
@@ -93,15 +93,15 @@ export default function ProductionModeSelection({
   return (
     <GlassCard
       ariaLabelId={ariaLabelId}
-      title="Production Mode"
+      title="Рабочий режим"
       icon={<CreateNewFolder sx={{ color: 'white' }} />}
     >
-      <nav aria-labelledby={ariaLabelId}>
+            <nav aria-labelledby={ariaLabelId}>
         <List sx={{ p: 0 }}>
           {/* Clone Git Repository */}
           <OptionCard
             data-testid="clone-repo-button"
-            title={'Clone Git Repository'}
+            title={'Клонировать Git-репозиторий'}
             handleSelect={cloneRepo}
             handleShowDocs={() => handleShowDocs('clone')}
             disabled={isDisabled}
@@ -111,41 +111,41 @@ export default function ProductionModeSelection({
                 color: alpha(palette.primary.main, 0.9),
               }) || <></>
             }
-            subText={<>Clone remote git repository to your desktop</>}
+            subText={<>Клонировать удалённый Git-репозиторий на компьютер</>}
           />
           {/* Open Existing Repository */}
           {!isElectron && (
             <OptionCard
               data-testid="open-repo-button"
-              title={'Open Existing Project'}
+              title={'Открыть существующий проект'}
               handleSelect={() => openLocalFolder()}
               handleShowDocs={() => handleShowDocs('open')}
               disabled={isDisabled}
               icon={<FolderOpen />}
-              subText={<>Select existing git project on your desktop</>}
+              subText={<>Выбрать существующий Git-проект на компьютере</>}
             />
           )}
           {/* Open Existing Repository */}
           {isElectron && (
             <OptionCard
               data-testid="open-repo-button"
-              title={'Open Existing Project'}
+              title={'Открыть существующий проект'}
               handleSelect={() => openLocalFolder()}
               handleShowDocs={() => handleShowDocs('open')}
               disabled={isDisabled}
               icon={<FolderOpen />}
-              subText={<>Select existing git project on your desktop</>}
+              subText={<>Выбрать существующий Git-проект на компьютере</>}
             />
           )}
           {/* Create New Repository */}
           <OptionCard
             data-testid="create-repo-button"
-            title={'Create New Project'}
+            title={'Создать новый проект'}
             handleSelect={() => createRepo()}
             handleShowDocs={() => handleShowDocs('create')}
             disabled={isDisabled}
             icon={<CreateNewFolder />}
-            subText={<>Create new git project on your desktop</>}
+            subText={<>Создать новый Git-проект на компьютере</>}
           />
         </List>
       </nav>

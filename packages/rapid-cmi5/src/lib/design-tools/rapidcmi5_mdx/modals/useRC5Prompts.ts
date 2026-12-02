@@ -77,7 +77,7 @@ export const useRC5Prompts = () => {
   const promptChangeCourse = (coursePath: string) => {
     if (hasFilesToSave) {
       promptSaveCourseFile(
-        'Save Changes First?',
+        'Сохранить изменения?',
         remindFileSystem,
         {
           notify: MessageType.changeCourse,
@@ -166,7 +166,7 @@ export const useRC5Prompts = () => {
   const promptCreateCourse = () => {
     if (hasFilesToSave) {
       promptSaveCourseFile(
-        'Save Changes First?',
+        'Сохранить изменения?',
         remindFileSystem,
         {
           notify: MessageType.createCourse,
@@ -249,7 +249,7 @@ export const useRC5Prompts = () => {
   const promptDownloadCourseCMI5Zip = () => {
     if (hasFilesToSave) {
       promptSaveCourseFile(
-        'Save Changes First?',
+        'Сохранить изменения?',
         remindFileSystem,
         {
           notify: MessageType.downloadCourseZip,
@@ -266,7 +266,7 @@ export const useRC5Prompts = () => {
   const promptTestInPlayer = () => {
     if (hasFilesToSave) {
       promptSaveCourseFile(
-        'Save Changes First?',
+        'Сохранить изменения?',
         remindFileSystem,
         {
           notify: MessageType.testInPlayer,
@@ -299,7 +299,7 @@ export const useRC5Prompts = () => {
 
   const promptNavAway = (destination: ViewModeEnum) => {
     if (hasFilesToSave) {
-      promptSaveCourseFile('Save Changes First?', remindFileSystem, {
+      promptSaveCourseFile('Сохранить изменения?', remindFileSystem, {
         notify: MessageType.navigate,
         meta: { destination },
       });
