@@ -27,8 +27,8 @@ export default function LessonSelector({
   styleProps = {},
   onAction,
 }: LessonSelectorProps) {
-  const noneFound = 'No Lessons Found';
-  const noRepoSel = 'No Repo Selected';
+  const noneFound = 'Уроки не найдены';
+  const noRepoSel = 'Репозиторий не выбран';
 
   const handleSelect = (lessonPath: string) => {
     onSelect?.(lessonPath);
@@ -49,12 +49,12 @@ export default function LessonSelector({
       id="lessons"
       theValue={currentLessonPath || ''}
       onChange={handleSelect}
-      topicLabel="Lesson"
+            topicLabel="Урок"
       hasNoOptions={hasNoLesson}
       noOptionsPlaceholder={hasNoRepo ? noRepoSel : noneFound}
-      optionsPlaceholder="Select Lesson"
+      optionsPlaceholder="Выбрать урок"
       iconButtonHandler={onAction}
-      iconButtonTooltip="Create Lesson"
+      iconButtonTooltip="Создать урок"
       iconButtonDisabled={false}
       styleProps={styleProps}
       selectorStyleProps={{ width: '180px' }}
@@ -71,3 +71,4 @@ export default function LessonSelector({
     </AnySelector>
   );
 }
+

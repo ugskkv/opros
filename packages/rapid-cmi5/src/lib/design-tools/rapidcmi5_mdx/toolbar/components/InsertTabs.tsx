@@ -83,8 +83,8 @@ export const InsertTabs = ({ isDrawer }: { isDrawer?: boolean }) => {
   return (
     <>
       {isDrawer ? (
-        <ButtonMinorUi
-          title="Insert Tabs"
+                <ButtonMinorUi
+          title="Вставить вкладки"
           aria-label="insert-tabs"
           startIcon={
             <>
@@ -113,11 +113,11 @@ export const InsertTabs = ({ isDrawer }: { isDrawer?: boolean }) => {
             insertAtSelection();
           }}
         >
-          Tabs
+                    Вкладки
         </ButtonMinorUi>
       ) : (
         <MUIButtonWithTooltip
-          title="Insert Tabs"
+          title="Вставить вкладки"
           aria-label="insert-tabs"
           onClick={() => {
             insertAtSelection();

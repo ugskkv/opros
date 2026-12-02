@@ -245,11 +245,11 @@ export function TextFxButton() {
 
   return (
     <>
-      <MUIButtonWithTooltip
-        title={'Text Fx'}
+            <MUIButtonWithTooltip
+        title={'Текстовые эффекты'}
         onClick={openPicker}
         disabled={disabled}
-        aria-label="Text Fx"
+        aria-label="Текстовые эффекты"
         sx={{
           marginRight: '-6px',
         }}
@@ -265,7 +265,7 @@ export function TextFxButton() {
       </MUIButtonWithTooltip>
 
       <MUIButtonWithTooltip
-        title="Select Text Fx Color"
+        title="Выбрать цвет текстового эффекта"
         onClick={openPicker}
         disabled={disabled}
         sx={{

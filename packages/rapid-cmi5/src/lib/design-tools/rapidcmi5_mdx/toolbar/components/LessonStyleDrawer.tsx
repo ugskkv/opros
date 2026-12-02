@@ -184,21 +184,23 @@ export function LessonStyleDrawer() {
             borderColor: 'divider',
           }}
         >
-          <PaletteIcon color="primary" />
+                    <PaletteIcon color="primary" />
 
           <Typography variant={drawerHeaderVariant} sx={drawerHeaderStyles}>
-            Course Appearance
+            Оформление курса
           </Typography>
           <Tooltip
             title={
               autoHide
-                ? 'Auto-hide on (click to pin)'
-                : 'Auto-hide off (click to enable)'
+                ? 'Автоскрытие включено (нажмите, чтобы закрепить)'
+                : 'Автоскрытие выключено (нажмите, чтобы включить)'
             }
           >
             <IconButton
               onClick={toggleAutoHide}
-              aria-label={autoHide ? 'Disable auto-hide' : 'Enable auto-hide'}
+              aria-label={
+                autoHide ? 'Отключить автоскрытие' : 'Включить автоскрытие'
+              }
               size="small"
               sx={{ color: autoHide ? 'primary.main' : 'text.disabled' }}
             >
@@ -209,21 +211,21 @@ export function LessonStyleDrawer() {
               )}
             </IconButton>
           </Tooltip>
-          <IconButton
+                    <IconButton
             onClick={handleClose}
-            aria-label="Close Course Appearance"
+            aria-label="Закрыть оформление курса"
           >
             <CloseIcon />
           </IconButton>
         </Stack>
         <Alert severity="info" sx={{ margin: 2 }}>
-          Settings are applied to the entire course
+          Настройки применяются ко всему курсу
         </Alert>
         <Grid container sx={{ margin: 2 }}>
           {/* Content Width */}
-          <Grid size={11.5}>
+                    <Grid size={11.5}>
             <Typography variant={drawerTitleVariant}  sx={{ ...drawerTitleStyles, mb: 1 }}>
-              Content Width
+              Ширина содержимого
             </Typography>
             <ToggleButtonGroup
               value={contentWidth}
@@ -236,7 +238,7 @@ export function LessonStyleDrawer() {
               size="small"
               fullWidth
             >
-              <ToggleButton value={ContentWidthEnum.None}>None</ToggleButton>
+              <ToggleButton value={ContentWidthEnum.None}>Нет</ToggleButton>
               <ToggleButton value={ContentWidthEnum.Small}>S</ToggleButton>
               <ToggleButton value={ContentWidthEnum.Medium}>M</ToggleButton>
               <ToggleButton value={ContentWidthEnum.Large}>L</ToggleButton>
@@ -247,9 +249,9 @@ export function LessonStyleDrawer() {
           </Grid>
 
           {/* Block Padding */}
-          <Grid size={11.5} sx={{ mt: 2.5 }}>
+                    <Grid size={11.5} sx={{ mt: 2.5 }}>
             <Typography variant={drawerTitleVariant}  sx={{ ...drawerTitleStyles, mb: 1 }}>
-              Block Padding
+              Отступы блоков
             </Typography>
             <ToggleButtonGroup
               value={blockPadding}
@@ -260,13 +262,13 @@ export function LessonStyleDrawer() {
               size="small"
               fullWidth
             >
-              <ToggleButton value={BlockPaddingEnum.None}>None</ToggleButton>
+              <ToggleButton value={BlockPaddingEnum.None}>Нет</ToggleButton>
               <ToggleButton value={BlockPaddingEnum.Small}>S</ToggleButton>
               <ToggleButton value={BlockPaddingEnum.Medium}>M</ToggleButton>
               <ToggleButton value={BlockPaddingEnum.Large}>L</ToggleButton>
               <ToggleButton
                 value={BlockPaddingEnum.Custom}
-                aria-label="Custom padding"
+                aria-label="Пользовательский отступ"
               >
                 <MoreHorizIcon fontSize="small" />
               </ToggleButton>
@@ -277,7 +279,7 @@ export function LessonStyleDrawer() {
             {blockPadding === BlockPaddingEnum.Custom && (
               <>
                 <Typography variant="body2" sx={{ mt: 1 }}>
-                  Top and Bottom
+                  Сверху и снизу
                 </Typography>
                 <Grid container alignItems="center" spacing={2}>
                   <Grid size={9}>
@@ -302,9 +304,9 @@ export function LessonStyleDrawer() {
           </Grid>
 
           {/* Default Alignment */}
-          <Grid size={11.5} sx={{ mt: 2.5 }}>
+                    <Grid size={11.5} sx={{ mt: 2.5 }}>
             <Typography variant={drawerTitleVariant}  sx={{ ...drawerTitleStyles, mb: 1 }}>
-              Text Alignment
+              Выравнивание текста
             </Typography>
             <ToggleButtonGroup
               value={defaultAlignment}
@@ -316,24 +318,24 @@ export function LessonStyleDrawer() {
               fullWidth
             >
               <ToggleButton value={DefaultAlignmentEnum.Left}>
-                Left
+                Слева
               </ToggleButton>
               <ToggleButton value={DefaultAlignmentEnum.Center}>
-                Center
+                По центру
               </ToggleButton>
               <ToggleButton value={DefaultAlignmentEnum.Right}>
-                Right
+                Справа
               </ToggleButton>
             </ToggleButtonGroup>
             <Typography variant="body2" sx={{ mt: 0.5 }}>
-              {defaultAlignmentLabels.get(defaultAlignment) ?? 'Left'} align
-              text
+              {defaultAlignmentLabels.get(defaultAlignment) ?? 'По левому краю'}{' '}
+              — выравнивание текста
             </Typography>
           </Grid>
           {/* Default Activity Alignment */}
           <Grid size={11.5} sx={{ mt: 2.5 }}>
             <Typography variant={drawerTitleVariant}  sx={{ ...drawerTitleStyles, mb: 1 }}>
-              Activity Alignment
+              Выравнивание активностей
             </Typography>
             <ToggleButtonGroup
               value={defaultActivityAlignment}
@@ -345,18 +347,18 @@ export function LessonStyleDrawer() {
               fullWidth
             >
               <ToggleButton value={DefaultAlignmentEnum.Left}>
-                Left
+                Слева
               </ToggleButton>
               <ToggleButton value={DefaultAlignmentEnum.Center}>
-                Center
+                По центру
               </ToggleButton>
               <ToggleButton value={DefaultAlignmentEnum.Right}>
-                Right
+                Справа
               </ToggleButton>
             </ToggleButtonGroup>
             <Typography variant="body2" sx={{ mt: 0.5 }}>
-              {defaultAlignmentLabels.get(defaultActivityAlignment) ?? 'Center'}{' '}
-              align activities
+              {defaultAlignmentLabels.get(defaultActivityAlignment) ?? 'По центру'}{' '}
+              — выравнивание активностей
             </Typography>
           </Grid>
         </Grid>

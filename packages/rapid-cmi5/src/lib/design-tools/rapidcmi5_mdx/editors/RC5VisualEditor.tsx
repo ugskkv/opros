@@ -118,6 +118,67 @@ import { gutterClickPlugin } from '../plugins/gutter-click/GutterClickPlugin';
 import { ScenarioContent } from '@rapid-cmi5/cmi5-build-common';
 
 /**
+ * Russian translation dictionary for MDXEditor toolbar labels.
+ * Keys map to the `t(key, defaultValue)` calls inside the toolbar components.
+ */
+const mdxEditorTranslations: Record<string, string> = {
+  // Bold / Italic / Underline / Code
+  'toolbar.bold': 'Жирный',
+  'toolbar.removeBold': 'Убрать жирный',
+  'toolbar.italic': 'Курсив',
+  'toolbar.removeItalic': 'Убрать курсив',
+  'toolbar.underline': 'Подчёркнутый',
+  'toolbar.removeUnderline': 'Убрать подчёркивание',
+  'toolbar.inlineCode': 'Встроенный код',
+  'toolbar.removeInlineCode': 'Убрать формат кода',
+  // Lists
+  'toolbar.bulletedList': 'Маркированный список',
+  'toolbar.numberedList': 'Нумерованный список',
+  'toolbar.checkList': 'Список с галочками',
+  // Link
+  'toolbar.link': 'Вставить гиперссылку',
+  // Block types
+  'toolbar.blockTypes.paragraph': 'Обычный текст',
+  'toolbar.blockTypes.quote': 'Цитата',
+  'toolbar.blockTypes.heading': 'Заголовок {{level}}',
+  'toolbar.blockTypeSelect.placeholder': 'Тип блока',
+  // View modes
+  'toolbar.richText': 'Редактировать текст',
+  // Strikethrough / sup / sub
+  'toolbar.strikethrough': 'Зачёркнутый',
+  'toolbar.removeStrikethrough': 'Убрать зачёркивание',
+  'toolbar.superscript': 'Надстрочный',
+  'toolbar.removeSuperscript': 'Убрать надстрочный',
+  'toolbar.subscript': 'Подстрочный',
+  'toolbar.removeSubscript': 'Убрать подстрочный',
+  // Undo / redo
+  'toolbar.undo': 'Отменить',
+  'toolbar.redo': 'Повторить',
+  // Create / delete links in tables
+  'toolbar.createLink': 'Добавить ссылку',
+  'toolbar.editLink': 'Изменить ссылку',
+};
+
+/**
+ * MDXEditor translation function — maps a key to Russian, falling back to the
+ * provided default value. Supports `{{placeholder}}` interpolation.
+ */
+const translateMdxEditor = (
+  key: string,
+  defaultValue: string,
+  interpolations?: Record<string, any>,
+): string => {
+  let result = mdxEditorTranslations[key] ?? defaultValue;
+  if (interpolations) {
+    for (const [k, v] of Object.entries(interpolations)) {
+      result = result.replace(new RegExp(`{{${k}}}`, 'g'), String(v));
+    }
+  }
+  return result;
+};
+
+
+/**
  * Rapid CMI5 Visual Editor
  * @returns
  */
@@ -776,7 +837,7 @@ function RC5VisualEditor() {
             baseLightTheme={lightTheme}
             baseDarkTheme={darkTheme}
           >
-            <MDXEditor
+                        <MDXEditor
               className={mdxTheme}
               onChange={onChange}
               ref={ref}
@@ -784,6 +845,7 @@ function RC5VisualEditor() {
               plugins={thePlugins}
               readOnly={!isEditing}
               onError={onErrorHelper}
+              translation={translateMdxEditor}
             />
           </CoursePresentationProvider>
         </ErrorBoundary>

@@ -42,8 +42,8 @@ export const InsertFile = ({ isDrawer }: { isDrawer?: boolean }) => {
   return (
     <>
       {isDrawer ? (
-        <ButtonMinorUi
-          title="File"
+                <ButtonMinorUi
+          title="Вставить файл"
           aria-label="insert-file"
           startIcon={
             <>
@@ -70,7 +70,7 @@ export const InsertFile = ({ isDrawer }: { isDrawer?: boolean }) => {
             handleInsert();
           }}
         >
-          File
+                    Файл
         </ButtonMinorUi>
       ) : (
         <MUIButtonWithTooltip

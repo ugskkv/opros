@@ -5,22 +5,23 @@ import {
 } from '@rapid-cmi5/cmi5-build-common';
 
 export const contentWidthDescriptions = new Map<ContentWidthEnum, string>([
-  [ContentWidthEnum.None, 'No width constraint (default)'],
-  [ContentWidthEnum.Small, 'Narrow content area (55% of available width)'],
-  [ContentWidthEnum.Medium, 'Standard content area (75% of available width)'],
-  [ContentWidthEnum.Large, 'Full width content area'],
+  [ContentWidthEnum.None, 'Без ограничения ширины (по умолчанию)'],
+  [ContentWidthEnum.Small, 'Узкая область содержимого (55% доступной ширины)'],
+  [ContentWidthEnum.Medium, 'Стандартная область содержимого (75% доступной ширины)'],
+  [ContentWidthEnum.Large, 'Полная ширина области содержимого'],
 ]);
 
 export const blockPaddingDescriptions = new Map<BlockPaddingEnum, string>([
-  [BlockPaddingEnum.None, 'No block spacing (default)'],
-  [BlockPaddingEnum.Small, 'Compact spacing between blocks (8px)'],
-  [BlockPaddingEnum.Medium, 'Standard spacing between blocks (32px)'],
-  [BlockPaddingEnum.Large, 'Generous spacing between blocks (64px)'],
-  [BlockPaddingEnum.Custom, 'Custom padding value'],
+  [BlockPaddingEnum.None, 'Без отступов между блоками (по умолчанию)'],
+  [BlockPaddingEnum.Small, 'Компактный отступ между блоками (8px)'],
+  [BlockPaddingEnum.Medium, 'Стандартный отступ между блоками (32px)'],
+  [BlockPaddingEnum.Large, 'Большой отступ между блоками (64px)'],
+  [BlockPaddingEnum.Custom, 'Пользовательское значение отступа'],
 ]);
 
 export const defaultAlignmentLabels = new Map<DefaultAlignmentEnum, string>([
-  [DefaultAlignmentEnum.Left, 'Left'],
-  [DefaultAlignmentEnum.Center, 'Center'],
-  [DefaultAlignmentEnum.Right, 'Right'],
+  [DefaultAlignmentEnum.Left, 'По левому краю'],
+  [DefaultAlignmentEnum.Center, 'По центру'],
+  [DefaultAlignmentEnum.Right, 'По правому краю'],
 ]);
+

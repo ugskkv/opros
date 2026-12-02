@@ -62,10 +62,10 @@ export function UndoRedo() {
 
   return (
     <>
-      <MUIButtonWithTooltip
+            <MUIButtonWithTooltip
         disabled={!canUndo}
-        title="Undo"
-        aria-label="undo"
+        title="Отменить"
+        aria-label="Отменить"
         onClick={() => {
           activeEditor?.dispatchCommand(UNDO_COMMAND, undefined);
         }}
@@ -74,8 +74,8 @@ export function UndoRedo() {
       </MUIButtonWithTooltip>
       <MUIButtonWithTooltip
         disabled={!canRedo}
-        title="Redo"
-        aria-label="redo"
+        title="Повторить"
+        aria-label="Повторить"
         onClick={() => {
           activeEditor?.dispatchCommand(REDO_COMMAND, undefined);
         }}

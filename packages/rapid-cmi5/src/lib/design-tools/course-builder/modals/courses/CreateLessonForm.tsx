@@ -38,7 +38,7 @@ export function CreateLessonForm({
   const validationSchema = yup.object().shape({
     auName: UNIQUE_NAME_GROUP(
       'existingAuNames',
-      'A lesson with this name already exists',
+      'Урок с таким именем уже существует',
     ),
     // courseName: auto-filled in - readOnly
     // existingAuNames: sibling list read by UNIQUE_NAME_GROUP - not validated
@@ -71,8 +71,8 @@ export function CreateLessonForm({
   ): JSX.Element => {
     const { control, getValues } = formMethods;
     const { errors } = formState;
-    setCreateLessonInstructions(
-      `This lesson will be created in the course named ${getValues('courseName')}.`,
+        setCreateLessonInstructions(
+      `Этот урок будет создан в курсе с названием ${getValues('courseName')}.`,
     );
 
     return (
@@ -84,7 +84,7 @@ export function CreateLessonForm({
             helperText={errors?.auName?.message}
             name="auName"
             required
-            label="Lesson Name"
+            label="Название урока"
             readOnly={false}
           />
         </Grid>
@@ -105,11 +105,11 @@ export function CreateLessonForm({
         <MiniForm
           dataCache={defaultData}
           doAction={onCreateLesson}
-          formTitle="Create Lesson AU"
+                    formTitle="Создать урок AU"
           getFormFields={getFormFields}
           instructions={createLessonInstructions}
-          submitButtonText="Create"
-          successToasterMessage="Lesson AU Created Successfully"
+          submitButtonText="Создать"
+          successToasterMessage="Урок AU успешно создан"
           onClose={onClose}
           onCancel={onCancel}
           onResponse={onResponse}
@@ -121,3 +121,4 @@ export function CreateLessonForm({
 }
 
 export default CreateLessonForm;
+

@@ -21,8 +21,8 @@ import {
 export const jsonFormatSpaces = 1;
 
 export const defaultEmptySlide: SlideType = {
-  slideTitle: 'Slide 1',
-  content: '# Slide',
+  slideTitle: 'Слайд 1',
+  content: '# Слайд',
   filepath: '',
 };
 
@@ -52,7 +52,7 @@ export const defaultCreateCourseData = {
   courseName: '',
   courseDescription: '',
   courseId: 'https://',
-  firstAuName: 'Introduction',
+  firstAuName: 'Введение',
   importCmi5Zip: false,
   useAi: false,
   aiPrompt: '',
@@ -102,7 +102,7 @@ export const defaultAUData: CourseAU = {
 };
 
 export const defaultCodeRunnerContent: CodeRunnerContent = {
-  title: 'Code Runner',
+  title: 'Запуск кода',
   description: '',
   evaluator: '',
   student: '',
@@ -153,13 +153,13 @@ export const defaultQuizContent: QuizContent = {
   cmi5QuizId: 'quiz',
   completionRequired: QuizCompletionEnum.Passed,
   moveOnCriteria: MoveOnCriteriaEnum.CompletedAndPassed,
-  passingScore: 80,
+    passingScore: 80,
   questions: [],
-  title: 'Quiz',
+  title: 'Тест',
 };
 
 export const defaultCTFContent: CTFContent = {
-  title: 'Capture The Flag',
+  title: 'Захват флага',
   questions: [],
   cmi5QuizId: 'quiz',
   completionRequired: QuizCompletionEnum.Attempted,

@@ -62,9 +62,9 @@ export const BlockTypeSelect = () => {
     });
   }
 
-  if (hasFootnotes) {
+    if (hasFootnotes) {
     items.push({
-      label: 'Footnote',
+      label: 'Сноска',
       value: 'footnote',
     });
   }
@@ -86,7 +86,7 @@ export const BlockTypeSelect = () => {
   }
 
   return (
-    <Tooltip title="Select Block Type"  {...tooltipStyle}>
+    <Tooltip title="Выбрать тип блока"  {...tooltipStyle}>
       <span>
         <Select<RC5BlockType>
           value={currentBlockType}

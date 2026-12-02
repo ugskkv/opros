@@ -41,8 +41,8 @@ export const SaveSlideButton = () => {
               ? '0 0 0 3px rgba(234, 147, 16, .50)'
               : undefined,
           }}
-          title="Save Files"
-          aria-label="save files"
+                    title="Сохранить файлы"
+          aria-label="Сохранить файлы"
           onClick={() => {
             saveSlide();
             promptSaveCourseFile(undefined, undefined, {
@@ -60,7 +60,7 @@ export const SaveSlideButton = () => {
           />
         </MUIButtonWithTooltip>
       ) : (
-        <Tooltip title="Initializing Git repository - save functionality will be enabled soon.">
+        <Tooltip title="Инициализация Git-репозитория — функция сохранения скоро станет доступна.">
           <CircularProgress size="1.5rem" />
         </Tooltip>
       )}

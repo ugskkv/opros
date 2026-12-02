@@ -222,7 +222,7 @@ export const LessonDrawer = () => {
           >
             <span>
               <IconButton
-                aria-label="create new course"
+                aria-label="Создать новый курс"
                 id="create-course-button"
                 data-testid="create-course-button"
                 disabled={!currentRepo}
@@ -263,7 +263,7 @@ export const LessonDrawer = () => {
             <Tooltip title="Создать урок">
               <span>
                 <IconButton
-                  aria-label="create new lesson"
+                  aria-label="Создать новый урок"
                   id="create-lesson"
                   data-testid="create-lesson"
                   disabled={!currentRepo || !currentCourse?.basePath}
@@ -296,7 +296,7 @@ export const LessonDrawer = () => {
             >
               <span>
                 <IconButton
-                  aria-label="publish course"
+                  aria-label="Опубликовать курс"
                   id="publish-course"
                   data-testid="publish-course"
                   disabled={!currentRepo || !currentCourse?.basePath}
@@ -324,7 +324,7 @@ export const LessonDrawer = () => {
                 <Tooltip title="Параметры курса">
                   <span>
                     <IconButton
-                      aria-label="course options"
+                      aria-label="Параметры курса"
                       className="nodrag"
                       disabled={!currentRepo}
                       size="small"

@@ -235,10 +235,10 @@ export const RapidCmi5Toolbar: React.FC = () => {
                   }}
                 >
                   <MUIButtonWithTooltip
-                    title={
+                                        title={
                       isMoreTextTools
-                        ? 'Less Text Tools...'
-                        : 'More Text Tools...'
+                        ? 'Меньше инструментов текста...'
+                        : 'Больше инструментов текста...'
                     }
                     onClick={() => setIsMoreTextTools(!isMoreTextTools)}
                   >
@@ -400,8 +400,8 @@ export const RapidCmi5Toolbar: React.FC = () => {
                   flexItem
                   sx={{ mx: 0 }}
                 />
-                <MUIButtonWithTooltip
-                  title="Preview"
+                                <MUIButtonWithTooltip
+                  title="Предпросмотр"
                   onClick={() => {
                     changeViewMode('rich-text');
                     realm.pub(editorInPlayback$, true);
@@ -428,8 +428,8 @@ export const RapidCmi5Toolbar: React.FC = () => {
                   flexItem
                   sx={{ mx: 0 }}
                 />
-                <MUIButtonWithTooltip
-                  title="Edit Markdown"
+                                <MUIButtonWithTooltip
+                  title="Редактировать Markdown"
                   onClick={() => {
                     changeViewMode('source');
                   }}
@@ -445,7 +445,7 @@ export const RapidCmi5Toolbar: React.FC = () => {
                 />
                 {process.env['NODE_ENV'] === 'development' && (
                   <MUIButtonWithTooltip
-                    title="Launch CMI5 Player"
+                    title="Запустить CMI5 Player"
                     onClick={() => {
                       promptTestInPlayer();
                     }}

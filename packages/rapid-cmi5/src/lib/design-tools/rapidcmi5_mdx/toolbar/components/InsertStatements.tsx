@@ -123,8 +123,8 @@ export const InsertStatements = ({ isDrawer }: { isDrawer?: boolean }) => {
   return (
     <>
       {isDrawer ? (
-        <ButtonMinorUi
-          title="Insert Statements"
+                <ButtonMinorUi
+          title="Вставить утверждения"
           aria-label="insert-statements"
           startIcon={
             <>
@@ -153,11 +153,11 @@ export const InsertStatements = ({ isDrawer }: { isDrawer?: boolean }) => {
             selectLayout();
           }}
         >
-          Statements
+                    Утверждения
         </ButtonMinorUi>
       ) : (
         <MUIButtonWithTooltip
-          title="Insert Statements"
+          title="Вставить утверждения"
           aria-label="insert-statements"
           onClick={() => {
             selectLayout();

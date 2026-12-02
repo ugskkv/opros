@@ -154,8 +154,8 @@ export const InsertLayoutBox = () => {
   };
 
   return (
-    <MUIButtonWithTooltip
-      title="Layout Box"
+        <MUIButtonWithTooltip
+      title="Блок макета"
       onClick={() => {
         wrapSelectionOrBlock();
       }}

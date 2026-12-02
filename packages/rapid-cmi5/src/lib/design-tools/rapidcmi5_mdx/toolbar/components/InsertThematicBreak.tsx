@@ -24,8 +24,8 @@ export const InsertThematicBreak = ({ isDrawer }: { isDrawer?: boolean }) => {
   return (
     <>
       {isDrawer ? (
-        <ButtonMinorUi
-          title="Insert Thematic Break"
+                <ButtonMinorUi
+          title="Вставить разделитель"
           aria-label="insert-thematic-break"
           startIcon={
             <>
@@ -53,11 +53,11 @@ export const InsertThematicBreak = ({ isDrawer }: { isDrawer?: boolean }) => {
             insertThematicBreak();
           }}
         >
-          Thematic Break
+                    Разделитель
         </ButtonMinorUi>
       ) : (
         <MUIButtonWithTooltip
-          title="Insert Thematic Break"
+          title="Вставить разделитель"
           aria-label="insert-thematic-break"
           onClick={() => {
             insertThematicBreak();

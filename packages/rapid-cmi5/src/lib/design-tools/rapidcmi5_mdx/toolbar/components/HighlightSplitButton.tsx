@@ -80,8 +80,8 @@ export function HighlightSplitButton() {
 
   return (
     <>
-      <MUIButtonWithTooltip
-        title="Apply Text Background Color"
+            <MUIButtonWithTooltip
+        title="Применить фон текста"
         onClick={handleMainClick}
         disabled={disabled}
         sx={{
@@ -98,8 +98,8 @@ export function HighlightSplitButton() {
         />
       </MUIButtonWithTooltip>
 
-      <MUIButtonWithTooltip
-        title="Select Text Background Color"
+            <MUIButtonWithTooltip
+        title="Выбрать фон текста"
         onClick={openPicker}
         disabled={disabled}
         sx={{
@@ -124,7 +124,7 @@ export function HighlightSplitButton() {
         palette={HIGHLIGHT_PRESET_COLORS}
         onPickColor={onPickColor}
         onClear={onClear}
-        noneLabel="No highlight"
+        noneLabel="Без выделения"
       />
     </>
   );

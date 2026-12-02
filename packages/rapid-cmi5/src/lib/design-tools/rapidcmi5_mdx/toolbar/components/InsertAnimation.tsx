@@ -22,9 +22,9 @@ export const InsertAnimation = () => {
 
   return (
     <MUIButtonWithTooltip
-      title="Animation Library"
+            title="Библиотека анимаций"
       onClick={handleClick}
-      aria-label="Toggle Animation Library"
+      aria-label="Открыть библиотеку анимаций"
     >
       <MotionPhotosAutoIcon
         fontSize="medium"

@@ -194,9 +194,9 @@ export function LanguageSpanButton() {
 
   return (
     <>
-      <MUIButtonWithTooltip
-        title="Apply Language"
-        aria-label="Apply Language"
+            <MUIButtonWithTooltip
+        title="Применить язык"
+        aria-label="Применить язык"
         onClick={openPicker}
         disabled={disabled}
         sx={{ marginRight: '-6px' }}
@@ -204,8 +204,8 @@ export function LanguageSpanButton() {
         <LanguageIcon fontSize="small" />
       </MUIButtonWithTooltip>
 
-      <MUIButtonWithTooltip
-        title="Select Language"
+            <MUIButtonWithTooltip
+        title="Выбрать язык"
         onClick={openPicker}
         disabled={disabled}
         sx={{

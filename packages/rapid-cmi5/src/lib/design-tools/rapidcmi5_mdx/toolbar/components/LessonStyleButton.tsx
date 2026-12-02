@@ -22,9 +22,9 @@ export const LessonStyleButton = () => {
 
   return (
     <MUIButtonWithTooltip
-      title="Course Appearance"
+            title="Оформление курса"
       onClick={handleClick}
-      aria-label="Course Appearance"
+      aria-label="Оформление курса"
     >
       <PaletteIcon fontSize="medium" />
     </MUIButtonWithTooltip>

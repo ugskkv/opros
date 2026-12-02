@@ -94,7 +94,7 @@ export function ColorTextSplitButton() {
   return (
     <>
       <MUIButtonWithTooltip
-        title="Apply Text Color"
+        title="Применить цвет текста"
         onClick={handleMainClick}
         disabled={disabled}
         sx={{
@@ -111,8 +111,8 @@ export function ColorTextSplitButton() {
         />
       </MUIButtonWithTooltip>
 
-      <MUIButtonWithTooltip
-        title="Select Text Color"
+            <MUIButtonWithTooltip
+        title="Выбрать цвет текста"
         onClick={openPicker}
         disabled={disabled}
         sx={{
@@ -137,8 +137,9 @@ export function ColorTextSplitButton() {
         palette={TEXT_PRESET_COLORS}
         onPickColor={onPickColor}
         onClear={onClear}
-        noneLabel="No color"
+        noneLabel="Без цвета"
       />
     </>
   );
 }
+
