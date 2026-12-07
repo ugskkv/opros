@@ -1,0 +1,191 @@
+gyp info it worked if it ends with ok
+gyp verb cli [
+gyp verb cli 'C:\\Program Files\\nodejs\\node.exe',
+gyp verb cli 'D:\\kino\\opros\\opros\\node_modules\\node-gyp\\bin\\node-gyp.js',
+gyp verb cli 'rebuild',
+gyp verb cli '--verbose',
+gyp verb cli '--arch=arm64'
+gyp verb cli ]
+gyp info using node-gyp@12.3.0
+gyp info using node@22.22.2 | win32 | x64
+gyp verb clean removing "build" directory
+gyp verb find Python --python was not set on the command line
+gyp verb find Python Python is not set from environment variable PYTHON
+gyp verb find Python checking if the py launcher can be used to find Python 3
+gyp verb find Python - executing "py.exe" to get Python 3 executable path
+gyp verb find Python - executable path is ""
+gyp verb find Python - executing "" to get version
+gyp verb find Python - "" could not be run
+gyp verb find Python checking if "python3" can be used
+gyp verb find Python - executing "python3" to get executable path
+gyp verb find Python - executable path is "C:\Users\kiril\AppData\Local\Microsoft\WindowsApps\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\python.exe"
+gyp verb find Python - executing "C:\Users\kiril\AppData\Local\Microsoft\WindowsApps\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\python.exe" to get version
+gyp verb find Python - version is "3.10.11"
+gyp info find Python using Python version 3.10.11 found at "C:\Users\kiril\AppData\Local\Microsoft\WindowsApps\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\python.exe"
+gyp verb get node dir no --target version specified, falling back to host node version: 22.22.2
+
+gyp verb install input version string "22.22.2"
+gyp verb install installing version: 22.22.2
+gyp verb install --ensure was passed, so won't reinstall if already installed
+gyp verb install version is already installed, need to check "installVersion"
+gyp verb got "installVersion" 11
+gyp verb needs "installVersion" 11
+gyp verb install version is good
+gyp verb on Windows; need to check node.lib 
+gyp verb install version not already installed for arm64, continuing with install 22.22.2
+gyp verb ensuring devDir is created C:\Users\kiril\AppData\Local\node-gyp\Cache\22.22.2
+gyp verb on Windows; need to download `node.lib`... 
+gyp verb arm64 node.lib dir C:\Users\kiril\AppData\Local\Temp\node-gyp-tmp-EmyTlp\arm64
+gyp verb arm64 node.lib url https://nodejs.org/download/release/v22.22.2/win-arm64/node.lib
+gyp verb check download content checksum, need to download `SHASUMS256.txt`... 
+gyp verb checksum url https://nodejs.org/download/release/v22.22.2/SHASUMS256.txt
+gyp http GET https://nodejs.org/download/release/v22.22.2/SHASUMS256.txt
+gyp verb streaming arm64 node.lib to: C:\Users\kiril\AppData\Local\Temp\node-gyp-tmp-EmyTlp\arm64\node.lib
+gyp http GET https://nodejs.org/download/release/v22.22.2/win-arm64/node.lib
+gyp http 200 https://nodejs.org/download/release/v22.22.2/SHASUMS256.txt
+gyp verb checksum data {"node-v22.22.2-aix-ppc64.tar.gz":"31e8cdaf9921589c2978fd224aa5ae51e470577df63435ebfff16b715ed8d4d3","node-v22.22.2-arm64.msi":"1ec02aeb76d716ce15915bed10c0a4dcf9a6224e9a4f4d1645ddca4985a7bc06","node-v22.22.2-darwin-arm64.tar.gz":"db4b275b83736df67533529a18cc55de2549a8329ace6c7bcc68f8d22d3c9000","node-v22.22.2-darwin-arm64.tar.xz":"f8655beb4b86ff6588ed7e02c37f8574b58557bd3e880012814b1a4956fd9d88","node-v22.22.2-darwin-x64.tar.gz":"12a6abb9c2902cf48a21120da13f87fde1ed1b71a13330712949e8db818708ba","node-v22.22.2-darwin-x64.tar.xz":"b6a384bba1a7ec585e5a91a452b63f676b940584ff57b5c9cf0541c8db60023e","node-v22.22.2-headers.tar.gz":"90e5ef0fdf02f88487f904a798836b35bd44896046d502873bc625ac2baeded2","node-v22.22.2-headers.tar.xz":"b4dde76c01769ae141de9228cc47dd53853cde2fd94f7d40192273ec79dd405b","node-v22.22.2-linux-arm64.tar.gz":"b2f3a96f31486bfc365192ad65ced14833ad2a3c2e1bcefec4846902f264fa28","node-v22.22.2-linux-arm64.tar.xz":"e9e1930fd321a470e29bb68f30318bf58e3ecb4acb4f1533fb19c58328a091fe","node-v22.22.2-linux-armv7l.tar.gz":"465162c9e1821b2168b2740351ae8f191b24b58313f0cf9873a7ccd200a66e12","node-v22.22.2-linux-armv7l.tar.xz":"2ebc6746e517f345da340ec76a108203eb6c2365391eb525c0e0dd6135b0b9df","node-v22.22.2-linux-ppc64le.tar.gz":"f661dd525231faf113bd484129169d222b84ef40c091b5dca04a104d43e25d07","node-v22.22.2-linux-ppc64le.tar.xz":"14045b5a5030d35ca0030fb7e870bd11a651eb9b57323ebc0021e8d78ac6bac9","node-v22.22.2-linux-s390x.tar.gz":"4c28684a4c75683c491464f7fa168cd37752ed343fc27fb85b75806517e340cb","node-v22.22.2-linux-s390x.tar.xz":"9e4a07c291b8949289c6ea8ee61b1d14666a4810feae776a8d1eb1f57e03a2fb","node-v22.22.2-linux-x64.tar.gz":"978978a635eef872fa68beae09f0aad0bbbae6757e444da80b570964a97e62a3","node-v22.22.2-linux-x64.tar.xz":"88fd1ce767091fd8d4a99fdb2356e98c819f93f3b1f8663853a2dee9b438068a","node-v22.22.2-win-arm64.7z":"ed1b73ffb642978e669786f9115d2579e890a3f9bf3dcd7c73272047b4895a17","node-v22.22.2-win-arm64.zip":"380d375cf650c5a7f2ef3ce29ac6ea9a1c9d2ec8ea8e8391e1a34fd543886ab3","node-v22.22.2-win-x64.7z":"c87622c838f312d1fcc635e09034013e983ebe8df039a62ab46c22b34b9b8a0c","node-v22.22.2-win-x64.zip":"7c93e9d92bf68c07182b471aa187e35ee6cd08ef0f24ab060dfff605fcc1c57c","node-v22.22.2-win-x86.7z":"d73718f162d286d1deaf911d8bf224ba823a877cd0ed23c0d09b43923f6bd699","node-v22.22.2-win-x86.zip":"ca892f829a733109e341c43585fd2094177e9d2f2c45f97c7ed3cf329d5427c5","node-v22.22.2-x64.msi":"57456aa33fcd6fb6a9418e09227de0b0ca604f7b2123566acc66b555cb2f42e5","node-v22.22.2-x86.msi":"e43cf42f461cbfea23a079925cfdd132a18cf66d4e30f64ec5ab4ec31dbb41f3","node-v22.22.2.pkg":"ff08ad19678de4ca2af34b58b73b272c555449c6f2d91487ca6fe0a697f9eabe","node-v22.22.2.tar.gz":"f4b9606f33aef725a77b6292460102b48b80902571a8bb94cd769837ee0577df","node-v22.22.2.tar.xz":"b6bedd3a8cacd5df7df015a5088264b12c74a277ba60684cb9642ae8eb743132","win-arm64/node.exe":"1a338f2467a566197ed8b309240a3a372f5d72458f9c7e5c9613ad6ccae1e0c0","win-arm64/node.lib":"9b75bbc3be72c84f1d41cd6abb6e5ecc333836015e40a6267ce755554874a13a","win-arm64/node_pdb.7z":"d8439627dd1081c37267c77a79cf7f21c0a7cfd85c582fc3d6361d4b6a720388","win-arm64/node_pdb.zip":"76a309aae5afd000b87359a4d26c2392dfc231ef626c1a77ec103452677edad4","win-x64/node.exe":"ae1a50511be58e987483fdbc12125407443926d2d394669ade2352776e920dd3","win-x64/node.lib":"0d8d8bcc11daea60f5dd4da414e72ccb785718345ec8fbec52cfc7d1a2326293","win-x64/node_pdb.7z":"0431a2383c9ceec6bd46d5d96fec1342c0adf7bd57528312fe4812e32e1d2e5c","win-x64/node_pdb.zip":"7a5071732adc414638f4a8e06926820410dfd6421badbe0221dfa594ec2a766f","win-x86/node.exe":"ed2aff66c21ea111e517b3c8a6857c35d222cc83e12ff66d9c03b61e2e0558e7","win-x86/node.lib":"a07e94777fb491c1a59103b6987417df35a1dd0a9682220bba43d3c602b8b414","win-x86/node_pdb.7z":"0f43bd6b98aa25bc7067cf374de59ec853035778ff4b6ce2fb118dc67f5eaee9","win-x86/node_pdb.zip":"ffd472e223a8dbde11867016e51744dadb3e55af8dc3d663fb605a1560a63017"}
+gyp http 200 https://nodejs.org/download/release/v22.22.2/win-arm64/node.lib
+gyp verb content checksum win-arm64/node.lib 9b75bbc3be72c84f1d41cd6abb6e5ecc333836015e40a6267ce755554874a13a
+gyp verb download contents checksum {"win-arm64/node.lib":"9b75bbc3be72c84f1d41cd6abb6e5ecc333836015e40a6267ce755554874a13a"}
+gyp verb validating download checksum for win-arm64/node.lib (9b75bbc3be72c84f1d41cd6abb6e5ecc333836015e40a6267ce755554874a13a == 9b75bbc3be72c84f1d41cd6abb6e5ecc333836015e40a6267ce755554874a13a)
+gyp verb get node dir target node version installed: 22.22.2
+gyp verb build dir attempting to create "build" dir: D:\kino\opros\opros\node_modules\node-pty\build
+gyp verb build dir "build" dir needed to be created? Yes
+gyp verb find VS --msvs_version was not set on the command line
+gyp verb find VS running in VS Command Prompt, installation path is:
+gyp verb find VS "D:\Program Files\vis"
+gyp verb find VS - will only use this version
+gyp verb find VS checking VS2022 (17.14.45) found at:
+gyp verb find VS "D:\Program Files\vis"
+gyp verb find VS - found "Visual Studio C++ core features"
+gyp verb find VS - found VC++ toolset: v143
+gyp verb find VS - found Windows SDK: 10.0.26100.0
+gyp info find VS using VS2022 (17.14.45) found at:
+gyp info find VS "D:\Program Files\vis"
+gyp info find VS run with --verbose for detailed information
+gyp verb build/config.gypi creating config file
+gyp verb build/config.gypi writing out config file: D:\kino\opros\opros\node_modules\node-pty\build\config.gypi
+gyp verb config.gypi checking for gypi file: D:\kino\opros\opros\node_modules\node-pty\config.gypi
+gyp verb common.gypi checking for gypi file: D:\kino\opros\opros\node_modules\node-pty\common.gypi
+gyp verb gyp gyp format was not specified; forcing "msvs"
+gyp info spawn C:\Users\kiril\AppData\Local\Microsoft\WindowsApps\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\python.exe
+gyp info spawn args [
+gyp info spawn args 'D:\\kino\\opros\\opros\\node_modules\\node-gyp\\gyp\\gyp_main.py',
+gyp info spawn args 'binding.gyp',
+gyp info spawn args '-f',
+gyp info spawn args 'msvs',
+gyp info spawn args '-I',
+gyp info spawn args 'D:\\kino\\opros\\opros\\node_modules\\node-pty\\build\\config.gypi',
+gyp info spawn args '-I',
+gyp info spawn args 'D:\\kino\\opros\\opros\\node_modules\\node-gyp\\addon.gypi',
+gyp info spawn args '-I',
+gyp info spawn args 'C:\\Users\\kiril\\AppData\\Local\\node-gyp\\Cache\\22.22.2\\include\\node\\common.gypi',
+gyp info spawn args '-Dlibrary=shared_library',
+gyp info spawn args '-Dvisibility=default',
+gyp info spawn args '-Dnode_root_dir=C:\\Users\\kiril\\AppData\\Local\\node-gyp\\Cache\\22.22.2',
+gyp info spawn args '-Dnode_gyp_dir=D:\\kino\\opros\\opros\\node_modules\\node-gyp',
+gyp info spawn args '-Dnode_lib_file=C:\\\\Users\\\\kiril\\\\AppData\\\\Local\\\\node-gyp\\\\Cache\\\\22.22.2\\\\<(target_arch)\\\\node.lib',
+gyp info spawn args '-Dmodule_root_dir=D:\\kino\\opros\\opros\\node_modules\\node-pty',
+gyp info spawn args '-Dnode_engine=v8',
+gyp info spawn args '--depth=.',
+gyp info spawn args '--no-parallel',
+gyp info spawn args '--generator-output',
+gyp info spawn args 'D:\\kino\\opros\\opros\\node_modules\\node-pty\\build',
+gyp info spawn args '-Goutput_dir=.'
+gyp info spawn args ]
+gyp verb build type Release
+gyp verb architecture arm64
+gyp verb node dev dir C:\Users\kiril\AppData\Local\node-gyp\Cache\22.22.2
+gyp verb python C:\Users\kiril\AppData\Local\Microsoft\WindowsApps\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\python.exe
+gyp verb found first Solution file build/binding.sln
+gyp verb using MSBuild: D:\Program Files\vis\MSBuild\Current\Bin\MSBuild.exe
+gyp info spawn D:\Program Files\vis\MSBuild\Current\Bin\MSBuild.exe
+gyp info spawn args [
+gyp info spawn args 'build/binding.sln',
+gyp info spawn args '/nologo',
+gyp info spawn args '/nodeReuse:false',
+gyp info spawn args '/p:Configuration=Release;Platform=ARM64'
+gyp info spawn args ]
+Сборка начата 02.12.2026 16:09:13.
+
+Проект "D:\kino\opros\opros\node_modules\node-pty\build\binding.sln" в узле 1 (целевые объекты по умолчанию).
+ValidateSolutionConfiguration:
+  Создание конфигурации решения "Release|ARM64".
+Проект "D:\kino\opros\opros\node_modules\node-pty\build\binding.sln" (1) выполняет сборку "D:\kino\opros\opros\node_modules\node-pty\build\conpty.vcxproj.metaproj" (2) в узле 1 (целевые объекты по умолчанию).
+Проект "D:\kino\opros\opros\node_modules\node-pty\build\conpty.vcxproj.metaproj" (2) выполняет сборку "D:\kino\opros\opros\node_modules\node-pty\build\node_modules\node-addon-api\node_addon_api_except.vcxproj" (3) в узле 1 (целевые объекты по умолчанию).
+PrepareForBuild:
+  Создание каталога "Release\obj\node_addon_api_except\".
+  Структурированный вывод включен. Форматирование диагностики компилятора будет отражать иерархию ошибок. Подробнее см. https://aka.ms/cpp/structured-output.
+  Создание каталога "D:\kino\opros\opros\node_modules\node-pty\build\Release\".
+  Создание каталога "Release\obj\node_addon_api_except\node_add.13DAA729.tlog\".
+InitializeBuildStatus:
+  Создание "Release\obj\node_addon_api_except\node_add.13DAA729.tlog\unsuccessfulbuild", так как было задано "AlwaysCreate".
+  Обращение к "Release\obj\node_addon_api_except\node_add.13DAA729.tlog\unsuccessfulbuild".
+FinalizeBuildStatus:
+  Файл "Release\obj\node_addon_api_except\node_add.13DAA729.tlog\unsuccessfulbuild" удаляется.
+  Обращение к "Release\obj\node_addon_api_except\node_add.13DAA729.tlog\node_addon_api_except.lastbuildstate".
+Сборка проекта "D:\kino\opros\opros\node_modules\node-pty\build\node_modules\node-addon-api\node_addon_api_except.vcxproj" завершена (целевые объекты по умолчанию).
+Проект "D:\kino\opros\opros\node_modules\node-pty\build\conpty.vcxproj.metaproj" (2) выполняет сборку "D:\kino\opros\opros\node_modules\node-pty\build\conpty.vcxproj" (4) в узле 1 (целевые объекты по умолчанию).
+PrepareForBuild:
+  Создание каталога "Release\obj\conpty\".
+D:\Program Files\vis\MSBuild\Microsoft\VC\v170\Microsoft.CppBuild.targets(511,5): error MSB8040: для этого проекта требуются библиотеки с устранением рисков Spectre. Установите их с помощью установщика Visual Studio (вкладка "Отдельные компоненты") для всех используемых архитектур и наборов инструментов. Дополнительные сведения см. на странице https://aka.ms/Ofhn4c [D:\kino\opros\opros\node_modules\node-pty\build\conpty.vcxproj]
+Сборка проекта "D:\kino\opros\opros\node_modules\node-pty\build\conpty.vcxproj" завершена (целевые объекты по умолчанию) с ошибкой.
+Сборка проекта "D:\kino\opros\opros\node_modules\node-pty\build\conpty.vcxproj.metaproj" завершена (целевые объекты по умолчанию) с ошибкой.
+Проект "D:\kino\opros\opros\node_modules\node-pty\build\binding.sln" (1) выполняет сборку "D:\kino\opros\opros\node_modules\node-pty\build\conpty_console_list.vcxproj.metaproj" (5) в узле 1 (целевые объекты по умолчанию).
+Проект "D:\kino\opros\opros\node_modules\node-pty\build\conpty_console_list.vcxproj.metaproj" (5) выполняет сборку "D:\kino\opros\opros\node_modules\node-pty\build\conpty_console_list.vcxproj" (6) в узле 1 (целевые объекты по умолчанию).
+PrepareForBuild:
+  Создание каталога "Release\obj\conpty_console_list\".
+D:\Program Files\vis\MSBuild\Microsoft\VC\v170\Microsoft.CppBuild.targets(511,5): error MSB8040: для этого проекта требуются библиотеки с устранением рисков Spectre. Установите их с помощью установщика Visual Studio (вкладка "Отдельные компоненты") для всех используемых архитектур и наборов инструментов. Дополнительные сведения см. на странице https://aka.ms/Ofhn4c [D:\kino\opros\opros\node_modules\node-pty\build\conpty_console_list.vcxproj]
+Сборка проекта "D:\kino\opros\opros\node_modules\node-pty\build\conpty_console_list.vcxproj" завершена (целевые объекты по умолчанию) с ошибкой.
+Сборка проекта "D:\kino\opros\opros\node_modules\node-pty\build\conpty_console_list.vcxproj.metaproj" завершена (целевые объекты по умолчанию) с ошибкой.
+Проект "D:\kino\opros\opros\node_modules\node-pty\build\binding.sln" (1) выполняет сборку "D:\kino\opros\opros\node_modules\node-pty\build\deps\winpty\src\winpty-agent.vcxproj" (7) в узле 1 (целевые объекты по умолчанию).
+PrepareForBuild:
+  Создание каталога "Release\obj\winpty-agent\".
+D:\Program Files\vis\MSBuild\Microsoft\VC\v170\Microsoft.CppBuild.targets(511,5): error MSB8040: для этого проекта требуются библиотеки с устранением рисков Spectre. Установите их с помощью установщика Visual Studio (вкладка "Отдельные компоненты") для всех используемых архитектур и наборов инструментов. Дополнительные сведения см. на странице https://aka.ms/Ofhn4c [D:\kino\opros\opros\node_modules\node-pty\build\deps\winpty\src\winpty-agent.vcxproj]
+Сборка проекта "D:\kino\opros\opros\node_modules\node-pty\build\deps\winpty\src\winpty-agent.vcxproj" завершена (целевые объекты по умолчанию) с ошибкой.
+Проект "D:\kino\opros\opros\node_modules\node-pty\build\binding.sln" (1) выполняет сборку "D:\kino\opros\opros\node_modules\node-pty\build\deps\winpty\src\winpty.vcxproj" (8) в узле 1 (целевые объекты по умолчанию).
+PrepareForBuild:
+  Создание каталога "Release\obj\winpty\".
+D:\Program Files\vis\MSBuild\Microsoft\VC\v170\Microsoft.CppBuild.targets(511,5): error MSB8040: для этого проекта требуются библиотеки с устранением рисков Spectre. Установите их с помощью установщика Visual Studio (вкладка "Отдельные компоненты") для всех используемых архитектур и наборов инструментов. Дополнительные сведения см. на странице https://aka.ms/Ofhn4c [D:\kino\opros\opros\node_modules\node-pty\build\deps\winpty\src\winpty.vcxproj]
+Сборка проекта "D:\kino\opros\opros\node_modules\node-pty\build\deps\winpty\src\winpty.vcxproj" завершена (целевые объекты по умолчанию) с ошибкой.
+Сборка проекта "D:\kino\opros\opros\node_modules\node-pty\build\binding.sln" завершена (целевые объекты по умолчанию) с ошибкой.
+
+Ошибка сборки.
+
+"D:\kino\opros\opros\node_modules\node-pty\build\binding.sln" (целевой объект по умолчанию) (1) ->
+"D:\kino\opros\opros\node_modules\node-pty\build\conpty.vcxproj.metaproj" (целевой объект по умолчанию) (2) ->
+"D:\kino\opros\opros\node_modules\node-pty\build\conpty.vcxproj" (целевой объект по умолчанию) (4) ->
+(Целевой объект PrepareForBuild) -> 
+  D:\Program Files\vis\MSBuild\Microsoft\VC\v170\Microsoft.CppBuild.targets(511,5): error MSB8040: для этого проекта требуются библиотеки с устранением рисков Spectre. Установите их с помощью установщика Visual Studio (вкладка "Отдельные компоненты") для всех используемых архитектур и наборов инструментов. Дополнительные сведения см. на странице https://aka.ms/Ofhn4c [D:\kino\opros\opros\node_modules\node-pty\build\conpty.vcxproj]
+
+
+"D:\kino\opros\opros\node_modules\node-pty\build\binding.sln" (целевой объект по умолчанию) (1) ->
+"D:\kino\opros\opros\node_modules\node-pty\build\conpty_console_list.vcxproj.metaproj" (целевой объект по умолчанию) (5) ->
+"D:\kino\opros\opros\node_modules\node-pty\build\conpty_console_list.vcxproj" (целевой объект по умолчанию) (6) ->
+  D:\Program Files\vis\MSBuild\Microsoft\VC\v170\Microsoft.CppBuild.targets(511,5): error MSB8040: для этого проекта требуются библиотеки с устранением рисков Spectre. Установите их с помощью установщика Visual Studio (вкладка "Отдельные компоненты") для всех используемых архитектур и наборов инструментов. Дополнительные сведения см. на странице https://aka.ms/Ofhn4c [D:\kino\opros\opros\node_modules\node-pty\build\conpty_console_list.vcxproj]
+
+
+"D:\kino\opros\opros\node_modules\node-pty\build\binding.sln" (целевой объект по умолчанию) (1) ->
+"D:\kino\opros\opros\node_modules\node-pty\build\deps\winpty\src\winpty-agent.vcxproj" (целевой объект по умолчанию) (7) ->
+  D:\Program Files\vis\MSBuild\Microsoft\VC\v170\Microsoft.CppBuild.targets(511,5): error MSB8040: для этого проекта требуются библиотеки с устранением рисков Spectre. Установите их с помощью установщика Visual Studio (вкладка "Отдельные компоненты") для всех используемых архитектур и наборов инструментов. Дополнительные сведения см. на странице https://aka.ms/Ofhn4c [D:\kino\opros\opros\node_modules\node-pty\build\deps\winpty\src\winpty-agent.vcxproj]
+
+
+"D:\kino\opros\opros\node_modules\node-pty\build\binding.sln" (целевой объект по умолчанию) (1) ->
+"D:\kino\opros\opros\node_modules\node-pty\build\deps\winpty\src\winpty.vcxproj" (целевой объект по умолчанию) (8) ->
+  D:\Program Files\vis\MSBuild\Microsoft\VC\v170\Microsoft.CppBuild.targets(511,5): error MSB8040: для этого проекта требуются библиотеки с устранением рисков Spectre. Установите их с помощью установщика Visual Studio (вкладка "Отдельные компоненты") для всех используемых архитектур и наборов инструментов. Дополнительные сведения см. на странице https://aka.ms/Ofhn4c [D:\kino\opros\opros\node_modules\node-pty\build\deps\winpty\src\winpty.vcxproj]
+
+    Предупреждений: 0
+    Ошибок: 4
+
+Прошло времени 00:00:00.41
+gyp ERR! build error 
+gyp ERR! stack Error: `D:\Program Files\vis\MSBuild\Current\Bin\MSBuild.exe` failed with exit code: 1
+gyp ERR! stack at ChildProcess.<anonymous> (D:\kino\opros\opros\node_modules\node-gyp\lib\build.js:219:23)
+gyp ERR! stack at ChildProcess.emit (node:events:519:28)
+gyp ERR! stack at ChildProcess._handle.onexit (node:internal/child_process:293:12)
+gyp ERR! System Windows_NT 10.0.19045
+gyp ERR! command "C:\\Program Files\\nodejs\\node.exe" "D:\\kino\\opros\\opros\\node_modules\\node-gyp\\bin\\node-gyp.js" "rebuild" "--verbose" "--arch=arm64"
+gyp ERR! cwd D:\kino\opros\opros\node_modules\node-pty
+gyp ERR! node -v v22.22.2
+gyp ERR! node-gyp -v v12.3.0
+gyp ERR! not ok 

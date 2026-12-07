@@ -1,0 +1,48 @@
+[info] Initializing MSVC x64 environment from "D:\Program Files\vis"...
+**********************************************************************
+** Visual Studio 2022 Developer Command Prompt v17.14.45
+** Copyright (c) 2025 Microsoft Corporation
+**********************************************************************
+[vcvarsall.bat] Environment initialized for: 'x64'
+[info] VCTargetsPath=D:\Program Files\vis\MSBuild\Microsoft\VC\v170\
+[info] VCToolsVersion=14.44.35207
+[info] Running: npx nx run rapid-cmi5-electron:make -- --x64
+
+
+[2m> [22m[2mnx run[22m rapid-cmi5-electron:make --x64
+
+[1m[33m*********************************************************[39m[22m
+[1m[33mDO NOT FORGET TO REBUILD YOUR FRONTEND & BACKEND PROJECTS[39m[22m
+[1m[33mFOR PRODUCTION BEFORE PACKAGING / MAKING YOUR ARTIFACT![39m[22m
+[1m[33m*********************************************************[39m[22m
+  [34m•[39m 
+electron-builder  [34mversion[39m=26.8.1 [34mos[39m=10.0.19045
+  [33m•[39m description is missed in the package.json  [33mappPackageFile[39m=D:\kino\opros\opros\package.json
+  [33m•[39m author is missed in the package.json  [33mappPackageFile[39m=D:\kino\opros\opros\package.json
+  [34m•[39m @electron/rebuild already used by electron-builder, please consider to remove excess dependency from devDependencies
+To ensure your native dependencies are always matched electron version, simply add script `"postinstall": "electron-builder install-app-deps" to your `package.json`
+[1m[31mValidationError: Invalid configuration object. electron-builder 26.8.1 has been initialized using a configuration object that does not match the API schema.[39m[22m
+[1m[31m - configuration has an unknown property 'x64'. These properties are valid:[39m[22m
+[1m[31m   object { afterAllArtifactBuild?, afterExtract?, afterPack?, afterSign?, apk?, appId?, appImage?, appx?, appxManifestCreated?, artifactBuildCompleted?, artifactBuildStarted?, artifactName?, asar?, asarUnpack?, beforeBuild?, beforePack?, buildDependenciesFromSource?, buildNumber?, buildVersion?, compression?, concurrency?, copyright?, cscKeyPassword?, cscLink?, deb?, defaultArch?, detectUpdateChannel?, directories?, disableDefaultIgnoredFiles?, disableSanityCheckAsar?, dmg?, downloadAlternateFFmpeg?, electronBranding?, electronCompile?, electronDist?, electronDownload?, electronFuses?, electronLanguages?, electronUpdaterCompatibility?, electronVersion?, executableName?, extends?, extraFiles?, extraMetadata?, extraResources?, fileAssociations?, files?, flatpak?, forceCodeSigning?, framework?, freebsd?, generateUpdatesFilesForAllChannels?, icon?, includePdb?, launchUiVersion?, linux?, mac?, mas?, masDev?, msi?, msiProjectCreated?, msiWrapped?, nativeRebuilder?, nodeGypRebuild?, nodeVersion?, npmArgs?, npmRebuild?, nsis?, nsisWeb?, onNodeModuleFile?, p5p?, pacman?, pkg?, portable?, productName?, protocols?, publish?, releaseInfo?, removePackageKeywords?, removePackageScripts?, rpm?, snap?, squirrelWindows?, target?, toolsets?, win?, $schema? }[39m[22m
+[1m[31m     How to fix:[39m[22m
+[1m[31m     1. Open https://www.electron.build/configuration[39m[22m
+[1m[31m     2. Search the option name on the page (or type in into Search to find across the docs).[39m[22m
+[1m[31m       * Not found? The option was deprecated or not exists (check spelling).[39m[22m
+[1m[31m       * Found? Check that the option in the appropriate place. e.g. "title" only in the "dmg", not in the root.[39m[22m
+[1m[31m[39m[22m
+[1m[31m    at validate (D:\kino\opros\opros\node_modules\@develar\schema-utils\dist\validate.js:86:11)[39m[22m
+[1m[31m    at validateConfiguration (D:\kino\opros\opros\node_modules\electron-builder\node_modules\app-builder-lib\src\util\config\config.ts:239:3)[39m[22m
+[1m[31m    at Packager.validateConfig (D:\kino\opros\opros\node_modules\electron-builder\node_modules\app-builder-lib\src\packager.ts:398:5)[39m[22m
+[1m[31m    at Packager.build (D:\kino\opros\opros\node_modules\electron-builder\node_modules\app-builder-lib\src\packager.ts:406:5)[39m[22m
+[1m[31m    at executeFinally (D:\kino\opros\opros\node_modules\builder-util\src\promise.ts:12:14)[39m[22m
+
+
+
+[0m[7m[1m[31m NX [39m[22m[27m[0m  [31mRunning target [1mmake[22m for project rapid-cmi5-electron failed[39m
+
+[2mFailed tasks:[22m
+
+[2m-[22m rapid-cmi5-electron:make
+
+[2mHint: run the command with[22m --verbose [2mfor more details.[22m
+

@@ -25,6 +25,7 @@
     "nxe:test:backend": "nx test rapid-cmi5-electron",
     "nxe:package:app": "nx run rapid-cmi5-electron:make --prepackageOnly",
     "nxe:make:app": "nx run rapid-cmi5-electron:make",
+    "build:win": "npm run nxe:build:frontend && npm run nxe:build:backend && npm run nxe:make:app",
     "reset:moodle": "node apps/cc-cmi5-moodle-e2e/scripts/reset-progress.js"
   },
   "browserslist": [
