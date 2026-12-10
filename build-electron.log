@@ -1,0 +1,50 @@
+
+[0m[7m[1m[36m NX [39m[22m[27m[0m  [36mRunning target [1mbuild[22m for project rapid-cmi5-electron and [1m1[22m task it depends on:[39m
+
+
+
+[2m> [22m[2mnx run[22m cmi5-build-common:build  [2m[existing outputs match the cache, left as is][22m
+
+
+[2m> [22m[2mnx run[22m rapid-cmi5-electron:build:production
+
+assets by path assets/cc-cmi5-player-dist/*.js 14.5 MiB
+  assets by status 12.6 MiB [big] 4 assets
+  + 176 assets
+assets by status 7.49 MiB [compared for emit]
+  assets by path assets/ 2.02 MiB 28 assets
+  assets by path *.js 5.26 MiB 2 assets
+  + 1 asset
+assets by path assets/cc-cmi5-player-dist/assets/ 2.09 MiB 21 assets
+assets by path assets/cc-cmi5-player-dist/*.css 175 KiB
+  asset assets/cc-cmi5-player-dist/main.d4ea1c7979ad0879.css 121 KiB [emitted] [from: apps/rapid-cmi5-electron/src/assets/cc-cmi5-player-dist/main.d4ea1c7979ad0879.css] [copied]
+  asset assets/cc-cmi5-player-dist/styles.993f4132d78c6e20.css 53.5 KiB [emitted] [from: apps/rapid-cmi5-electron/src/assets/cc-cmi5-player-dist/styles.993f4132d78c6e20.css] [copied]
+assets by path assets/cc-cmi5-player-dist/*.json 27.6 KiB
+  asset assets/cc-cmi5-player-dist/cfg.json 27.4 KiB [emitted] [from: apps/rapid-cmi5-electron/src/assets/cc-cmi5-player-dist/cfg.json] [copied]
+  asset assets/cc-cmi5-player-dist/player-manifest.json 182 bytes [emitted] [from: apps/rapid-cmi5-electron/src/assets/cc-cmi5-player-dist/player-manifest.json] [copied]
++ 5 assets
+orphan modules 392 KiB [orphan] 172 modules
+runtime modules 1.95 KiB 9 modules
+modules by path ./node_modules/ 4.6 MiB
+  javascript modules 4.6 MiB 886 modules
+  json modules 3.07 KiB 2 modules
+modules by path ./packages/common/ 69.6 KiB
+  modules by path ./packages/common/src/lib/ 69 KiB 40 modules
+  ./packages/common/src/index.ts 162 bytes [built] [code generated]
+  ./packages/common/package.json 448 bytes [built] [code generated]
+modules by path ./apps/rapid-cmi5-electron/src/ 142 KiB 35 modules
++ 22 modules
+WARNING in ./packages/common/src/lib/courseBuilders/versions.ts 2:27-34
+Should not import the named export 'version' (imported as 'version') from default-exporting module (only default export is available soon)
+ @ ./packages/common/src/lib/courseBuilders/index.ts 5:0-27 5:0-27
+ @ ./packages/common/src/index.ts 1:0-37 1:0-37
+ @ ./apps/rapid-cmi5-electron/src/app/api/cmi5Builder/build.ts 4:0-105 50:31-49 54:18-36 55:28-43
+ @ ./apps/rapid-cmi5-electron/src/main.ts 10:0-58 163:20-31
+webpack 5.106.2 compiled with 1 warning in 39242 ms
+
+
+
+[0m[7m[1m[32m NX [39m[22m[27m[0m  [32mSuccessfully ran target [1mbuild[22m for project rapid-cmi5-electron and [1m1[22m task it depends on[39m
+
+[2mNx read the output from the cache instead of running the command for 1 out of 2 tasks.[22m
+

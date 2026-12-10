@@ -1,0 +1,59 @@
+[info] Initializing MSVC x64 environment from "D:\Program Files\vis"...
+**********************************************************************
+** Visual Studio 2022 Developer Command Prompt v17.14.45
+** Copyright (c) 2025 Microsoft Corporation
+**********************************************************************
+[vcvarsall.bat] Environment initialized for: 'x64'
+[info] VCTargetsPath=D:\Program Files\vis\MSBuild\Microsoft\VC\v170\
+[info] VCToolsVersion=14.44.35207
+[info] Running: npx nx run rapid-cmi5-electron:make 
+
+
+[2m> [22m[2mnx run[22m rapid-cmi5-electron:make
+
+[1m[33m*********************************************************[39m[22m
+[1m[33mDO NOT FORGET TO REBUILD YOUR FRONTEND & BACKEND PROJECTS[39m[22m
+[1m[33mFOR PRODUCTION BEFORE PACKAGING / MAKING YOUR ARTIFACT![39m[22m
+[1m[33m*********************************************************[39m[22m
+  [34m•[39m 
+electron-builder  [34mversion[39m=26.8.1 [34mos[39m=10.0.19045
+  [33m•[39m description is missed in the package.json  [33mappPackageFile[39m=D:\kino\opros\opros\package.json
+  [33m•[39m 
+author is missed in the package.json  [33mappPackageFile[39m=D:\kino\opros\opros\package.json
+  [34m•[39m @electron/rebuild already used by electron-builder, please consider to remove excess dependency from devDependencies
+To ensure your native dependencies are always matched electron version, simply add script `"postinstall": "electron-builder install-app-deps" to your `package.json`
+  [34m•[39m executing @electron/rebuild  [34melectronVersion[39m=39.8.10 [34march[39m=x64 [34mbuildFromSource[39m=false [34mworkspaceRoot[39m=D:\kino\opros\opros [34mprojectDir[39m=./ [34mappDir[39m=./
+  [34m•[39m installing native dependencies  [34march[39m=x64
+  [34m•[39m preparing       [34mmoduleName[39m=node-pty [34march[39m=x64
+  [34m•[39m finished        [34mmoduleName[39m=node-pty [34march[39m=x64
+  [34m•[39m completed installing native dependencies
+  [34m•[39m packaging       [34mplatform[39m=win32 [34march[39m=x64 [34melectron[39m=39.8.10 [34mappOutDir[39m=dist\executables\win-unpacked
+[31m  ⨯ [0m[31mremove D:\kino\opros\opros\dist\executables\win-unpacked\chrome_100_percent.pak: Access is denied.
+github.com/develar/go-fs-util.EnsureEmptyDir
+	/Users/runner/go/pkg/mod/github.com/develar/go-fs-util@v0.0.0-20190620175131-69a2d4542206/fs.go:98
+github.com/develar/app-builder/pkg/electron.UnpackElectron.func1.1
+	/Users/runner/work/app-builder/app-builder/pkg/electron/electronUnpack.go:38
+github.com/develar/app-builder/pkg/util.MapAsyncConcurrency.func2
+	/Users/runner/work/app-builder/app-builder/pkg/util/async.go:68
+runtime.goexit
+	/Users/runner/hostedtoolcache/go/1.21.13/arm64/src/runtime/asm_amd64.s:1650[0m  
+[1m[31mError: D:\kino\opros\opros\node_modules\app-builder-bin\win\x64\app-builder.exe process failed ERR_ELECTRON_BUILDER_CANNOT_EXECUTE[39m[22m
+[1m[31mExit code:[39m[22m
+[1m[31m1[39m[22m
+[1m[31m    at ChildProcess.<anonymous> (D:\kino\opros\opros\node_modules\builder-util\src\util.ts:272:14)[39m[22m
+[1m[31m    at Object.onceWrapper (node:events:634:26)[39m[22m
+[1m[31m    at ChildProcess.emit (node:events:519:28)[39m[22m
+[1m[31m    at ChildProcess.cp.emit (D:\kino\opros\opros\node_modules\cross-spawn\lib\enoent.js:34:29)[39m[22m
+[1m[31m    at maybeClose (node:internal/child_process:1101:16)[39m[22m
+[1m[31m    at Process.ChildProcess._handle.onexit (node:internal/child_process:304:5)[39m[22m
+
+
+
+[0m[7m[1m[31m NX [39m[22m[27m[0m  [31mRunning target [1mmake[22m for project rapid-cmi5-electron failed[39m
+
+[2mFailed tasks:[22m
+
+[2m-[22m rapid-cmi5-electron:make
+
+[2mHint: run the command with[22m --verbose [2mfor more details.[22m
+

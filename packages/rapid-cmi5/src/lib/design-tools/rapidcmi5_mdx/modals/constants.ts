@@ -1,10 +1,9 @@
 export const cacheWarning =
-  'Changes will be committed locally. Commits are saved to the local folder you selected when creating the project.';
+  'Изменения будут зафиксированы (коммит) локально. Коммиты сохраняются в локальную папку, выбранную при создании проекта.';
 export const pushCommits =
-  'Commits will be pushed to the main branch of the linked remote repository';
+  'Коммиты будут отправлены в основную ветку привязанного удалённого репозитория';
 export const remindFileSystem =
-  'Content is stored locally, Use Version Control to back up your work!';
-
+  'Содержимое хранится локально. Используйте систему контроля версий для резервного копирования!';
 // modal ids
 export const cloneRepoModalId = 'cloneRepoModalId';
 export const createLocalRepoModalId = 'createLocalRepoModalId';
@@ -27,3 +26,4 @@ export const selectRepoModalId = 'selectRepoModalId';
 export const setGitConfigModalId = 'setGitConfigModalId';
 export const testInPlayerModalId = 'testInPlayerModalId';
 export const warningModalId = 'warning';
+

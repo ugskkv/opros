@@ -34,7 +34,7 @@
     "target": [
       {
         "target": "nsis",
-        "arch": ["x64", "arm64"]
+        "arch": ["x64"]
       }
     ],
     "icon": "dist/apps/rapid-cmi5-electron/assets/icon.ico"
@@ -67,3 +67,4 @@
     }
   }
 }
+

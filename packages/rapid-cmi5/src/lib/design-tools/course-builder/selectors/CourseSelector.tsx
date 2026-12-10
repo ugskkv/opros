@@ -56,12 +56,12 @@ export default function CourseSelector({
       data-testid="course-selector"
       theValue={currentCoursePath || ''}
       onChange={handleSelect}
-      topicLabel="Course Directory"
+      topicLabel="Каталог курса"
       hasNoOptions={hasNoCourse}
       noOptionsPlaceholder={hasNoRepo ? noRepoSel : noneFound}
-      optionsPlaceholder="Select Course"
+      optionsPlaceholder="Выбрать курс"
       iconButtonHandler={onAction}
-      iconButtonTooltip="Create Course"
+      iconButtonTooltip="Создать курс"
       iconButtonDisabled={false}
       styleProps={styleProps}
       selectorStyleProps={{ width: '180px', height: 32, minHeight: 32 }}

@@ -1,0 +1,366 @@
+
+[0m[7m[1m[36m NX [39m[22m[27m[0m  [36mRunning target [1mbuild[22m for project cc-cmi5-player and [1m6[22m tasks it depends on:[39m
+
+
+
+[2m> [22m[2mnx run[22m cmi5-build-common:build
+
+Compiling TypeScript files for project "cmi5-build-common"...
+Done compiling TypeScript files for project "cmi5-build-common".
+
+[2m..\..\dist\packages\common\CHANGELOG.md[22m
+
+[2m..\..\dist\packages\common\README.md[22m
+
+[2m> [22m[2mnx run[22m rapid-cmi5-ui:build
+
+Compiling TypeScript files for project "rapid-cmi5-ui"...
+Done compiling TypeScript files for project "rapid-cmi5-ui".
+
+[2m..\..\..\..\..\..\dist\packages\ui\src\lib\cmi5\markdown\toc.css[22m
+
+[2m..\..\..\..\..\..\..\..\dist\packages\ui\src\lib\cmi5\mdx\animation\styles\animations.css[22m
+
+[2m..\..\..\..\..\..\..\..\dist\packages\ui\src\lib\cmi5\mdx\plugins\code\code-mirror.css[22m
+
+[2m..\..\..\..\..\..\..\..\dist\packages\ui\src\lib\cmi5\mdx\plugins\shared\styles.module.css[22m
+
+[2m..\..\..\..\..\..\..\..\..\dist\packages\ui\src\lib\cmi5\mdx\plugins\table\styles\table.module.css[22m
+
+[2m..\..\..\..\dist\packages\ui\src\lib\shared-styles.css[22m
+
+[2m> [22m[2mnx run[22m frontend-clients-devops-api:build
+
+[1m[33mrollup-plugin-typescript2 usage is deprecated and will be removed in Nx 23. Set 'useLegacyTypescriptPlugin: false' to use the official @rollup/plugin-typescript.[39m[22m
+Bundling frontend-clients-devops-api...
+Browserslist: browsers data (caniuse-lite) is 7 months old. Please run:
+  npx update-browserslist-db@latest
+  Why you should do it regularly: https://github.com/browserslist/update-db#readme
+[BABEL] Note: The code generator has deoptimised the styling of D:\kino\opros\opros\libs\frontend\clients\devops-api\src\lib\api.ts as it exceeds the max of 500KB.
+  [1mindex.esm.js[22m [36m2.12 MB[39m
+⚡ Done in 66.93s
+
+[2m> [22m[2mnx run[22m auth-keycloak:build
+
+Compiling TypeScript files for project "auth-keycloak"...
+Done compiling TypeScript files for project "auth-keycloak".
+
+[2m> [22m[2mnx run[22m rapid-cmi5-editor:build
+
+Compiling TypeScript files for project "rapid-cmi5-editor"...
+Done compiling TypeScript files for project "rapid-cmi5-editor".
+
+[2m..\..\..\..\..\..\..\..\..\dist\packages\rapid-cmi5\src\lib\design-tools\course-builder\GitViewer\Components\SelectedRepo\tree-view.css[22m
+
+[2m..\..\..\..\..\..\..\..\dist\packages\rapid-cmi5\src\lib\design-tools\rapidcmi5_mdx\drawers\components\lesson-tree.css[22m
+
+[2m..\..\..\..\..\..\..\dist\packages\rapid-cmi5\src\lib\design-tools\rapidcmi5_mdx\editors\RC5VisualEditor.css[22m
+
+[2m..\..\..\..\..\..\..\..\..\dist\packages\rapid-cmi5\src\lib\design-tools\rapidcmi5_mdx\plugins\animation\styles\animationIndicators.css[22m
+
+[2m..\..\..\..\..\..\..\..\..\dist\packages\rapid-cmi5\src\lib\design-tools\rapidcmi5_mdx\plugins\audio\styles\audio-plugin.module.css[22m
+
+[2m..\..\..\..\..\..\..\..\..\dist\packages\rapid-cmi5\src\lib\design-tools\rapidcmi5_mdx\plugins\draggable-block\styles\draggable-block.css[22m
+
+[2m..\..\..\..\..\..\..\..\..\dist\packages\rapid-cmi5\src\lib\design-tools\rapidcmi5_mdx\plugins\image\icons\image-preview.png[22m
+
+[2m..\..\..\..\..\..\..\..\..\dist\packages\rapid-cmi5\src\lib\design-tools\rapidcmi5_mdx\plugins\image\styles\image-plugin.module.css[22m
+
+[2m..\..\..\..\..\..\..\..\..\dist\packages\rapid-cmi5\src\lib\design-tools\rapidcmi5_mdx\plugins\link-dialog\styles\ui.module.css[22m
+
+[2m..\..\..\..\..\..\..\..\..\dist\packages\rapid-cmi5\src\lib\design-tools\rapidcmi5_mdx\plugins\video\styles\video-plugin.module.css[22m
+
+[2m..\..\..\..\..\..\..\..\..\dist\packages\rapid-cmi5\src\lib\design-tools\rapidcmi5_mdx\toolbar\components\assets\quoteAuthorPlaceholder.png[22m
+
+[2m> [22m[2mnx run[22m ui-api-hooks:build
+
+[1m[33mrollup-plugin-typescript2 usage is deprecated and will be removed in Nx 23. Set 'useLegacyTypescriptPlugin: false' to use the official @rollup/plugin-typescript.[39m[22m
+Bundling ui-api-hooks...
+Browserslist: browsers data (caniuse-lite) is 7 months old. Please run:
+  npx update-browserslist-db@latest
+  Why you should do it regularly: https://github.com/browserslist/update-db#readme
+node_modules/@mui/icons-material/esm/DirectionsRun.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/@mui/icons-material/esm/DirectionsRun.js" was ignored.
+node_modules/@mui/icons-material/esm/Autorenew.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/@mui/icons-material/esm/Autorenew.js" was ignored.
+node_modules/@mui/icons-material/esm/Done.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/@mui/icons-material/esm/Done.js" was ignored.
+node_modules/@mui/icons-material/esm/Dangerous.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/@mui/icons-material/esm/Dangerous.js" was ignored.
+node_modules/@mui/icons-material/esm/Replay.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/@mui/icons-material/esm/Replay.js" was ignored.
+node_modules/@mui/icons-material/esm/Delete.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/@mui/icons-material/esm/Delete.js" was ignored.
+node_modules/@mui/icons-material/esm/CheckCircle.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/@mui/icons-material/esm/CheckCircle.js" was ignored.
+node_modules/@mui/icons-material/esm/PauseCircle.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/@mui/icons-material/esm/PauseCircle.js" was ignored.
+"@rapid-cmi5/ui" is imported by "libs/frontend/clients/hooks/src/lib/api/status.tsx", but could not be resolved – treating it as an external dependency.
+"@rapid-cmi5/ui" is imported by "libs/frontend/clients/hooks/src/lib/api/useRangeResourceContainers.ts", but could not be resolved – treating it as an external dependency.
+"@rapid-cmi5/ui" is imported by "libs/frontend/clients/hooks/src/lib/api/config.ts", but could not be resolved – treating it as an external dependency.
+"@rangeos-nx/frontend/clients/devops-api" is imported by "libs/frontend/clients/hooks/src/lib/api/useCMI5Scenarios.ts", but could not be resolved – treating it as an external dependency.
+"@rangeos-nx/frontend/clients/devops-api" is imported by "libs/frontend/clients/hooks/src/lib/api/useRangeResourceScenarios.ts", but could not be resolved – treating it as an external dependency.
+"@rangeos-nx/frontend/clients/devops-api" is imported by "libs/frontend/clients/hooks/src/lib/api/useRangeResourceVMs.ts", but could not be resolved – treating it as an external dependency.
+"@rangeos-nx/frontend/clients/devops-api" is imported by "libs/frontend/clients/hooks/src/lib/api/useRangeResourceAutoGraders.ts", but could not be resolved – treating it as an external dependency.
+"@rangeos-nx/frontend/clients/devops-api" is imported by "libs/frontend/clients/hooks/src/lib/api/status.tsx", but could not be resolved – treating it as an external dependency.
+"@rangeos-nx/frontend/clients/devops-api" is imported by "libs/frontend/clients/hooks/src/lib/api/useScenarios.ts", but could not be resolved – treating it as an external dependency.
+"@rangeos-nx/frontend/clients/devops-api" is imported by "libs/frontend/clients/hooks/src/lib/api/useRangeResourceContainers.ts", but could not be resolved – treating it as an external dependency.
+node_modules/@mui/icons-material/esm/QuestionMark.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/@mui/icons-material/esm/QuestionMark.js" was ignored.
+node_modules/@mui/icons-material/esm/ErrorOutline.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/@mui/icons-material/esm/ErrorOutline.js" was ignored.
+node_modules/@mui/icons-material/esm/HourglassBottom.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/@mui/icons-material/esm/HourglassBottom.js" was ignored.
+node_modules/@mui/icons-material/esm/utils/createSvgIcon.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/@mui/icons-material/esm/utils/createSvgIcon.js" was ignored.
+"@rangeos-nx/frontend/clients/devops-api" is imported by "libs/frontend/clients/hooks/src/lib/api/useContainerSpecs.ts", but could not be resolved – treating it as an external dependency.
+"@rangeos-nx/frontend/clients/devops-api" is imported by "libs/frontend/clients/hooks/src/lib/api/useRangeConsoles.ts", but could not be resolved – treating it as an external dependency.
+"@rangeos-nx/frontend/clients/devops-api" is imported by "libs/frontend/clients/hooks/src/lib/api/useAutoGraders.tsx", but could not be resolved – treating it as an external dependency.
+node_modules/graphql-ws/lib/client.mjs (6:15): The 'this' keyword is equivalent to 'undefined' at the top level of an ES module, and has been rewritten
+node_modules/graphql-ws/lib/client.mjs (6:23): The 'this' keyword is equivalent to 'undefined' at the top level of an ES module, and has been rewritten
+node_modules/graphql-ws/lib/client.mjs (7:24): The 'this' keyword is equivalent to 'undefined' at the top level of an ES module, and has been rewritten
+node_modules/graphql-ws/lib/client.mjs (7:32): The 'this' keyword is equivalent to 'undefined' at the top level of an ES module, and has been rewritten
+node_modules/graphql-ws/lib/server.mjs (6:21): The 'this' keyword is equivalent to 'undefined' at the top level of an ES module, and has been rewritten
+node_modules/graphql-ws/lib/server.mjs (6:29): The 'this' keyword is equivalent to 'undefined' at the top level of an ES module, and has been rewritten
+node_modules/@mui/material/utils/index.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/@mui/material/utils/index.js" was ignored.
+node_modules/@mui/material/utils/createSvgIcon.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/@mui/material/utils/createSvgIcon.js" was ignored.
+node_modules/@mui/material/utils/useId.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/@mui/material/utils/useId.js" was ignored.
+node_modules/@mui/material/utils/useEnhancedEffect.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/@mui/material/utils/useEnhancedEffect.js" was ignored.
+node_modules/@mui/material/utils/useControlled.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/@mui/material/utils/useControlled.js" was ignored.
+node_modules/@mui/material/utils/useEventCallback.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/@mui/material/utils/useEventCallback.js" was ignored.
+node_modules/@mui/material/utils/useForkRef.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/@mui/material/utils/useForkRef.js" was ignored.
+node_modules/@mui/material/SvgIcon/SvgIcon.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/@mui/material/SvgIcon/SvgIcon.js" was ignored.
+node_modules/@mui/utils/esm/useControlled/useControlled.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/@mui/utils/esm/useControlled/useControlled.js" was ignored.
+node_modules/@mui/utils/esm/useEnhancedEffect/useEnhancedEffect.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/@mui/utils/esm/useEnhancedEffect/useEnhancedEffect.js" was ignored.
+node_modules/@mui/utils/esm/useId/useId.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/@mui/utils/esm/useId/useId.js" was ignored.
+node_modules/@mui/utils/esm/useEventCallback/useEventCallback.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/@mui/utils/esm/useEventCallback/useEventCallback.js" was ignored.
+node_modules/@mui/utils/esm/useForkRef/useForkRef.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/@mui/utils/esm/useForkRef/useForkRef.js" was ignored.
+node_modules/@mui/material/DefaultPropsProvider/DefaultPropsProvider.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/@mui/material/DefaultPropsProvider/DefaultPropsProvider.js" was ignored.
+node_modules/@mui/material/styles/styled.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/@mui/material/styles/styled.js" was ignored.
+node_modules/@mui/material/styles/useTheme.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/@mui/material/styles/useTheme.js" was ignored.
+node_modules/@mui/material/styles/defaultTheme.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/@mui/material/styles/defaultTheme.js" was ignored.
+node_modules/@mui/material/GlobalStyles/GlobalStyles.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/@mui/material/GlobalStyles/GlobalStyles.js" was ignored.
+node_modules/@mui/system/esm/cssVars/createCssVarsProvider.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/@mui/system/esm/cssVars/createCssVarsProvider.js" was ignored.
+node_modules/@mui/system/esm/RtlProvider/index.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/@mui/system/esm/RtlProvider/index.js" was ignored.
+node_modules/@mui/system/esm/Stack/Stack.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/@mui/system/esm/Stack/Stack.js" was ignored.
+node_modules/@mui/system/esm/Grid/Grid.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/@mui/system/esm/Grid/Grid.js" was ignored.
+node_modules/@mui/system/esm/DefaultPropsProvider/DefaultPropsProvider.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/@mui/system/esm/DefaultPropsProvider/DefaultPropsProvider.js" was ignored.
+node_modules/@mui/utils/esm/useLazyRef/useLazyRef.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/@mui/utils/esm/useLazyRef/useLazyRef.js" was ignored.
+node_modules/@mui/utils/esm/useTimeout/useTimeout.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/@mui/utils/esm/useTimeout/useTimeout.js" was ignored.
+node_modules/@mui/utils/esm/useIsFocusVisible/useIsFocusVisible.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/@mui/utils/esm/useIsFocusVisible/useIsFocusVisible.js" was ignored.
+node_modules/@mui/utils/esm/useOnMount/useOnMount.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/@mui/utils/esm/useOnMount/useOnMount.js" was ignored.
+node_modules/@mui/utils/esm/usePreviousProps/usePreviousProps.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/@mui/utils/esm/usePreviousProps/usePreviousProps.js" was ignored.
+node_modules/@mui/utils/esm/useSlotProps/useSlotProps.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/@mui/utils/esm/useSlotProps/useSlotProps.js" was ignored.
+"webidl-conversions" is imported by " webidl-conversions?commonjs-external", but could not be resolved – treating it as an external dependency.
+"tr46" is imported by " tr46?commonjs-external", but could not be resolved – treating it as an external dependency.
+node_modules/@mui/system/esm/GlobalStyles/GlobalStyles.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/@mui/system/esm/GlobalStyles/GlobalStyles.js" was ignored.
+node_modules/@mui/system/esm/useTheme/useTheme.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/@mui/system/esm/useTheme/useTheme.js" was ignored.
+node_modules/@mui/system/esm/Box/Box.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/@mui/system/esm/Box/Box.js" was ignored.
+node_modules/@mui/system/esm/createBox/createBox.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/@mui/system/esm/createBox/createBox.js" was ignored.
+node_modules/@mui/system/esm/useThemeProps/useThemeProps.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/@mui/system/esm/useThemeProps/useThemeProps.js" was ignored.
+node_modules/@mui/system/esm/ThemeProvider/ThemeProvider.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/@mui/system/esm/ThemeProvider/ThemeProvider.js" was ignored.
+node_modules/@mui/system/esm/useThemeWithoutDefault/useThemeWithoutDefault.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/@mui/system/esm/useThemeWithoutDefault/useThemeWithoutDefault.js" was ignored.
+node_modules/@mui/system/esm/cssVars/useCurrentColorScheme.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/@mui/system/esm/cssVars/useCurrentColorScheme.js" was ignored.
+node_modules/@mui/system/esm/useMediaQuery/useMediaQuery.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/@mui/system/esm/useMediaQuery/useMediaQuery.js" was ignored.
+node_modules/@mui/system/esm/Container/Container.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/@mui/system/esm/Container/Container.js" was ignored.
+node_modules/@mui/styled-engine/GlobalStyles/GlobalStyles.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/@mui/styled-engine/GlobalStyles/GlobalStyles.js" was ignored.
+node_modules/@mui/styled-engine/StyledEngineProvider/StyledEngineProvider.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/@mui/styled-engine/StyledEngineProvider/StyledEngineProvider.js" was ignored.
+node_modules/@mui/private-theming/useTheme/ThemeContext.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/@mui/private-theming/useTheme/ThemeContext.js" was ignored.
+  [1mindex.esm.js[22m [36m2.287 MB[39m
+⚡ Done in 31.03s
+
+[2m> [22m[2mnx run[22m cc-cmi5-player:build:production
+
+Browserslist: browsers data (caniuse-lite) is 7 months old. Please run:
+  npx update-browserslist-db@latest
+  Why you should do it regularly: https://github.com/browserslist/update-db#readme
+[BABEL] Note: The code generator has deoptimised the styling of D:\kino\opros\opros\libs\frontend\clients\devops-api\src\lib\api.ts as it exceeds the max of 500KB.
+Browserslist: browsers data (caniuse-lite) is 7 months old. Please run:
+  npx update-browserslist-db@latest
+  Why you should do it regularly: https://github.com/browserslist/update-db#readme
+Browserslist: browsers data (caniuse-lite) is 7 months old. Please run:
+  npx update-browserslist-db@latest
+  Why you should do it regularly: https://github.com/browserslist/update-db#readme
+Browserslist: browsers data (caniuse-lite) is 7 months old. Please run:
+  npx update-browserslist-db@latest
+  Why you should do it regularly: https://github.com/browserslist/update-db#readme
+Entrypoint [1mmain[39m[22m [1m[33m[big][39m[22m 11 MiB (134 KiB) = [1m[32mruntime.2306b127f81ed3aa.js[39m[22m 8.11 KiB [1m[32mmain.d4ea1c7979ad0879.css[39m[22m 121 KiB [1m[32mmain.72997d960a007b5f.js[39m[22m 10.9 MiB 2 auxiliary assets
+Entrypoint [1mstyles[39m[22m 61.8 KiB = [1m[32mruntime.2306b127f81ed3aa.js[39m[22m 8.11 KiB [1m[32mstyles.993f4132d78c6e20.css[39m[22m 53.5 KiB [1m[32mstyles.e974c5d69322e538.js[39m[22m 110 bytes
+chunk (runtime: runtime) [1m[32m133.455cdd7f826e709e.js[39m[22m 2.07 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m295.dc9df71b99347314.js[39m[22m 6.27 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m442.a0bb60701b4ba6dc.js[39m[22m (id hint: vendors) 54.9 KiB [1m[32m[rendered][39m[22m [1m[33mreused as split chunk (cache group: defaultVendors)[39m[22m
+chunk (runtime: runtime) [1m[32m485.14655499a69b51ed.js[39m[22m 10.3 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m519.f3586a1f49b79012.js[39m[22m 3.37 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m653.6abcfb4f43925f62.js[39m[22m 6.74 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m654.09dca00b1c0ed70a.js[39m[22m 3.67 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m710.a47a5051381794f6.js[39m[22m 7.78 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m782.04f50794079e0d77.js[39m[22m (id hint: vendors) 1.42 MiB [1m[32m[rendered][39m[22m [1m[33mreused as split chunk (cache group: defaultVendors)[39m[22m
+chunk (runtime: runtime) [1m[32m933.0f4392c383f71a92.js[39m[22m 18.2 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m1037.131ea66cb8fd8775.js[39m[22m (id hint: vendors) 22.1 KiB [1m[32m[rendered][39m[22m [1m[33mreused as split chunk (cache group: defaultVendors)[39m[22m
+chunk (runtime: runtime) [1m[32m1047.fa0c878e5ea2ab71.js[39m[22m (id hint: vendors) 85.9 KiB [1m[32m[rendered][39m[22m [1m[33mreused as split chunk (cache group: defaultVendors)[39m[22m
+chunk (runtime: runtime) [1m[32m1483.c0496c1c8be486a0.js[39m[22m 9.12 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m1581.5ec759d520ff2cf3.js[39m[22m 3.74 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m1653.f5827de1fdbf58d4.js[39m[22m 1.69 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m1685.d75e1d8ac3850f62.js[39m[22m 3.85 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m1839.f7b4dc5802fbc9e6.js[39m[22m 10.8 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32mstyles.993f4132d78c6e20.css[39m[22m, [1m[32mstyles.e974c5d69322e538.js[39m[22m (styles) 50 bytes (javascript) 71.6 KiB (css/mini-extract) [1m[33m[initial][39m[22m [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m1898.1ffb38af48fb773b.js[39m[22m (id hint: vendors) 90.4 KiB [1m[32m[rendered][39m[22m [1m[33mreused as split chunk (cache group: defaultVendors)[39m[22m
+chunk (runtime: runtime) [1m[32m1944.42f35f2c2e048080.js[39m[22m 185 bytes [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m1973.74402d75cfee56a3.js[39m[22m 3.11 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m1981.e149faf9e15529fd.js[39m[22m 181 bytes [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m2035.c2008ad4205da483.js[39m[22m 165 bytes [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32mreactPlayerTwitch.99d3da6d4deae30b.js[39m[22m (reactPlayerTwitch) 4.93 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m2143.be944c053ec5eb5d.js[39m[22m 169 bytes [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m2227.29675d8edc7f8a7a.js[39m[22m 7.57 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m2387.a7f9baaca01420f4.js[39m[22m (id hint: vendors) 39.1 KiB [1m[32m[rendered][39m[22m [1m[33mreused as split chunk (cache group: defaultVendors)[39m[22m
+chunk (runtime: runtime) [1m[32m2459.58fa6ca4244f86ed.js[39m[22m 4.46 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m2487.1095657847e75231.js[39m[22m 5.45 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m2506.b2c08f79016691c9.js[39m[22m 157 bytes [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m2581.dde9ea69eee51175.js[39m[22m 19.3 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m2709.22f286c61bebd6d7.js[39m[22m (id hint: vendors) 25.8 KiB [1m[32m[rendered][39m[22m [1m[33mreused as split chunk (cache group: defaultVendors)[39m[22m
+chunk (runtime: runtime) [1m[32m2712.b4c2bef3f7bb2949.js[39m[22m (id hint: vendors) 35 KiB [1m[32m[rendered][39m[22m [1m[33mreused as split chunk (cache group: defaultVendors)[39m[22m
+chunk (runtime: runtime) [1m[32mreactPlayerMux.25fcb237fe3afc3b.js[39m[22m (reactPlayerMux) 8.08 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m2725.5455f3fd15a301ac.js[39m[22m 5.68 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m3007.3daa6581f5ad0a98.js[39m[22m (id hint: vendors) 366 KiB [1m[32m[rendered][39m[22m [1m[33mreused as split chunk (cache group: defaultVendors)[39m[22m
+chunk (runtime: runtime) [1m[32m3053.971d0b35a7a626bc.js[39m[22m 4 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m3072.f8b79d74fbefbd11.js[39m[22m 18.6 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m3126.aa4af3cb8907c0af.js[39m[22m (id hint: vendors) 71.8 KiB [1m[32m[rendered][39m[22m [1m[33mreused as split chunk (cache group: defaultVendors)[39m[22m
+chunk (runtime: runtime) [1m[32m3173.5b24e84b3b747bb0.js[39m[22m 5.54 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m3245.84227b3fd06d2a5c.js[39m[22m 16.4 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m3269.7f9bb99c3a9a490a.js[39m[22m 2.04 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m3275.efa99571f2d49da4.js[39m[22m 5.02 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m3289.4fece541f4626807.js[39m[22m 4.13 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m3316.6ec0ab1060ac1f7b.js[39m[22m 185 bytes [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m3317.1ba39d28dca0a69c.js[39m[22m 10.9 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32mreactPlayerVidyard.b038125013b6a545.js[39m[22m (reactPlayerVidyard) 4.61 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m3435.c092808393b5388a.js[39m[22m 4.79 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m3505.602b00587080aa6c.js[39m[22m 16.2 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m3605.025a3ec3053600ac.js[39m[22m 3.15 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m3710.32fa5bfba72b32a8.js[39m[22m (id hint: vendors) 46.3 KiB [1m[32m[rendered][39m[22m [1m[33mreused as split chunk (cache group: defaultVendors)[39m[22m
+chunk (runtime: runtime) [1m[32m3725.81aaa40aee043b2f.js[39m[22m 18.7 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m3744.bf9926a725148e32.js[39m[22m (id hint: vendors) 1.3 MiB [1m[32m[rendered][39m[22m [1m[33msplit chunk (cache group: defaultVendors)[39m[22m
+chunk (runtime: runtime) [1m[32m3761.fb922829d9fe2e2d.js[39m[22m (id hint: vendors) 295 KiB [1m[32m[rendered][39m[22m [1m[33mreused as split chunk (cache group: defaultVendors)[39m[22m
+chunk (runtime: runtime) [1m[32m3859.1225b4659a48316b.js[39m[22m (id hint: vendors) 58.9 KiB [1m[32m[rendered][39m[22m [1m[33mreused as split chunk (cache group: defaultVendors)[39m[22m
+chunk (runtime: runtime) [1m[32m3917.21159163ba27b988.js[39m[22m (id hint: vendors) 109 KiB [1m[32m[rendered][39m[22m [1m[33mreused as split chunk (cache group: defaultVendors)[39m[22m
+chunk (runtime: runtime) [1m[32m3971.c9d8d95aaa248842.js[39m[22m 7.73 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m4010.343dcc044e28e84d.js[39m[22m (id hint: vendors) 90.5 KiB [1m[32m[rendered][39m[22m [1m[33msplit chunk (cache group: defaultVendors)[39m[22m
+chunk (runtime: runtime) [1m[32m4029.ec1d6f28133a66a9.js[39m[22m (id hint: vendors) 61.4 KiB [1m[32m[rendered][39m[22m [1m[33mreused as split chunk (cache group: defaultVendors)[39m[22m
+chunk (runtime: runtime) [1m[32m4159.66b1b5d845eaa149.js[39m[22m 3.7 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m4181.52533715c8e9c86e.js[39m[22m 9.92 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m4310.f58d9c0ee55d5d51.js[39m[22m (id hint: vendors) 23.9 KiB [1m[32m[rendered][39m[22m [1m[33mreused as split chunk (cache group: defaultVendors)[39m[22m
+chunk (runtime: runtime) [1m[32m4385.b7a1e3fb373b1c48.js[39m[22m 149 bytes [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m4409.f19edc675d632686.js[39m[22m (id hint: vendors) 48.1 KiB [1m[32m[rendered][39m[22m [1m[33mreused as split chunk (cache group: defaultVendors)[39m[22m
+chunk (runtime: runtime) [1m[32m4438.9c3fb0a9952e6b38.js[39m[22m (id hint: vendors) 49.2 KiB [1m[32m[rendered][39m[22m [1m[33mreused as split chunk (cache group: defaultVendors)[39m[22m
+chunk (runtime: runtime) [1m[32m4450.e3860f2d5aab0a88.js[39m[22m (id hint: vendors) 42.8 KiB [1m[32m[rendered][39m[22m [1m[33mreused as split chunk (cache group: defaultVendors)[39m[22m
+chunk (runtime: runtime) [1m[32m4541.08f307fe79225803.js[39m[22m 11.8 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m4617.a60a27c6c99e5edc.js[39m[22m 14.3 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m4697.0ed9d6029f4f0756.js[39m[22m 3.76 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m4809.e1410d5d37ed605c.js[39m[22m 7.2 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m4873.b357f9c4ab299d86.js[39m[22m 6.96 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m4933.1f916f53457b1aa4.js[39m[22m 9.03 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m4997.ddae237e0dceed5e.js[39m[22m (id hint: vendors) 42.5 KiB [1m[32m[rendered][39m[22m [1m[33mreused as split chunk (cache group: defaultVendors)[39m[22m
+chunk (runtime: runtime) [1m[32m5106.91e9adda6e76a88d.js[39m[22m 2.05 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m5135.8d187e9edbc5279c.js[39m[22m 4.82 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m5139.65167f81de805482.js[39m[22m 6.73 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m5157.21792f57e18cbe6c.js[39m[22m 10.4 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m5205.344aa400b9b1fb03.js[39m[22m 3.59 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m5259.fa3507a23550917e.js[39m[22m 11.4 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m5325.d2c6843189790e2c.js[39m[22m 8.16 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m5358.5dbb84dcd1067984.js[39m[22m 169 bytes [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m5378.b1d012da365e04cb.js[39m[22m 161 bytes [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m5381.c8a58c19a1ad072f.js[39m[22m 12.6 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m5388.478d69ee06d72696.js[39m[22m 153 bytes [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m5409.736d7367ec727912.js[39m[22m 4.21 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m5453.de8b279a746d00ad.js[39m[22m 2.2 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m5497.30e34fd285bd06af.js[39m[22m 4.79 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m5532.7109be8e68e37b43.js[39m[22m (id hint: vendors) 67.5 KiB [1m[32m[rendered][39m[22m [1m[33mreused as split chunk (cache group: defaultVendors)[39m[22m
+chunk (runtime: runtime) [1m[32m5567.906070297951d247.js[39m[22m 6.54 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m5637.a1ab52a9e772ca93.js[39m[22m 6.91 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m5701.a9af5846673434f6.js[39m[22m 4.26 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m5745.da6c0d7d3a0fbb56.js[39m[22m (id hint: vendors) 114 KiB [1m[32m[rendered][39m[22m [1m[33mreused as split chunk (cache group: defaultVendors)[39m[22m
+chunk (runtime: runtime) [1m[32m5763.2f4af4fc10751328.js[39m[22m 8.54 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m5793.ec1a9e36a2fa8af1.js[39m[22m 10.8 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m5821.dcaa855a0479322a.js[39m[22m 3.76 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m5863.aa4d10ad9e9bfecd.js[39m[22m 1.73 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m5892.a21e071e85df37f2.js[39m[22m 189 bytes [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m5980.0f961dfdfb584d8e.js[39m[22m (id hint: vendors) 78.8 KiB [1m[32m[rendered][39m[22m [1m[33mreused as split chunk (cache group: defaultVendors)[39m[22m
+chunk (runtime: runtime) [1m[32m5985.a2638b5c1bf613a1.js[39m[22m 1.01 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32mreactPlayerVimeo.682b2fbe31c989f6.js[39m[22m (reactPlayerVimeo) 5.7 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m6220.50a5b8f68fd050c7.js[39m[22m (id hint: vendors) 68.5 KiB [1m[32m[rendered][39m[22m [1m[33mreused as split chunk (cache group: defaultVendors)[39m[22m
+chunk (runtime: runtime) [1m[32m6276.000a74b93053de85.js[39m[22m (id hint: vendors) 81.1 KiB [1m[32m[rendered][39m[22m [1m[33mreused as split chunk (cache group: defaultVendors)[39m[22m
+chunk (runtime: runtime) [1m[32mreactPlayerDailyMotion.5ddb2800e71702b9.js[39m[22m (reactPlayerDailyMotion) 4.85 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32mreactPlayerPreview.29b5fc7d52eb3be0.js[39m[22m (reactPlayerPreview) 4.88 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m6372.ccacad7be8a3c005.js[39m[22m 3.98 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m6394.9f726806762e375b.js[39m[22m 1.82 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32mreactPlayerKaltura.fd00f452855d517d.js[39m[22m (reactPlayerKaltura) 4.49 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m6469.f3ebeefb281b5521.js[39m[22m 5.44 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m6619.86af3179ab5866ac.js[39m[22m 6.29 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m6693.76d41a5e696f97fa.js[39m[22m 10.7 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m6729.8ee64a10df03fceb.js[39m[22m 8.43 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m6731.7373e330f94ac13f.js[39m[22m (id hint: vendors) 45.6 KiB [1m[32m[rendered][39m[22m [1m[33mreused as split chunk (cache group: defaultVendors)[39m[22m
+chunk (runtime: runtime) [1m[32m6741.e3f24404c7690b35.js[39m[22m 3.82 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m6837.b73a9f243ec8ba26.js[39m[22m (id hint: vendors) 78.4 KiB [1m[32m[rendered][39m[22m [1m[33msplit chunk (cache group: defaultVendors)[39m[22m
+chunk (runtime: runtime) [1m[32m6876.1c52961985651fab.js[39m[22m 7.36 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32mreactPlayerFacebook.8a85e0a08e5fdfb2.js[39m[22m (reactPlayerFacebook) 5.07 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m6900.635469ce6cb59b18.js[39m[22m 11.7 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m6961.546440a00b79d586.js[39m[22m 15.6 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m7089.ec95c5b357a3a65b.js[39m[22m (id hint: vendors) 21.6 KiB [1m[32m[rendered][39m[22m [1m[33mreused as split chunk (cache group: defaultVendors)[39m[22m
+chunk (runtime: runtime) [1m[32m7108.7286ee98155632cb.js[39m[22m 16.8 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m7345.a93bde3400bf69d1.js[39m[22m (id hint: vendors) 111 KiB [1m[32m[rendered][39m[22m [1m[33msplit chunk (cache group: defaultVendors)[39m[22m
+chunk (runtime: runtime) [1m[32m7394.6bae5e53159e3473.js[39m[22m (id hint: vendors) 60.1 KiB [1m[32m[rendered][39m[22m [1m[33mreused as split chunk (cache group: defaultVendors)[39m[22m
+chunk (runtime: runtime) [1m[32m7418.9d58b06599423121.js[39m[22m (id hint: vendors) 44.1 KiB [1m[32m[rendered][39m[22m [1m[33mreused as split chunk (cache group: defaultVendors)[39m[22m
+chunk (runtime: runtime) [1m[32m7445.34808acde433a37e.js[39m[22m 6.37 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m7455.9d794f9ab372b2ad.js[39m[22m (id hint: vendors) 22.8 KiB [1m[32m[rendered][39m[22m [1m[33mreused as split chunk (cache group: defaultVendors)[39m[22m
+chunk (runtime: runtime) [1m[32mreactPlayerFilePlayer.f57df1e42236bd7e.js[39m[22m (reactPlayerFilePlayer) 14.1 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m7509.45692080c1002c84.js[39m[22m 12.8 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m7516.71e7aac857fe7ed0.js[39m[22m 169 bytes [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32mreactPlayerMixcloud.8112b01f90655212.js[39m[22m (reactPlayerMixcloud) 4.28 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m7592.452b1806ee553249.js[39m[22m (id hint: vendors) 30.7 KiB [1m[32m[rendered][39m[22m [1m[33msplit chunk (cache group: defaultVendors)[39m[22m
+chunk (runtime: runtime) [1m[32m7619.97c38e5d023a961b.js[39m[22m 363 bytes [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32mreactPlayerStreamable.7360133653a302ee.js[39m[22m (reactPlayerStreamable) 4.62 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m7663.579f545e3bd445f4.js[39m[22m 15.4 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m7733.faf57196f4e1be86.js[39m[22m 5.34 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m7743.a3bea46a1df56e6d.js[39m[22m 165 bytes [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m7861.0db418c24c9f000c.js[39m[22m 5.54 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m7863.d7cdaef8b8ed2586.js[39m[22m 9.27 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m7925.f19a5f41aab569f1.js[39m[22m 5.29 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m8059.10155961c660b750.js[39m[22m 4.59 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m8065.7f3f40bcae5c2cac.js[39m[22m (id hint: vendors) 23.3 KiB [1m[32m[rendered][39m[22m [1m[33mreused as split chunk (cache group: defaultVendors)[39m[22m
+chunk (runtime: runtime) [1m[32m8079.9ea6fea6fa5073b6.js[39m[22m 5.8 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m8133.2f6eb1d245800abe.js[39m[22m 5.64 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m8148.6d9a42c1bd39e662.js[39m[22m (id hint: vendors) 171 KiB [1m[32m[rendered][39m[22m [1m[33msplit chunk (cache group: defaultVendors)[39m[22m
+chunk (runtime: runtime) [1m[32m8178.789bae3ac529641f.js[39m[22m (id hint: vendors) 203 KiB [1m[32m[rendered][39m[22m [1m[33mreused as split chunk (cache group: defaultVendors)[39m[22m
+chunk (runtime: runtime) [1m[32m8323.71b1902f63ded924.js[39m[22m 2.94 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m8359.cd815310aa2ce63d.js[39m[22m 1.01 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m8403.81be2f463b5bfbaa.js[39m[22m 3.47 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m8433.87873062ccb06782.js[39m[22m 5.09 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32mreactPlayerYouTube.296a41f7065ec94f.js[39m[22m (reactPlayerYouTube) 7.61 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m8453.ccc2aceecbf0ae32.js[39m[22m 7.23 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m8577.f50773d9d2a44f1d.js[39m[22m 2.71 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m8581.102c22415474ec13.js[39m[22m 8.69 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m8645.ba7396ad5608c196.js[39m[22m 7.1 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m8687.0acf20d496de0b12.js[39m[22m 1.76 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m8695.0d1eec0a25327690.js[39m[22m 165 bytes [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m8698.741096aa8aeee507.js[39m[22m 641 bytes [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m8761.d9334d39b26e8c48.js[39m[22m 5.45 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32mmain.d4ea1c7979ad0879.css[39m[22m, [1m[32mmain.72997d960a007b5f.js[39m[22m (main) 28.7 MiB (javascript) 134 KiB (asset) 161 KiB (css/mini-extract) [1m[33m[initial][39m[22m [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m8882.8b603536666fa32d.js[39m[22m 1010 bytes [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m8885.8ede3ed9d851def2.js[39m[22m 19.2 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m8917.3e6e4e116fc942cb.js[39m[22m 14 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m8936.8d4f0d2360ce923a.js[39m[22m (id hint: vendors) 1.06 MiB [1m[32m[rendered][39m[22m [1m[33msplit chunk (cache group: defaultVendors)[39m[22m
+chunk (runtime: runtime) [1m[32m8941.0804618ffdb24ce7.js[39m[22m 3.87 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m9013.a374814343cf82fd.js[39m[22m 4.1 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m9047.532011dfe3843427.js[39m[22m 185 bytes [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32mruntime.2306b127f81ed3aa.js[39m[22m (runtime) 14.3 KiB [1m[33m[entry][39m[22m [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m9141.d8c9fe68d0b9aef8.js[39m[22m 3 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m9197.05d42056d961d7e0.js[39m[22m 1.18 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32mreactPlayerWistia.bb9e6ce1256fef18.js[39m[22m (reactPlayerWistia) 5.57 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m9391.3a8dab90e8461fd4.js[39m[22m 6.65 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m9485.3a7dc39c8ad1d71d.js[39m[22m 12.9 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m9546.422f6e8c4480077b.js[39m[22m 1.06 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m9653.f71aa221a2709292.js[39m[22m 5.49 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m9773.0b2fd9b1ddd75892.js[39m[22m 3.22 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m9849.093220e505842350.js[39m[22m 8.48 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m9877.401c05dcec3cf2a1.js[39m[22m 7.42 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32m9937.ee10b306a73f2a5e.js[39m[22m (id hint: vendors) 185 KiB [1m[32m[rendered][39m[22m [1m[33mreused as split chunk (cache group: defaultVendors)[39m[22m
+chunk (runtime: runtime) [1m[32m9957.687a2c88dde36197.js[39m[22m 4.45 KiB [1m[32m[rendered][39m[22m
+chunk (runtime: runtime) [1m[32mreactPlayerSoundCloud.13012c5f6cf9fb0b.js[39m[22m (reactPlayerSoundCloud) 4.8 KiB [1m[32m[rendered][39m[22m
+[1m[33mWARNING[39m[22m in [1m../../packages/common/src/lib/courseBuilders/versions.ts[39m[22m [1m[32m2:27-34[39m[22m
+[1mShould not import the named export 'version' (imported as 'version') from default-exporting module (only default export is available soon)[39m[22m
+[1m[33mWARNING[39m[22m in [1m../../node_modules/@toolpad/core/Crud/CrudForm.js[39m[22m [1m[32m53:41-61[39m[22m
+[1mexport 'useActionState' (imported as 'React') was [1m[31mnot found[39m[22m[1m in 'react' (possible exports: [1m[32mChildren, Component, Fragment, Profiler, PureComponent, StrictMode, Suspense, __SECRET_INTERNALS_DO_NOT_USE_OR_YOU_WILL_BE_FIRED, act, cloneElement, createContext, createElement, createFactory, createRef, forwardRef, isValidElement, lazy, memo, startTransition, unstable_act, useCallback, useContext, useDebugValue, useDeferredValue, useEffect, useId, useImperativeHandle, useInsertionEffect, useLayoutEffect, useMemo, useReducer, useRef, useState, useSyncExternalStore, useTransition, version[39m[22m[1m)[39m[22m
+webpack compiled with [1m[33m2 warnings[39m[22m (b6242b4f6e4244b3)
+
+
+
+[0m[7m[1m[32m NX [39m[22m[27m[0m  [32mSuccessfully ran target [1mbuild[22m for project cc-cmi5-player and [1m6[22m tasks it depends on[39m
+
+

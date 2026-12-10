@@ -61,7 +61,7 @@ export default function RC5Modals() {
   // Only show error after user has started typing
   const nameConfirmedError =
     hasInteracted && !isNameMatch && confirmationName.length > 0
-      ? 'You must enter name to match item ...'
+      ? 'Необходимо ввести название, совпадающее с элементом ...'
       : '';
 
   /**
@@ -70,14 +70,16 @@ export default function RC5Modals() {
   const confirmMessage = (
     itemName: string,
     promptMessage: string,
-    confirmNameOnDelete = false,
-    confirmItemLabel = 'item name',
-    permanentWarning = 'This action is permanent!',
+        confirmNameOnDelete = false,
+    confirmItemLabel = 'название элемента',
+    permanentWarning = 'Это действие необратимо!',
   ) => {
-    return (
+        return (
       <>
         {promptMessage}
-        {itemName && promptMessage.indexOf('named') >= 0 && (
+        {itemName &&
+          (promptMessage.indexOf('named') >= 0 ||
+            promptMessage.indexOf('назван') >= 0) && (
           <>
             {confirmNameOnDelete ? (
               <div
@@ -102,8 +104,8 @@ export default function RC5Modals() {
                   }
                   name="copy-name"
                   data-testid="copy-name"
-                  text={itemName}
-                  tooltip={'Copy Name'}
+                                    text={itemName}
+                  tooltip={'Скопировать название'}
                   iconColor="primary"
                 />
                 ?
@@ -116,9 +118,9 @@ export default function RC5Modals() {
           </>
         )}
         <div>
-          {confirmNameOnDelete
+                    {confirmNameOnDelete
             ? `
-    Confirm ${confirmItemLabel} below...`
+    Подтвердите ${confirmItemLabel} ниже...`
             : `${permanentWarning}`}
         </div>
       </>
@@ -243,7 +245,7 @@ export default function RC5Modals() {
           {/* delete course */}
           <ModalDialog
             testId={deleteCourseModalId}
-            buttons={['Cancel', 'Delete']}
+            buttons={['Отмена', 'Удалить']}
             dialogProps={{
               open: modalObj.type === deleteCourseModalId,
             }}
@@ -265,7 +267,7 @@ export default function RC5Modals() {
           {/* delete lesson */}
           <ModalDialog
             testId={deleteLessonModalId}
-            buttons={['Cancel', 'Delete']}
+            buttons={['Отмена', 'Удалить']}
             dialogProps={{
               open: modalObj.type === deleteLessonModalId,
             }}
@@ -287,7 +289,7 @@ export default function RC5Modals() {
           {/* delete repo */}
           <ModalDialog
             testId={deleteRepoModalId}
-            buttons={['Cancel', 'Delete']}
+            buttons={['Отмена', 'Удалить']}
             dialogProps={{
               open: modalObj.type === deleteRepoModalId,
             }}
@@ -295,8 +297,8 @@ export default function RC5Modals() {
             message={confirmMessage(
               modalObj?.name || '',
               modalObj.meta?.message || '',
-              true,
-              'project name',
+                            true,
+              'название проекта',
               modalObj?.meta?.permanentWarning,
             )}
             specialCancelLayout="2%"
@@ -341,7 +343,7 @@ export default function RC5Modals() {
                 size="small"
                 spellCheck={false}
                 multiline={false}
-                placeholder={'Type item name here...'}
+                placeholder={'Введите название элемента здесь...'}
                 onChange={(event) => {
                   const newEntry = event.target.value;
                   setConfirmationName(newEntry);

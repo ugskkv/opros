@@ -83,6 +83,10 @@ export const InsertActivities = () => {
 
           const isDisabled = disabledActivities.includes(option);
 
+          //display label overrides (enum values drive logic/persistence)
+          const displayLabel =
+            option === RC5ActivityTypeEnum.quiz ? 'Тест / Опрос' : option;
+
           return (
             <ButtonMinorUi
               key={`activity_${index}`}
@@ -112,7 +116,7 @@ export const InsertActivities = () => {
                 handleSelect(option);
               }}
             >
-              {option}
+              {displayLabel}
             </ButtonMinorUi>
           );
         })}
@@ -120,3 +124,4 @@ export const InsertActivities = () => {
     </Stack>
   );
 };
+

@@ -206,8 +206,8 @@ export const useRC5Prompts = () => {
         id: null,
         name: courseName,
         meta: {
-          title: 'Delete Course',
-          message: 'Are you sure you want to delete the course named ',
+                    title: 'Удалить курс',
+          message: 'Вы уверены, что хотите удалить курс с названием ',
           coursePath: coursePath,
         },
       }),
@@ -221,8 +221,8 @@ export const useRC5Prompts = () => {
         id: null,
         name: lessonName,
         meta: {
-          title: 'Delete Lesson',
-          message: 'Are you sure you want to delete the lesson named ',
+                    title: 'Удалить урок',
+          message: 'Вы уверены, что хотите удалить урок с названием ',
           lessonIndex: lessonIndex,
         },
       }),
@@ -236,11 +236,11 @@ export const useRC5Prompts = () => {
         id: null,
         name: repoName,
         meta: {
-          title: 'Delete Project',
+                    title: 'Удалить проект',
           confirmNameOnDelete: true,
-          message: 'Are you sure you want to delete the project named ',
+          message: 'Вы уверены, что хотите удалить проект с названием ',
           permanentWarning:
-            'This will only effect your local files. The remote repository will remain intact. Be sure to commit & push any pending changes before you delete!',
+            'Это затронет только ваши локальные файлы. Удалённый репозиторий останется нетронутым. Не забудьте зафиксировать и отправить все незавершённые изменения перед удалением!',
         },
       }),
     );

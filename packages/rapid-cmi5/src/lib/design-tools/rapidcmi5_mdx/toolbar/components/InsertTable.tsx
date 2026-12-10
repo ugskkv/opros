@@ -84,11 +84,11 @@ export const InsertTable = ({ isDrawer }: { isDrawer?: boolean }) => {
             margin: 1,
             padding: 1,
           }}
-          onClick={() => {
+                    onClick={() => {
             insertTable({ rows: 3, columns: 3 });
           }}
         >
-          Table
+          Таблица
         </ButtonMinorUi>
       ) : (
         <MUIButtonWithTooltip

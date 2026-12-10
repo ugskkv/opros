@@ -474,13 +474,16 @@ const ActivityThemeWrapper = ({
   children: JSX.Element | JSX.Element[];
   isPlayback: boolean;
 }) => {
-  if (isPlayback) {
-    const { currentTheme } = useCoursePresentation();
+    const { activityTheme } = useCoursePresentation();
 
-    if (currentTheme?.palette?.info?.light) {
-      return <ThemeProvider theme={currentTheme}>{children}</ThemeProvider>;
-    }
-    return <>{children}</>;
+  // In preview/playback the activity renders on the dark brand-blue activity
+  // background (muiTheme.activity.backgroundColor, e.g. #004990). Its text must
+  // therefore be resolved against the dark-based activityTheme — not the page
+  // theme — otherwise dark page text lands on the dark-blue panel and becomes
+  // unreadable. This mirrors the player's ActivityPlayback, which wraps AuQuiz
+  // in <ThemeProvider theme={activityTheme}>.
+  if (isPlayback && activityTheme) {
+    return <ThemeProvider theme={activityTheme}>{children}</ThemeProvider>;
   }
   return <>{children}</>;
 };

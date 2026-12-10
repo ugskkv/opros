@@ -111,43 +111,43 @@ export function SaveCourseForm({
         console.time('saveCourseFile');
         setIsSaving(true);
 
-        let successMessage = 'Files Saved Locally';
+                let successMessage = 'Файлы сохранены локально';
         if (
           isRepoConnectedToRemote &&
           superSaveData.shouldAutoCommit &&
           superSaveData.shouldAutoPush
         ) {
-          successMessage = 'Files Saved & Pushed to Remote';
+          successMessage = 'Файлы сохранены и отправлены в удалённый репозиторий';
         } else if (isRepoConnectedToRemote && superSaveData.shouldAutoPush) {
-          successMessage = 'Files Saved & Pushed to Remote';
+          successMessage = 'Файлы сохранены и отправлены в удалённый репозиторий';
         } else if (superSaveData.shouldAutoCommit) {
-          successMessage = 'Files Saved & Committed Locally';
+          successMessage = 'Файлы сохранены и зафиксированы локально';
         }
         try {
-          setSaveProgressMessage('Saving Course Files...');
+          setSaveProgressMessage('Сохранение файлов курса...');
 
           const changedFiles = await saveCourseFile();
           console.timeEnd('saveCourseFile');
 
-          setSaveProgressMessage('Updating Modified Files...');
+          setSaveProgressMessage('Обновление изменённых файлов...');
           // @Aaron My Attempt to fix a bug where all files do not get staged
 
           // Stage
-          setSaveProgressMessage('Staging Files...');
+          setSaveProgressMessage('Подготовка файлов...');
           const stagePath = changedFiles;
 
           await handleStageAll(false, stagePath);
 
           //Commit
           if (superSaveData.shouldAutoCommit) {
-            setSaveProgressMessage('Committing Changes...');
+            setSaveProgressMessage('Фиксация изменений...');
             console.log('superSaveData.commit', superSaveData.commit);
             await handleCommit(superSaveData.commit);
           }
 
           //Push
           if (superSaveData.shouldAutoPush && isRepoConnectedToRemote) {
-            setSaveProgressMessage('Pushing to Remote...');
+            setSaveProgressMessage('Отправка в удалённый репозиторий...');
             console.log('superSaveData.push', superSaveData.push);
             await handlePushRepo(superSaveData.push);
           }
@@ -252,7 +252,7 @@ export function SaveCourseForm({
                 helperText={errors?.commit?.commitMessage?.message}
                 name="commit.commitMessage"
                 required
-                label="Commit Message"
+                label="Сообщение коммита"
                 multiline={true}
                 maxRows={8}
                 readOnly={false}
@@ -269,17 +269,17 @@ export function SaveCourseForm({
             <FormControlCheckboxField
               control={control}
               name={'shouldAutoCommit'}
-              label="Commit Changes"
+              label="Зафиксировать изменения"
               infoText={cacheWarning}
             />
             {isRepoConnectedToRemote && (
               <FormControlCheckboxField
                 control={control}
                 name={'shouldAutoPush'}
-                label="Push to Remote"
+                label="Отправить в удалённый репозиторий"
                 infoText={
                   <>
-                    Push commits to the linked remote repository
+                    Отправить коммиты в привязанный удалённый репозиторий
                     <br />
                     <i>{currentGitConfig.remoteRepoUrl}</i>
                   </>
@@ -297,7 +297,7 @@ export function SaveCourseForm({
                   name="push.repoUsername"
                   placeholder="user.name"
                   required
-                  label="User Name"
+                  label="Имя пользователя"
                   readOnly={false}
                 />
               </Grid>
@@ -309,7 +309,7 @@ export function SaveCourseForm({
                   name="push.repoPassword"
                   placeholder="personal access token"
                   required
-                  label="Password"
+                  label="Пароль"
                   readOnly={false}
                 />
               </Grid>
@@ -337,7 +337,7 @@ export function SaveCourseForm({
   return (
     <ModalDialog
       testId={modalId}
-      buttons={['Discard', 'Cancel', 'Save']}
+      buttons={['Отменить изменения', 'Отмена', 'Сохранить']}
       dialogProps={{
         fullWidth: true,
         open: modalObj.type === modalId,
@@ -353,19 +353,19 @@ export function SaveCourseForm({
           autoSaveDebounceTime={100}
           dataCache={superSaveData}
           doAction={handleFormChanges}
-          formTitle={modalObj?.meta?.title || 'Save Changes?'}
+          formTitle={modalObj?.meta?.title || 'Сохранить изменения?'}
           formWidth="100%"
           getFormFields={getFormFields}
           instructions=""
           isOverrideSubmitting={isSaving}
           savingButtonText={saveProgressMessage}
-          submitButtonText="Save"
+          submitButtonText="Сохранить"
           shouldAutoSave={true}
           shouldOverrideIsSubmitting={true}
           shouldShowAutoSaveIndicator={false}
           shouldDisplaySave={false}
           showInternalError={true}
-          successToasterMessage="Saved Successfully"
+          successToasterMessage="Успешно сохранено"
           validationSchema={validationSchema}
         />
       </FormControlUIProvider>

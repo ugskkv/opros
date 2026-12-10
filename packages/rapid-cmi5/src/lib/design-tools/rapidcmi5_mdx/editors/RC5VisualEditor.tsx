@@ -154,9 +154,21 @@ const mdxEditorTranslations: Record<string, string> = {
   // Undo / redo
   'toolbar.undo': 'Отменить',
   'toolbar.redo': 'Повторить',
-  // Create / delete links in tables
+    // Create / delete links in tables
   'toolbar.createLink': 'Добавить ссылку',
   'toolbar.editLink': 'Изменить ссылку',
+  // Tables
+  'toolbar.table': 'Вставить таблицу',
+  'toolbar.deleteTable': 'Удалить таблицу',
+  'toolbar.insertRowAbove': 'Вставить строку сверху',
+  'toolbar.insertRowBelow': 'Вставить строку снизу',
+  'toolbar.insertColumnLeft': 'Вставить столбец слева',
+  'toolbar.insertColumnRight': 'Вставить столбец справа',
+  'toolbar.deleteRow': 'Удалить строку',
+  'toolbar.deleteColumn': 'Удалить столбец',
+  'toolbar.alignCenter': 'Выровнять по центру',
+  'toolbar.alignLeft': 'Выровнять по левому краю',
+  'toolbar.alignRight': 'Выровнять по правому краю',
 };
 
 /**
